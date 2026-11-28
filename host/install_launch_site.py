@@ -52,7 +52,7 @@ def main():
             path.parent.mkdir(parents=True, exist_ok=True)
             with archive.open(entry) as src, path.open("wb") as dst:
                 shutil.copyfileobj(src, dst)
-            if name.parts[:2] == ("Textures", "Earth"):
+            if name.parts[:3] in (("Textures", "Earth", "Surf"), ("Textures", "Earth", "Elev_mod")):
                 tile = destination(planets, name)
                 if tile != path:
                     tile.parent.mkdir(parents=True, exist_ok=True)

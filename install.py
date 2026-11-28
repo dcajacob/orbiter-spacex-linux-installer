@@ -123,6 +123,18 @@ def main():
             subprocess.run(['cmake','--build',obj,'--parallel',str(args.jobs)],check=True)
             subprocess.run(['cmake','--install',obj,'--prefix',pkg/'engine'],check=True)
             subprocess.run([sys.executable, tree/'native/install_assets.py','--archive',inputs[name],'--assets',pkg/'resources'],check=True)
+        # Orbiter reads loose planetary tiles through the profile's planet root.
+        # Both Falcon author ZIPs contain the same twelve Surf and Elev_mod tiles.
+        with zipfile.ZipFile(inputs['falcon9']) as falcon:
+            for member in falcon.infolist():
+                rel=Path(member.filename.replace(chr(92), '/'))
+                if member.is_dir() or rel.parts[:3] not in (('Textures','Earth','Surf'),('Textures','Earth','Elev_mod')):
+                    continue
+                if '..' in rel.parts:
+                    raise ValueError(f'Invalid planetary tile path {rel}')
+                target=pkg/'planet-archives'/rel
+                target.parent.mkdir(parents=True,exist_ok=True)
+                shutil.copy2(pkg/'resources'/rel, target)
         for name in ('cape','boca'):
             subprocess.run([sys.executable,ROOT/'host/install_launch_site.py','--archive',inputs[name],'--assets',pkg/'resources','--planets',pkg/'planet-archives'],check=True)
         cfg=pkg/'Orbiter.cfg'
