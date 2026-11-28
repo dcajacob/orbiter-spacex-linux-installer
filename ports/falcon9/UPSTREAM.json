@@ -1,0 +1,13 @@
+{
+  "url": "https://www.orbiter-forum.com/resources/falcon9-for-orbiter2016.291/download",
+  "resolved_url": "https://www.orbiter-forum.com/resources/falcon9-for-orbiter2016.291/download",
+  "content_type": "application/octet-stream",
+  "disposition": "attachment; filename=\"falcon9_o2016_250122.zip\"",
+  "bytes": 9035948,
+  "project": "Falcon 9 for Orbiter 2016",
+  "version": "250122",
+  "author": "BrianJ and credited contributors",
+  "archive_sha256": "060d352d01205164fde7e563289eb9995b88138bf2a3d7c1874cce487137d036",
+  "upstream_repository": null,
+  "source_import": true
+}

@@ -1,0 +1,649 @@
+--- a/Src/Orbiter/Production/NativeApplication.cpp
++++ b/Src/Orbiter/Production/NativeApplication.cpp
+@@ -61,6 +61,7 @@
+ #include <limits>
+ #include <map>
+ #include <memory>
++#include <mutex>
+ #include <optional>
+ #include <stdexcept>
+ #include <string>
+@@ -195,6 +196,8 @@
+             "projectapollo/sm-panel1", "projectapollo/sm-panel2", "projectapollo/sm-panel3",
+             "projectapollo/sm-panel4", "projectapollo/sm-panel5", "projectapollo/sm-panel6",
+             "projectapollo/sat1aerocap",
++            "projectapollo/nsat1stg21", "projectapollo/nsat1stg22",
++            "projectapollo/nsat1stg23", "projectapollo/nsat1stg24",
+             "projectapollo/easeptv", "projectapollo/alseptv",
+             "projectapollo/sat5intstg", "projectapollo/sat5intstg4", "projectapollo/sat5intstg8",
+             "projectapollo/sat5intstglowres", "projectapollo/sat5stg31", "projectapollo/sat5stg31wide",
+@@ -202,12 +205,23 @@
+             "projectapollo/sat5stg33wide", "projectapollo/sat5stg34", "projectapollo/sat5stg34wide"
+         };
+         const auto& vessel=*body.GetModuleInterface();
++        if (classname=="carina")
++            return vessel.Version()==0 && vessel.GetMeshCount()==1 &&
++                   vessel.GetSize()==5 && vessel.GetEmptyMass()==5000 &&
++                   vessel.GetPropellantCount()==0 && vessel.DockCount()==0 &&
++                   vessel.AttachmentCount(true)==2 && vessel.AttachmentCount(false)==0;
+         return vessel.GetMeshCount()==1 && vessel.GetThrusterCount()==0 &&
+                std::any_of(std::begin(debrisClasses),std::end(debrisClasses),
+                    [&](const char* type){return classname==type;});
+     }
+     const auto moduleName=ResourceResolver::Normalize(module);
+-    return (classname=="projectapollo/saturn1b" && moduleName=="projectapollo/saturn1b") ||
++    if (classname=="stage" && moduleName=="stage") {
++        const auto& vessel=*body.GetModuleInterface();
++        return vessel.Version()==1 && vessel.GetSize()==20 && vessel.GetEmptyMass()==1000 &&
++               vessel.GetMeshCount()==1 && vessel.GetThrusterCount()==0 && vessel.DockCount()==0;
++    }
++    return (classname=="vesselbuilder1/soyuz7k-tm" && moduleName=="vesselbuilder1") ||
++           (classname=="projectapollo/saturn1b" && moduleName=="projectapollo/saturn1b") ||
+            (classname=="projectapollo/saturn5" && moduleName=="projectapollo/saturn5") ||
+            (classname=="projectapollo/saturn1babort1" && moduleName=="projectapollo/sat1babort1") ||
+            (classname=="projectapollo/saturn1babort2" && moduleName=="projectapollo/sat1babort2") ||
+@@ -332,6 +346,8 @@
+     double nextPlaybackEvent=0;
+     NativeScriptHost scripts{resources.modules};
+     std::array<char,256> simulatedKeys{};
++    std::mutex simulatedKeyMutex;
++    std::vector<FlightInput> pendingBufferedKeys;
+     TimeJumpData scriptJump{};
+     INTERPRETERHANDLE scenarioInterpreter=nullptr;
+     std::unique_ptr<Pane> cockpit;
+@@ -696,11 +712,19 @@
+             event.keys[modifiers[i]]=char(0x80);
+         }
+         event.events.push_back({key,true});
+-        Buffered(event);
++        if (std::this_thread::get_id()==cockpitThread) {
++            Buffered(event);
++        } else {
++            // A vessel key handler can create or replace meshes. Run it on the
++            // simulation thread, which owns the graphics context.
++            std::lock_guard<std::mutex> lock(simulatedKeyMutex);
++            pendingBufferedKeys.push_back(std::move(event));
++        }
+         return true;
+     }
+     bool ImmediateKeys(const char *keys,bool runningOnly) override {
+         if ((runningOnly && !running) || !keys) return false;
++        std::lock_guard<std::mutex> lock(simulatedKeyMutex);
+         for (std::size_t i=0;i<simulatedKeys.size();++i) simulatedKeys[i]|=keys[i];
+         return true;
+     }
+@@ -1117,7 +1141,7 @@
+     Vector NonsphericalAcceleration(const Vector& position,const CelestialBody* reference) const override {return SingleGacc_perturbation(position,reference);}
+     void TraceAllocation(const char*,int) override {} // No memory-allocation diagnostic sink selected.
+     Config& Configuration() const override {return const_cast<Config&>(settings);}
+-    const char* Context() const override {return nullptr;}
++    const char* Context() const override {return scenarioState ? scenarioState->Context() : nullptr;}
+     std::filesystem::path ConfigDirectory(const char* path) const override {
+         return config.ContainsDirectory(path) ? config.ResolveDirectory(path) : config.Root()/ResourceResolver::Normalize(path);
+     }
+@@ -1451,7 +1475,16 @@
+         return text.str();
+     }
+     void Step(double dt) {
+-        observationTick=completedTicks;Commands("before");Buffered(input);InputRecord();
++        observationTick=completedTicks;
++#ifdef ORBITER_NATIVE_COCKPIT
++        std::vector<FlightInput> bufferedKeys;
++        {
++            std::lock_guard<std::mutex> lock(simulatedKeyMutex);
++            bufferedKeys.swap(pendingBufferedKeys);
++        }
++        for (auto& event:bufferedKeys) Buffered(event);
++#endif
++        Commands("before");Buffered(input);InputRecord();
+         const bool wasRunning=running;if(stepOnce){running=true;stepOnce=false;}
+         render.paused=!running;
+ #ifdef ORBITER_NATIVE_COCKPIT
+@@ -1461,10 +1494,13 @@
+ #endif
+ #ifdef ORBITER_NATIVE_COCKPIT
+         FlightInput snapshot=input;
+-        for (std::size_t i=0;i<simulatedKeys.size();++i) snapshot.keys[i]|=simulatedKeys[i];
++        {
++            std::lock_guard<std::mutex> lock(simulatedKeyMutex);
++            for (std::size_t i=0;i<simulatedKeys.size();++i) snapshot.keys[i]|=simulatedKeys[i];
++            if(running) simulatedKeys.fill(0);
++        }
+         HandleCockpitSystemKeys(controls.keymap,snapshot.keys.data(),force);
+         if(running) {
+-            simulatedKeys.fill(0);
+             controls.Immediate(*render.focus,time,snapshot);
+         }
+ #else
+--- a/Src/Orbiter/Production/NativeRenderApi.cpp
++++ b/Src/Orbiter/Production/NativeRenderApi.cpp
+@@ -129,8 +129,14 @@
+ void validateCreation(const char* name,const char* classname) {
+     // Vessel headers preserve interior spaces, as used by NASSP crew and ALSEP.
+     if(!name || !*name || std::strlen(name)>=64 || name[0]==' ' || name[std::strlen(name)-1]==' ' ||
+-       !classname || !*classname || std::strpbrk(name,"\r\n\t:;,/\\") ||
++       !classname || !*classname || std::strpbrk(name,"\r\n\t:;,") ||
+        GetNativeRenderContext().world->GetVessel(name,true))throw std::runtime_error("Invalid or duplicate native vessel name/class");
++    // The legacy Stage module uses its vessel name as a relative mesh path.
++    if (std::strpbrk(name,"/\\")) {
++        if (ResourceResolver::Normalize(classname)!="stage")
++            throw std::runtime_error("Path separators are only allowed in legacy Stage vessel names");
++        ResourceResolver::Normalize(name);
++    }
+ }
+ }
+ OBJHANDLE oapiSetFocusObject(OBJHANDLE handle) {
+@@ -559,6 +565,7 @@
+     ifstream ifs(resources->Contains(relative)?resources->Resolve(relative):resources->Root()/relative);
+ 	Mesh *mesh = new Mesh; GetRigidBodyServices().TraceAllocation(__FILE__,__LINE__);
+ 	ifs >> *mesh;
++	if (ifs && mesh->nGroup()) mesh->SetName(fname);
+ 	return (MESHHANDLE)mesh;
+ }
+ 
+--- a/OVP/OGLClient/Scene.cpp
++++ b/OVP/OGLClient/Scene.cpp
+@@ -144,7 +144,7 @@
+ 	*/
+ }
+ 
+-void Scene::CheckVisual (OBJHANDLE hObj)
++void Scene::CheckVisual (OBJHANDLE hObj, bool visibleOnly)
+ {
+ 	VECTOR3 pos;
+ 	oapiGetGlobalPos (hObj, &pos);
+@@ -153,6 +153,7 @@
+ 	double apprad = (rad*viewH)/(dst*cam->GetTanAp());
+ 	// apparent radius of the object in units of viewport pixels
+ 
++	if (visibleOnly && apprad <= 2.0) return;
+ 	VOBJREC *pv = FindVisual (hObj);
+ 	if (!pv) pv = AddVisualRec (hObj);
+ 
+@@ -297,10 +298,14 @@
+ void Scene::Update ()
+ {
+ 	cam->Update (); // update camera parameters
+-	// An internal view needs its focus visual on the first frame. The round-
+-	// robin check below can otherwise leave the stock cockpit absent until
+-	// every Solar System body has been visited (over forty frames in Sol).
+-	if(oapiCameraInternal())CheckVisual(oapiGetFocusObject());
++	// Show the initial camera surroundings immediately. Keep the normal
++	// round-robin updates for distant objects and subsequent frames.
++	if (firstVisibilityCheck) {
++		firstVisibilityCheck = false;
++		for (oapi::UInt32 i = 0; i < oapiGetObjectCount(); ++i)
++			CheckVisual(oapiGetObjectByIndex(i), true);
++	}
++	if (OBJHANDLE focus = oapiGetFocusObject()) CheckVisual(focus);
+ 	// Creation notifications precede engine PostCreation/finalization. Register
+ 	// immediately, then refresh visibility with the finalized body/current camera.
+ 	for (auto body:pendingVessels) CheckVisual(body);
+@@ -672,6 +677,8 @@
+ 
+ 	// render static engine exhaust
+ 	Renderer::PushBool(Renderer::BLEND, true);
++	// Translucent beacons and plume quads must not occlude subsequent smoke.
++	Renderer::PushDepthMask(false);
+ 
+ 	for (pv = vobjFirst; pv; pv = pv->next) {
+ 		if (!pv->vobj->IsActive()) continue;
+@@ -708,6 +715,7 @@
+ 
+ 	glBindTexture(GL_TEXTURE_2D, 0);
+ 
++	Renderer::PopDepthMask();
+ 	Renderer::PopBool();
+ 
+ 	// render the internal parts of the focus object in a separate render pass
+--- a/OVP/OGLClient/Scene.h
++++ b/OVP/OGLClient/Scene.h
+@@ -56,7 +56,7 @@
+ 	inline const int ViewH() const { return viewH; }
+ 	// return viewport dimensions
+ 
+-	void CheckVisual (OBJHANDLE hObj);
++	void CheckVisual (OBJHANDLE hObj, bool visibleOnly = false);
+ 	// checks if hObj is within visual range, and creates or
+ 	// deletes the associated vObject as required.
+ 
+@@ -138,6 +138,7 @@
+ 	OGLCamera *cam;               // camera object
+ 	OGLCelestialSphere *csphere;  // celestial sphere background
+ 	AtmosphereRenderer atmosphere;
++	bool firstVisibilityCheck = true;
+ 	int iVCheck;             // index of last object checked for visibility
+ 	std::vector<OBJHANDLE> pendingVessels;
+ //	uint32_t zclearflag;          // z and stencil buffer clear flag
+--- a/OVP/OGLClient/VVessel.cpp
++++ b/OVP/OGLClient/VVessel.cpp
+@@ -175,6 +175,10 @@
+ 		if ((hMesh = vessel->GetMeshTemplate (idx)) && (mesh = mmgr->GetMesh (hMesh))) {
+ 			// copy from preloaded template
+ 			meshlist[idx].mesh = new OGLMesh (*mesh);
++		} else if (hMesh) {
++			// A private template already contains the vessel's live skin handles.
++			// Copy its geometry directly, without releasing a temporary CPU mesh.
++			meshlist[idx].mesh = new OGLMesh(hMesh);
+ 		} else if (hMesh = vessel->CopyMeshFromTemplate (idx)) {
+ 			// load on the fly and discard after copying
+ 			meshlist[idx].mesh = new OGLMesh (hMesh);
+@@ -230,6 +234,10 @@
+ 	VECTOR3 ofs;
+ 	if ((hMesh = vessel->GetMeshTemplate (idx)) && (mesh = mmgr->GetMesh (hMesh))) {
+ 		meshlist[idx].mesh = new OGLMesh (*mesh);
++	} else if (hMesh) {
++		// A private template already contains the vessel's live skin handles.
++		// Copy its geometry directly, without releasing a temporary CPU mesh.
++		meshlist[idx].mesh = new OGLMesh(hMesh);
+ 	} else if (hMesh = vessel->CopyMeshFromTemplate (idx)) {
+ 		meshlist[idx].mesh = new OGLMesh (hMesh);
+ 		oapiDeleteMesh (hMesh);
+--- a/OVP/OGLClient/OGLMesh.cpp
++++ b/OVP/OGLClient/OGLMesh.cpp
+@@ -54,8 +54,7 @@
+ 	bModulateMatAlpha = false;
+ 	nGrp = 0;
+ 	nTex = nt;
+-	Tex = new OGLTexture *[nTex];
+-	Tex[0] = 0;
++	Tex = new OGLTexture *[nTex]{};
+ 	nMtrl = nm;
+ 	Mtrl = new OGLMaterial[nMtrl];
+ }
+@@ -95,7 +94,7 @@
+ 	Tex[0] = 0; // 'no texture'
+ 	for (i = 1; i < nTex; i++) {
+ 		Tex[i] = (OGLTexture *)oapiGetTextureHandle (hMesh, i);
+-		// no deep copy here - texture templates shouldn't be modified by vessels
++		if (Tex[i]) Tex[i]->AddRef();
+ 	}
+ 	nMtrl = oapiMeshMaterialCount (hMesh);
+ 	if (nMtrl)
+@@ -121,7 +120,7 @@
+ 	Tex = new OGLTexture *[nTex];
+ 	for (i = 0; i < nTex; i++) {
+ 		Tex[i] = mesh.Tex[i];
+-		// no deep copy here - texture templates shouldn't be modified by vessels
++		if (Tex[i]) Tex[i]->AddRef();
+ 	}
+ 	nMtrl = mesh.nMtrl;
+ 	if (nMtrl)
+@@ -132,7 +131,8 @@
+ OGLMesh::~OGLMesh ()
+ {
+ 	ClearGroups();
+-	if (nTex) delete []Tex;
++	for (int i = 0; i < nTex; ++i) if (Tex[i]) Tex[i]->Release();
++	delete []Tex;
+ 	delete []Mtrl;
+ }
+ 
+@@ -537,8 +537,10 @@
+ bool OGLMesh::SetTexture (int texidx, SURFHANDLE tex)
+ {
+ 	if (texidx < 0 || texidx >= nTex) return false;
+-	// do we need to release the previous texture here?
+-	Tex[texidx] = (OGLTexture *)tex;
++	auto *next = static_cast<OGLTexture *>(tex);
++	if (next) next->AddRef();
++	if (Tex[texidx]) Tex[texidx]->Release();
++	Tex[texidx] = next;
+ 	return true;
+ }
+ 
+@@ -589,8 +591,11 @@
+ 		meshShader->SetFloat("u_ModulateAlpha", 0.0);
+ 	}
+ 
+-	int g, j, n, mi, pmi, ti, pti, uflag, wrap, zb = 0, owrap = 0;
++	int g, j, n, mi, pmi = -1, ti, pti = -1, uflag, wrap, zb = 0, owrap = 0;
+ 	bool skipped = false;
++	meshShader->SetInt("u_Textured", 0);
++	meshShader->SetInt("u_NormalMap", 0);
++	glActiveTexture(GL_TEXTURE0);
+ 	bool texstage[MAXTEX] = {false};
+ //	bool specular = false;
+ 	bool lighting = true;
+@@ -642,17 +647,18 @@
+ 			} else tx = nullptr;
+             if(tx == nullptr) {
+                 glBindTexture(GL_TEXTURE_2D,  0);
+-                meshShader->SetFloat("u_Textured", 0.0);
++                meshShader->SetInt("u_NormalMap", 0);
++                meshShader->SetInt("u_Textured", 0);
+             } else {
+ 
+-				if(tx->m_NormTexId) {
++				if(tx->NormalMap()) {
+ 					// Bind our normal texture in Texture Unit 1
+ 					glActiveTexture(GL_TEXTURE1);
+ 					glBindTexture(GL_TEXTURE_2D, tx->m_NormTexId);
+ 					meshShader->SetInt("normalMap", 1);
+-	                meshShader->SetFloat("u_NormalMap", 1.0);
++	                meshShader->SetInt("u_NormalMap", 1);
+ 				} else {
+-	                meshShader->SetFloat("u_NormalMap", 0.0);
++	                meshShader->SetInt("u_NormalMap", 0);
+ 				}
+ 
+ 
+--- a/OVP/OGLClient/Texture.cpp
++++ b/OVP/OGLClient/Texture.cpp
+@@ -246,6 +246,21 @@
+ 
+ // =======================================================================
+ 
++// A DDS may legally stop before 1x1. SOIL's direct loader uploads the authored
++// levels but leaves the GL maximum at its default, making such textures incomplete.
++static void limitDdsMipLevels(GLuint id, const unsigned char *header, size_t size)
++{
++    if (size < 32 || std::memcmp(header, "DDS ", 4) != 0) return;
++    const uint32_t levels = uint32_t(header[28]) | (uint32_t(header[29]) << 8) |
++                            (uint32_t(header[30]) << 16) | (uint32_t(header[31]) << 24);
++    if (levels < 2 || levels > 32) return;
++    GLint previous = 0;
++    glGetIntegerv(GL_TEXTURE_BINDING_2D, &previous);
++    glBindTexture(GL_TEXTURE_2D, id);
++    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAX_LEVEL, GLint(levels - 1));
++    glBindTexture(GL_TEXTURE_2D, previous);
++}
++
+ bool TextureManager::LoadTexture (const char *fname, OGLTexture **ppdds, uint32_t flags)
+ {
+     if (!fname || !ppdds) return false;
+@@ -259,12 +274,13 @@
+     for(const auto &probe:paths) {
+         std::string candidate;if(!RendererResolveFilePath(probe,candidate))continue;
+         FILE *file=RendererOpenFile(candidate.c_str(),"rb");if(!file)continue;
+-        unsigned char signature[4]{};size_t count=fread(signature,1,4,file);fclose(file);
++        unsigned char signature[32]{};size_t count=fread(signature,1,sizeof(signature),file);fclose(file);
+         // Stock BMP content may carry a .dds suffix. Trust bytes, not extension.
+         GLuint id=count>=2 && signature[0]=='B' && signature[1]=='M'
+           ? loadBMPTexture(candidate.c_str())
+           : SOIL_load_OGL_texture(candidate.c_str(),SOIL_LOAD_AUTO,SOIL_CREATE_NEW_ID,options,0);
+         if(!id)return false;
++        if (options & SOIL_FLAG_DDS_LOAD_DIRECT) limitDdsMipLevels(id, signature, count);
+         auto texture=new OGLTexture;texture->m_TexId=id;texture->m_RefCnt=1;texture->m_InCache=false;
+         texture->m_file=candidate;texture->InitSize();*ppdds=texture;Evidence::Asset(candidate.c_str());
+         return true;
+@@ -1079,6 +1095,34 @@
+     return false;
+ }
+ 
++GLuint OGLTexture::NormalMap()
++{
++    if (normalMapChecked || m_file.empty()) return m_NormTexId;
++    normalMapChecked = true;
++    const std::filesystem::path base(m_file);
++    if (base.extension() != ".dds" && base.extension() != ".DDS") return 0;
++    const auto sibling = base.parent_path() / (base.stem().string() + "_norm.dds");
++    std::string resolved;
++    if (!RendererResolveFilePath(sibling.string(), resolved)) return 0;
++    // Accept RGB and BC1 normal maps. Signed two-channel DDS needs a
++    // different decoder and must not be sampled as RGB.
++    FILE *file = RendererOpenFile(resolved.c_str(), "rb");
++    if (!file) return 0;
++    unsigned char header[128];
++    const auto count = std::fread(header, 1, sizeof(header), file);
++    std::fclose(file);
++    if (count != sizeof(header) || std::memcmp(header, "DDS ", 4)) return 0;
++    const bool rgb = (header[80] & 0x40) && (header[88] == 24 || header[88] == 32);
++    if (!rgb && std::memcmp(header + 84, "DXT1", 4)) return 0;
++    m_NormTexId = SOIL_load_OGL_texture(resolved.c_str(), SOIL_LOAD_AUTO, SOIL_CREATE_NEW_ID,
++        SOIL_FLAG_TEXTURE_REPEATS | SOIL_FLAG_MIPMAPS | SOIL_FLAG_DDS_LOAD_DIRECT, 0);
++    if (m_NormTexId) {
++        limitDdsMipLevels(m_NormTexId, header, count);
++        Evidence::Asset(resolved.c_str());
++    }
++    return m_NormTexId;
++}
++
+ void OGLTexture::InitSize()
+ {
+ 	Renderer::CheckError("InitSize");
+--- a/OVP/OGLClient/Texture.h
++++ b/OVP/OGLClient/Texture.h
+@@ -25,6 +25,8 @@
+ 	OGLTexture();
+ 	GLuint m_TexId;
+ 	GLuint m_NormTexId;
++	bool normalMapChecked = false;
++	GLuint NormalMap();
+ 	GLuint m_FBO;
+ 	GLuint m_RBO;
+ 	unsigned int m_RefCnt;
+--- a/OVP/OGLClient/Native/LinuxAdapter.cpp
++++ b/OVP/OGLClient/Native/LinuxAdapter.cpp
+@@ -354,6 +354,10 @@
+     requestedWindowWidth=1280;requestedWindowHeight=720;
+     auto* configuration=GetNativeRenderContext().configuration;
+     require(configuration,"Native window requires production configuration");
++    int samples = 0;
++    if (configuration->GetInt("OpenGLSamples", samples) &&
++        (samples == 2 || samples == 4 || samples == 8))
++        glfwWindowHint(GLFW_SAMPLES, samples);
+     const bool configuredWidth=configuration->GetInt("WindowWidth",requestedWindowWidth);
+     const bool configuredHeight=configuration->GetInt("WindowHeight",requestedWindowHeight);
+     require(requestedWindowWidth>=320 && requestedWindowWidth<=16384 && requestedWindowHeight>=200 && requestedWindowHeight<=16384,
+--- a/OVP/OGLClient/Native/NativeEvidence.cpp
++++ b/OVP/OGLClient/Native/NativeEvidence.cpp
+@@ -43,10 +43,11 @@
+     events=output("visual-events.csv");events<<"frame,event,object,type\n";assets=output("loaded-assets.txt");
+     visualMeshes=output("visual-meshes.csv");visualMeshes<<"frame,object,class,module_version,index,name,groups,materials,textures,thrusters\n";
+     int width,height;g_client->GetViewportSize(&width,&height);auto info=output("renderer-info.json");
++    GLint samples = 0; glGetIntegerv(GL_SAMPLES, &samples);
+     info<<"{\"vendor\":"<<std::quoted(reinterpret_cast<const char*>(glGetString(GL_VENDOR)))
+         <<",\"renderer\":"<<std::quoted(reinterpret_cast<const char*>(glGetString(GL_RENDERER)))
+         <<",\"version\":"<<std::quoted(reinterpret_cast<const char*>(glGetString(GL_VERSION)))
+-        <<",\"client_width\":"<<width<<",\"client_height\":"<<height<<"}\n";
++        <<",\"samples\":"<<samples<<",\"client_width\":"<<width<<",\"client_height\":"<<height<<"}\n";
+ }
+ void Presented() {if(enabled)++presents;}
+ void End(bool deleted) {
+--- a/OVP/OGLClient/shaders/Mesh.fs
++++ b/OVP/OGLClient/shaders/Mesh.fs
+@@ -11,25 +11,26 @@
+ in vec2 TexCoord;
+ in vec3 FragPos;
+ in vec3 Normal;
+-in vec3 Tangent;
+ in float flogz;
+ uniform bool u_NormalMap;
+ 
+ vec3 CalcNormal()
+ {
+     vec3 N = normalize(Normal);
+-    vec3 T = normalize(Tangent);
+-    T = normalize(T - dot(T, N) * N);
+-    vec3 B = cross(T, N);
+-
+-    vec3 nMap = 2.0 * texture(normalMap, TexCoord).rgb - 1.0;
+-
+-//    if (dot(cross(N, T), B) < 0.0f){
+-//        T = T * -1.0f;
+-//    }
+-
+-    mat3 TBN = mat3(T, B, N);
+-    return normalize(TBN * nMap);
++    // Build the tangent frame from this triangle's actual UV orientation.
++    vec3 px = dFdx(FragPos), py = dFdy(FragPos);
++    vec2 ux = dFdx(TexCoord), uy = dFdy(TexCoord);
++    float det = ux.x * uy.y - ux.y * uy.x;
++    vec3 tangent = (px * uy.y - py * ux.y) * sign(det);
++    tangent -= N * dot(N, tangent);
++    if (abs(det) < 1e-12 || dot(tangent, tangent) < 1e-14) return N;
++    vec3 T = normalize(tangent);
++    vec3 B = cross(N, T);
++    vec3 bitangent = (py * ux.x - px * uy.x) * sign(det);
++    if (dot(B, bitangent) < 0.0) B = -B;
++    vec3 sampleNormal = texture(normalMap, TexCoord).rgb;
++    return normalize(T * (2.0 * sampleNormal.x - 1.0) +
++                     B * (2.0 * sampleNormal.y - 1.0) + N * sampleNormal.z);
+ }
+ 
+ void main()
+--- a/OVP/OGLClient/shaders/Mesh.vs
++++ b/OVP/OGLClient/shaders/Mesh.vs
+@@ -8,11 +8,9 @@
+ 
+ uniform mat4 u_ViewProjection;
+ uniform mat4 u_Model;
+-uniform bool u_NormalMap;
+ out vec2 TexCoord;
+ out vec3 FragPos;
+ out vec3 Normal;
+-out vec3 Tangent;
+ out float flogz;
+ 
+ void main()
+@@ -23,6 +21,4 @@
+    	TexCoord = a_TexCoord;
+     FragPos = vec3(u_Model * vec4(a_Position, 1.0));
+     Normal = mat3(transpose(inverse(u_Model))) * a_Normal;
+-    if(u_NormalMap)
+-        Tangent = mat3(transpose(inverse(u_Model))) * a_Tangent;  
+ }
+--- a/OVP/OGLClient/cloudmgr2.cpp
++++ b/OVP/OGLClient/cloudmgr2.cpp
+@@ -93,7 +93,8 @@
+ void CloudTile::Render ()
+ {
+ //	TileManager2<CloudTile>::Dev()->SetTexture (0, tex);
+-	if (!mesh) return; // DEBUG : TEMPORARY
++	// Cloud tile textures can still be unavailable after mesh creation.
++	if (!mesh || !tex) return;
+ 	if(!mesh->VAO) {
+ 		if (state & TILE_VALID) {
+ 			mesh->Upload();
+--- a/OVP/OGLClient/surfmgr2.cpp
++++ b/OVP/OGLClient/surfmgr2.cpp
+@@ -500,7 +500,8 @@
+ 	//static float spec_base = 0.4f; // 0.95f;
+ 	//static D3DMATERIAL7 pmat, watermat = {{1,1,1,1},{1,1,1,1},{spec_base*1.2f,spec_base*1.0f,spec_base*0.8f,1},{0,0,0,0},50.0f};
+ 
+-	if (!mesh) return; // DEBUG : TEMPORARY
++	// A tile can have elevation data before a surface texture is available.
++	if (!mesh || !tex) return;
+ 	if(!mesh->VAO) {
+ 		if (state & TILE_VALID) {
+ 			mesh->Upload();
+--- a/Src/Orbiter/Vessel.cpp
++++ b/Src/Orbiter/Vessel.cpp
+@@ -498,6 +498,7 @@
+ 	}
+ 
+ 	GetItemBool   (ifs, "EnableFocus", enablefocus);
++	GetItemBool   (ifs, "LegacyAirfoilLoads", legacyAirfoilLoads);
+ 	GetItemReal   (ifs, "Size", size);
+ 	GetItemReal   (ifs, "ClipRadius", clipradius);
+ 	GetItemReal   (ifs, "Mass", emass);
+@@ -955,6 +956,38 @@
+ 
+ // ==============================================================
+ 
++void Vessel::SetPropagator (int &plevel, int &nstep) const
++{
++	VesselBase::SetPropagator(plevel, nstep);
++	if (!bSurfaceContact || !bDynamicGroundContact)
++		return;
++
++	const double minPMI = std::min({pmi.x, pmi.y, pmi.z});
++	if (mass <= 0.0 || minPMI <= 0.0)
++		return;
++
++	// A contact force also rotates the vessel about its centre of mass.
++	// Bound the spring and damping rates using that point's maximum
++	// effective inverse mass, summed over the possible contacts.
++	double stiffnessRateSquared = 0.0;
++	double dampingRate = 0.0;
++	for (oapi::UInt32 i = 0; i < ntouchdown_vtx; ++i) {
++		const auto &point = touchdown_vtx[i];
++		const double inverseMass = (1.0 + point.pos.length2()/minPMI)/mass;
++		stiffnessRateSquared += std::max(0.0, point.stiffness)*inverseMass;
++		dampingRate += std::max(0.0, point.damping)*inverseMass;
++	}
++
++	// Use at least one sample per spring radian and per two damping time
++	// constants, with a bounded extra cost during time acceleration.
++	constexpr double maxAdaptiveSubsteps = 128.0;
++	const double rate = std::max(std::sqrt(stiffnessRateSquared), dampingRate/2.0);
++	const double required = GetRigidBodyServices().Time().SimDT * rate;
++	nstep = std::max(nstep, static_cast<int>(std::ceil(std::min(required, maxAdaptiveSubsteps))));
++}
++
++// ==============================================================
++
+ void Vessel::GetIntermediateMoments (Vector &acc, Vector &tau, const StateVectors &state, double tfrac, double dt)
+ {
+ 	// TODO: Move this up to VesselBase
+@@ -962,7 +995,7 @@
+ 	Vector M(Amom_add); // angular momentum excluding gravity gradient torque and ground contact torques
+ 	collision_during_update |=
+ 		AddSurfaceForces (&F, &M, &state, tfrac, dt, update_with_collision); // add ground contact forces and moments
+-	if (&state != s0 && nairfoil && sp.is_in_atm && fstatus == FLIGHTSTATUS_FREEFLIGHT && !supervessel)
++	if (!legacyAirfoilLoads && &state != s0 && nairfoil && sp.is_in_atm && fstatus == FLIGHTSTATUS_FREEFLIGHT && !supervessel)
+ 		AddAerodynamicCorrection (F, M, state, dt);
+ 	RigidBody::GetIntermediateMoments (acc, tau, state, tfrac, dt);  // get gravitational component
+ 	acc += mul (state.Q, F/mass);
+@@ -6379,7 +6412,7 @@
+ 				bool savedCanStabilise = bCanUpdateStabilised;
+ 				if (collisionCooldownT > GetRigidBodyServices().Time().SimT0)
+ 					bCanUpdateStabilised = false;
+-				if (nairfoil && sp.is_in_atm) {
++				if (!legacyAirfoilLoads && nairfoil && sp.is_in_atm) {
+ 					Vector tau;
+ 					GetIntermediateMoments (acc, tau, *s0, 0.0, GetRigidBodyServices().Time().SimDT);
+ 					arot = EulerInv_full (tau, s0->omega);
+@@ -7708,18 +7741,29 @@
+ 	bool needlabel;
+ 
+ 	switch (fstatus) {
+-	case FLIGHTSTATUS_LANDED:
++	case FLIGHTSTATUS_LANDED: {
+ 		ofs << "  STATUS Landed " << proxyplanet->Name() << endl;
+ 		if (proxybase && (pad = proxybase->LandedAtPad (this)) >= 0)
+ 			ofs << "  BASE " << proxybase->Name() << ':' << pad+1 << endl;
+-		ofs << "  POS " << setprecision(7) << sp.lng*DEG << ' ' << sp.lat*DEG << endl;
++		double lng = sp.lng, lat = sp.lat, alt = sp.alt;
++		// Modules may temporarily shift the origin while writing their state.
++		// Use the shifted position when it differs from the cached surface anchor.
++		const Vector pos = proxyplanet->GlobalToLocal (GPos());
++		constexpr double positionToleranceSquared = 1e-8; // (0.1 mm)^2
++		if ((pos - sp.ploc).length2() > positionToleranceSquared) {
++			double rad;
++			proxyplanet->LocalToEquatorial (pos, lng, lat, rad);
++			alt = rad - proxyplanet->Size() - proxyplanet->Elevation (lng, lat);
++		}
++		ofs << "  POS " << setprecision(7) << lng*DEG << ' ' << lat*DEG << endl;
+ 		ofs << "  HEADING " << setprecision(2) << sp.dir*DEG << endl;
+-		ofs << "  ALT " << setprecision(3) << sp.alt << endl;
++		ofs << "  ALT " << setprecision(3) << alt << endl;
+ 		// new: save Euler angles of horizon-local rotation matrix
+ 		ofs << "  AROT " << setprecision(3) <<  DEG*atan2 (land_rot.m23, land_rot.m33) << ' '
+ 											<< -DEG*asin  (land_rot.m13) << ' '
+ 							                <<  DEG*atan2 (land_rot.m12, land_rot.m11) << endl;
+ 		break;
++	}
+ 	case FLIGHTSTATUS_FREEFLIGHT:
+ 		if (cbody) {
+ 			ofs << "  STATUS Orbiting " << cbody->Name() << endl;
+--- a/Src/Orbiter/Vessel.h
++++ b/Src/Orbiter/Vessel.h
+@@ -1314,6 +1314,8 @@
+ 
+ 	void HoverHoldAltitude ();
+ 
++	void SetPropagator (int &plevel, int &nstep) const override;
++
+ 	bool CheckSurfaceContact () const;
+ 	// Returns true if any part of the vessel is in contact with a planet surface
+ 	// Should be called only after update phase, and assumes that sp is up to date.
+@@ -1631,6 +1633,7 @@
+ 	oapi::UInt32 ctrlsurfmode;          // disable/enable airfoil control surfaces. bit0=elevator, bit1=rudder, bit2=aileron
+ 
+ 	bool nosesteering;           // nosewheel steering active?
++	bool legacyAirfoilLoads = false; // evaluate airfoils once per step, as in Orbiter 2016
+ 	double nosewheeldir;         // nosewheel orientation (-1..1)
+ 
+ 	double E0_comp;              // compression energy due to surface impact at current time step

@@ -1,0 +1,770 @@
+{
+ "Config/GC/spacex_starship_spacex_booster.cfg": {
+  "member": "Config/GC/spacex_starship_spacex_booster.cfg",
+  "sha256": "7023b6cfcaad79d75c5559b35485380ca430dbcb7ad03c6fae65af937d1fa83e"
+ },
+ "Config/GC/spacex_starship_spacex_starship.cfg": {
+  "member": "Config/GC/spacex_starship_spacex_starship.cfg",
+  "sha256": "0541cd63e78d5476e9f5f5c2c2cc177bdcb9d26f6ab0a17b0d47e1602da9c61d"
+ },
+ "Config/GC/spacex_starship_spacex_starship_2.cfg": {
+  "member": "Config/GC/spacex_starship_spacex_starship_2.cfg",
+  "sha256": "0541cd63e78d5476e9f5f5c2c2cc177bdcb9d26f6ab0a17b0d47e1602da9c61d"
+ },
+ "Config/GC/spacex_starship_spacex_starship_legs.cfg": {
+  "member": "Config/GC/spacex_starship_spacex_starship_legs.cfg",
+  "sha256": "0541cd63e78d5476e9f5f5c2c2cc177bdcb9d26f6ab0a17b0d47e1602da9c61d"
+ },
+ "Config/GC/spacex_starship_spacex_tanker.cfg": {
+  "member": "Config/GC/spacex_starship_spacex_tanker.cfg",
+  "sha256": "0541cd63e78d5476e9f5f5c2c2cc177bdcb9d26f6ab0a17b0d47e1602da9c61d"
+ },
+ "Config/GC/spacex_starship_spacex_tanker_2.cfg": {
+  "member": "Config/GC/spacex_starship_spacex_tanker_2.cfg",
+  "sha256": "0541cd63e78d5476e9f5f5c2c2cc177bdcb9d26f6ab0a17b0d47e1602da9c61d"
+ },
+ "Config/Vessels/spacex_starship/100k_sat.cfg": {
+  "member": "Config/Vessels/spacex_starship/100k_sat.cfg",
+  "sha256": "b35127d4c0d55177abe3bad06f3b182e228ebbe4000b43db28d7d33c53c33591"
+ },
+ "Config/Vessels/spacex_starship/15k_sat.cfg": {
+  "member": "Config/Vessels/spacex_starship/15k_sat.cfg",
+  "sha256": "4f78066f900e78c637ad0fd1d605280a390ab1603f9b1ac2f267ee4ce80a84ae"
+ },
+ "Config/Vessels/spacex_starship/25k_sat.cfg": {
+  "member": "Config/Vessels/spacex_starship/25k_sat.cfg",
+  "sha256": "da47916fbced152c6a79275960bd91b45e042e7f2e94c2a8025a755c6fddc94a"
+ },
+ "Config/Vessels/spacex_starship/50k_sat.cfg": {
+  "member": "Config/Vessels/spacex_starship/50k_sat.cfg",
+  "sha256": "e0a28bee0a7e505a4d29b05c7a55e399c85ee5b5d5e5d6cd8224b76f700d3259"
+ },
+ "Config/Vessels/spacex_starship/asds.cfg": {
+  "member": "Config/Vessels/spacex_starship/asds.cfg",
+  "sha256": "5d2254355eb75c4b523c5c723dd382da83578bdf4080e7c320c4d75692fa888d"
+ },
+ "Config/Vessels/spacex_starship/bc_pad.cfg": {
+  "member": "Config/Vessels/spacex_starship/bc_pad.cfg",
+  "sha256": "d825409977308eb3a220dba490b0bed8b6e3781ccb946c46cddef7da0e325743"
+ },
+ "Config/Vessels/spacex_starship/bc_tower.cfg": {
+  "member": "Config/Vessels/spacex_starship/bc_tower.cfg",
+  "sha256": "bf26141b0707462bec866049a85eb527bbac4e95a18d9859d54b21f7a59a2f0e"
+ },
+ "Config/Vessels/spacex_starship/landingpad.cfg": {
+  "member": "Config/Vessels/spacex_starship/landingpad.cfg",
+  "sha256": "a70ed2dab19bd960a87e71fbdf5572f7edaffb2d1927662cb532ee97721c9fe1"
+ },
+ "Config/Vessels/spacex_starship/spacex_booster.cfg": {
+  "member": "Config/Vessels/spacex_starship/spacex_booster.cfg",
+  "sha256": "d6b85414b29d89f9ad5c5b63b97cebd2f7e0ba4467395531d31b1d962269a79e"
+ },
+ "Config/Vessels/spacex_starship/spacex_starship.cfg": {
+  "member": "Config/Vessels/spacex_starship/spacex_starship.cfg",
+  "sha256": "cb28d765b6c2477aa96654cadb13f22b088f34d5537bff5b9e32b1eeed3ac0fb"
+ },
+ "Config/Vessels/spacex_starship/spacex_starship_2.cfg": {
+  "member": "Config/Vessels/spacex_starship/spacex_starship_2.cfg",
+  "sha256": "1ceca51507c0a8186eedfb855d29383a87801d663019e2fc0aa10a743239180d"
+ },
+ "Config/Vessels/spacex_starship/spacex_starship_legs.cfg": {
+  "member": "Config/Vessels/spacex_starship/spacex_starship_legs.cfg",
+  "sha256": "986426ae1a9d184da7284febac1c6b20d62b1b0090a99b106f96c50499960795"
+ },
+ "Config/Vessels/spacex_starship/spacex_tanker.cfg": {
+  "member": "Config/Vessels/spacex_starship/spacex_tanker.cfg",
+  "sha256": "1c44f730de235387b39b6cc6824008615824f0affd79dd9d4c113f255bd3a4f5"
+ },
+ "Config/Vessels/spacex_starship/spacex_tanker_2.cfg": {
+  "member": "Config/Vessels/spacex_starship/spacex_tanker_2.cfg",
+  "sha256": "48bbc32f943612165c5664ee8245868f90850bfbd5ca266fa4f1179987e049c8"
+ },
+ "Orbitersdk/samples/spacex_starship/asds.cpp": {
+  "member": "Orbitersdk/samples/spacex_starship/asds.cpp",
+  "sha256": "1868a0a2d35e82b9753f8e83bf74617604c600c927857d25090ba78c09fbab1e"
+ },
+ "Orbitersdk/samples/spacex_starship/bc_pad.cpp": {
+  "member": "Orbitersdk/samples/spacex_starship/bc_pad.cpp",
+  "sha256": "a4355e9201b081f1292cfa8cddab3ebf15a7bd21b2e5e443f0cd14a68eddeafc"
+ },
+ "Orbitersdk/samples/spacex_starship/bc_tower.cpp": {
+  "member": "Orbitersdk/samples/spacex_starship/bc_tower.cpp",
+  "sha256": "71ea1faeeb124d1356397e4129f8b7b98b3a483f291116c1dfac3d1de8a0d2d5"
+ },
+ "Orbitersdk/samples/spacex_starship/landingpad.cpp": {
+  "member": "Orbitersdk/samples/spacex_starship/landingpad.cpp",
+  "sha256": "15377efe1be4f971e4b7b47ecf67492e6a8ff043d60d04175e126370eb7b9b8b"
+ },
+ "Orbitersdk/samples/spacex_starship/ss_booster.cpp": {
+  "member": "Orbitersdk/samples/spacex_starship/ss_booster.cpp",
+  "sha256": "4114df6eaf29c1b331bd7a02f71477b85ba078096873ab648db7ba9105c073b8"
+ },
+ "Orbitersdk/samples/spacex_starship/ss_upper.cpp": {
+  "member": "Orbitersdk/samples/spacex_starship/ss_upper.cpp",
+  "edits": [
+   [
+    11,
+    11,
+    [
+     "#if defined(SPACEX_NATIVE)",
+     "#include <OrbiterSoundSDK40.h>",
+     "#else"
+    ]
+   ],
+   [
+    12,
+    12,
+    [
+     "#endif"
+    ]
+   ],
+   [
+    13,
+    13,
+    [
+     "#include <cerrno>",
+     "#include <cctype>",
+     "#include <climits>",
+     "#include <cstdlib>"
+    ]
+   ],
+   [
+    17,
+    17,
+    [
+     "#ifndef SPACEX_NATIVE"
+    ]
+   ],
+   [
+    18,
+    18,
+    [
+     "#endif"
+    ]
+   ],
+   [
+    95,
+    96,
+    [
+     "char pldname[20][256];"
+    ]
+   ],
+   [
+    133,
+    134,
+    []
+   ],
+   [
+    287,
+    291,
+    [
+     "\tMGROUP_TRANSFORM *PortCan_trans = nullptr,*StbdCan_trans = nullptr, *PortWing_trans = nullptr, *StbdWing_trans = nullptr;",
+     "\tMGROUP_TRANSFORM *Leg1_rot = nullptr, *Leg1_trans = nullptr, *Leg2_rot = nullptr, *Leg2_trans = nullptr, *Leg3_rot = nullptr, *Leg3_trans = nullptr;",
+     "\tMGROUP_TRANSFORM *Leg4_rot = nullptr, *Leg4_trans = nullptr, *Leg5_rot = nullptr, *Leg5_trans = nullptr, *Leg6_rot = nullptr, *Leg6_trans = nullptr;",
+     "\tMGROUP_TRANSFORM *Hatch_trans = nullptr, *Paf_trans = nullptr;"
+    ]
+   ],
+   [
+    346,
+    346,
+    [
+     "\tPROPELLANT_HANDLE ReadReceiverTank(VESSEL *target);"
+    ]
+   ],
+   [
+    438,
+    439,
+    [
+     "\tint tank_index;"
+    ]
+   ],
+   [
+    638,
+    639,
+    [
+     "\ttank_index = 0;"
+    ]
+   ],
+   [
+    1618,
+    1618,
+    [
+     "\tif (is_tanker && tank_index > 0) oapiWriteScenario_int(scn, \"TANKIDX\", tank_index);"
+    ]
+   ],
+   [
+    1626,
+    1626,
+    [
+     "// Accept a complete nonnegative integer. An invalid string never selects tank 0.",
+     "static bool ParseTankIndex(const char *text, int &index)",
+     "{",
+     "\tif (!text) return false;",
+     "\tchar *end;",
+     "\terrno = 0;",
+     "\tconst long value = std::strtol(text, &end, 10);",
+     "\tif (end == text || errno == ERANGE || value < 0 || value > INT_MAX) return false;",
+     "\twhile (std::isspace(static_cast<unsigned char>(*end))) ++end;",
+     "\tif (*end) return false;",
+     "\tindex = static_cast<int>(value);",
+     "\treturn true;",
+     "}",
+     ""
+    ]
+   ],
+   [
+    1628,
+    1628,
+    [
+     "\ttank_index = 0;"
+    ]
+   ],
+   [
+    1666,
+    1666,
+    [
+     "\t\t} else if (!strnicmp(line, \"TANKIDX\", 7) && (line[7] == 0 || std::isspace(static_cast<unsigned char>(line[7])))) {",
+     "\t\t\tif (!ParseTankIndex(line + 7, tank_index)) tank_index = -1;"
+    ]
+   ],
+   [
+    1676,
+    1676,
+    [
+     "",
+     "\t// Old saves omit TANKIDX and use tank zero. Never resume pumping from a bad record.",
+     "\tif (tank_index < 0) {",
+     "\t\ttank_index = 0;",
+     "\t\tpump_sw = 0;",
+     "\t}"
+    ]
+   ],
+   [
+    1711,
+    1712,
+    [
+     "\tif(sscanf(str, \"%f\", &new_inc)!=1 || !std::isfinite(new_inc))return false;"
+    ]
+   ],
+   [
+    1723,
+    1724,
+    [
+     "\tif(sscanf(str, \"%f\", &new_acc)!=1 || !std::isfinite(new_acc))return false;"
+    ]
+   ],
+   [
+    1734,
+    1735,
+    [
+     "\tif(sscanf(str, \"%f\", &new_tf)!=1 || !std::isfinite(new_tf))return false;"
+    ]
+   ],
+   [
+    1749,
+    1750,
+    [
+     "\tif(sscanf(str, \"%f\", &new_ap)!=1 || !std::isfinite(new_ap))return false;"
+    ]
+   ],
+   [
+    1803,
+    1808,
+    [
+     "\tif (data != oapiGetFocusObject()) return false;",
+     "\tVESSEL *tanker = oapiGetVesselInterface(data);",
+     "\treturn tanker && tanker->SendBufferedKey(COMM_NEW_IDX, false, str) != 0;"
+    ]
+   ],
+   [
+    1813,
+    1814,
+    [
+     "\tif(sscanf(str, \"%f\", &new_ope)!=1 || !std::isfinite(new_ope))return false;"
+    ]
+   ],
+   [
+    1843,
+    1844,
+    [
+     "\tif(sscanf(str, \"%f\", &new_oap)!=1 || !std::isfinite(new_oap))return false;"
+    ]
+   ],
+   [
+    1874,
+    1876,
+    [
+     "\tif (sscanf(str, \"%255s\", cbuf) != 1) return false;",
+     "\tOBJHANDLE hPld = oapiGetVesselByName(cbuf);"
+    ]
+   ],
+   [
+    1905,
+    1905,
+    [
+     "#ifndef SPACEX_NATIVE"
+    ]
+   ],
+   [
+    1906,
+    1906,
+    [
+     "#endif"
+    ]
+   ],
+   [
+    1941,
+    1948,
+    [
+     "\t\tint requested;",
+     "\t\tif (!is_tanker || !ParseTankIndex(kstate, requested)) return 0;",
+     "\t\tOBJHANDLE mate = GetDockStatus(hDock);",
+     "\t\tVESSEL *target = mate ? oapiGetVesselInterface(mate) : NULL;",
+     "\t\tif (mate && (!target || static_cast<DWORD>(requested) >= target->GetPropellantCount()))",
+     "\t\t\treturn 0;",
+     "\t\ttank_index = requested;",
+     "\t\tif (target) ReadReceiverTank(target);",
+     "\t\treturn 1;",
+     "\t}"
+    ]
+   ],
+   [
+    2077,
+    2078,
+    [
+     "\t\tif(is_tanker == true)oapiOpenInputBox(\"Enter Target Tank Idx\",SetTgtTank, 0, 50, GetHandle());"
+    ]
+   ],
+   [
+    2237,
+    2237,
+    [
+     "#ifdef SPACEX_NATIVE",
+     "            NativeToggleControls(GetHandle());",
+     "#else",
+     ""
+    ]
+   ],
+   [
+    2240,
+    2240,
+    [
+     "#endif"
+    ]
+   ],
+   [
+    2295,
+    2295,
+    [
+     "",
+     ""
+    ]
+   ],
+   [
+    2374,
+    2374,
+    [
+     "PROPELLANT_HANDLE ss_upper::ReadReceiverTank(VESSEL *target)",
+     "{",
+     "\tPROPELLANT_HANDLE tank = NULL;",
+     "\tif (target && tank_index >= 0 && static_cast<DWORD>(tank_index) < target->GetPropellantCount())",
+     "\t\ttank = target->GetPropellantHandleByIndex(tank_index);",
+     "\tif (!tank) {",
+     "\t\tif (target) tank_index = 0;",
+     "\t\ttank_max = tank_level = 0;",
+     "\t\tpump_sw = 0;",
+     "\t\treturn NULL;",
+     "\t}",
+     "\ttank_max = target->GetPropellantMaxMass(tank);",
+     "\ttank_level = target->GetPropellantMass(tank);",
+     "\treturn tank;",
+     "}",
+     ""
+    ]
+   ],
+   [
+    2376,
+    2399,
+    [
+     "\tReadReceiverTank(mate ? oapiGetVesselInterface(mate) : NULL);"
+    ]
+   ],
+   [
+    2402,
+    2402,
+    [
+     "#ifndef SPACEX_NATIVE"
+    ]
+   ],
+   [
+    2409,
+    2409,
+    [
+     "#endif"
+    ]
+   ],
+   [
+    2410,
+    2410,
+    [
+     "",
+     "#ifndef SPACEX_NATIVE"
+    ]
+   ],
+   [
+    2415,
+    2415,
+    [
+     "#endif",
+     "",
+     "#ifndef SPACEX_NATIVE"
+    ]
+   ],
+   [
+    2418,
+    2420,
+    [
+     "\tchar lotbuf[16];",
+     "\tchar lotbuftemp[16];"
+    ]
+   ],
+   [
+    2573,
+    2573,
+    [
+     "#endif",
+     ""
+    ]
+   ],
+   [
+    2599,
+    2599,
+    [
+     "#ifndef SPACEX_NATIVE"
+    ]
+   ],
+   [
+    2806,
+    2806,
+    [
+     "#endif"
+    ]
+   ],
+   [
+    3352,
+    3353,
+    [
+     "\tsnprintf(abuf, sizeof(abuf), \"Next Payload: %s\", pld_att_status > 0 ? pldname[pld_att_status-1] : \"None\");"
+    ]
+   ],
+   [
+    3367,
+    3368,
+    [
+     "\tsprintf(abuf,\"Tgt.Orb: Inc.%0.2f\u00c2\u00b0 ApA.%dkm PeA.%dkm\",abs(tgt_inc*DEG),int(op_tgt/1000),int(op_meco_alt/1000));"
+    ]
+   ],
+   [
+    3458,
+    3459,
+    [
+     "\tsnprintf(abuf, sizeof(abuf), \"Next Payload: %s\", pld_att_status > 0 ? pldname[pld_att_status-1] : \"None\");"
+    ]
+   ],
+   [
+    3600,
+    3601,
+    [
+     "\tsprintf(cbuf,\"Alt+PageUp/PageDn/Delete = Trim %0.1f%% : Estimated AoA %0.1f\u00c2\u00b0 \",(wing_trim*100), GetAoAbyWT(wing_trim));"
+    ]
+   ],
+   [
+    3678,
+    3679,
+    [
+     "\tsprintf(abuf,\"Bank %0.1f\u00c2\u00b0 AoA %0.1f\u00c2\u00b0 \", fbw_bank, fbw_aoa);"
+    ]
+   ],
+   [
+    3788,
+    3789,
+    [
+     "\tsprintf(cbuf,\"Alt+PageUp/PageDn/Delete = Trim %0.1f%% : Estimated AoA %0.1f\u00c2\u00b0 \",(wing_trim*100), GetAoAbyWT(wing_trim));"
+    ]
+   ],
+   [
+    3813,
+    3814,
+    [
+     "\t\tsprintf(cbuf,\"Ctrl+B = Skydive and Land On: Tgt.Hdg. %d\u00c2\u00b0: Tgt.Range %0.1fkm :Flt.Hdg. %d\u00c2\u00b0 : Flt.Range %0.1fkm\", (int)(hud_tgt_az*DEG), (hud_tgt_range*0.001), (int)(hud_gspd_az*DEG) , (hud_ves_range*0.001));"
+    ]
+   ],
+   [
+    4427,
+    4428,
+    [
+     "\t\toapiGetObjectName(hpld, pldname[i], sizeof(pldname[i]));"
+    ]
+   ],
+   [
+    4626,
+    4629,
+    [
+     "char cbuf_hh[16];",
+     "char cbuf_mm[16];",
+     "char cbuf_ss[16];"
+    ]
+   ],
+   [
+    4673,
+    4673,
+    [
+     "#ifndef SPACEX_NATIVE",
+     ""
+    ]
+   ],
+   [
+    4675,
+    4675,
+    [
+     "#endif"
+    ]
+   ],
+   [
+    4690,
+    4690,
+    [
+     "#ifndef SPACEX_NATIVE",
+     ""
+    ]
+   ],
+   [
+    4692,
+    4692,
+    [
+     "#endif"
+    ]
+   ],
+   [
+    9354,
+    9355,
+    [
+     "\tif (!is_tanker || pump_sw != 1) return;",
+     "\tconst OBJHANDLE mate = GetDockStatus(hDock);",
+     "\tVESSEL *target = mate ? oapiGetVesselInterface(mate) : NULL;",
+     "\tconst PROPELLANT_HANDLE receiver = ReadReceiverTank(target);",
+     "\tif (!receiver) return;"
+    ]
+   ],
+   [
+    9356,
+    9408,
+    [
+     "\tconst double available = GetPropellantMass(hProp_tanker);",
+     "\tconst double capacity = tank_max - tank_level;",
+     "\tdouble transfer = 200 * step_time;",
+     "\tif (transfer > capacity) transfer = capacity;",
+     "\tif (transfer > available) transfer = available;",
+     "\tif (transfer < 0) transfer = 0;",
+     "\tSetPropellantMass(hProp_tanker, available - transfer);",
+     "\ttarget->SetPropellantMass(receiver, tank_level + transfer);",
+     "\tif (transfer >= available || transfer >= capacity) pump_sw = 0;"
+    ]
+   ],
+   [
+    9436,
+    9436,
+    [
+     "#ifdef SPACEX_NATIVE",
+     "#include \"imgui.h\"",
+     "#include <memory>",
+     "namespace {",
+     "#define SPACEX_NATIVE_CONTROL_DIALOG 1",
+     "class NativeControls final:public ImGuiDialog {",
+     "    OBJHANDLE owner;",
+     "    char payload[256]{};",
+     "    const char *payloadFeedback = \"\";",
+     "",
+     "    static void Toggle(const char *label, int &flag) {",
+     "        bool checked = flag != 0;",
+     "        if (ImGui::Checkbox(label, &checked)) flag = checked ? 1 : 0;",
+     "    }",
+     "    static void Field(const char* label,const char* initial,bool(*apply)(void*,char*,void*)) {",
+     "        ImGui::PushID(label);char edit[256]{};",
+     "        // InputText owns the active edit buffer internally; initialize the display from current state.",
+     "        std::snprintf(edit,sizeof(edit),\"%s\",initial);",
+     "        if(ImGui::InputText(label,edit,sizeof(edit),ImGuiInputTextFlags_EnterReturnsTrue))apply(nullptr,edit,nullptr);",
+     "        ImGui::PopID();",
+     "    }",
+     "    static void Number(const char* label,double value,bool(*apply)(void*,char*,void*)) {",
+     "        char valueText[64];std::snprintf(valueText,sizeof(valueText),\"%.5f\",value);Field(label,valueText,apply);",
+     "    }",
+     "public:",
+     "    explicit NativeControls(OBJHANDLE vessel):ImGuiDialog(\"Flight controls\",{650.f,540.f}),owner(vessel){}",
+     "    OBJHANDLE Owner() const {return owner;}",
+     "    void OnDraw() override {",
+     "        auto* vessel=oapiGetVesselInterface(owner);if(!vessel)return;",
+     "        ImGui::TextUnformatted(vessel->GetName());",
+     "        ImGui::TextUnformatted(\"Enter a value and press Enter to apply.\");",
+     "        Number(\"Inclination (deg)\",tgt_inc*DEG,SetINC);",
+     "        Number(\"Perigee (km)\",op_meco_alt*0.001,SetOPE);",
+     "        Number(\"Apogee (km)\",op_tgt*0.001,SetOAP);",
+     "        ImGui::BeginDisabled(eng_status != 0);",
+     "        Number(\"First stage apogee (km)\",ap_tgt*0.001,SetAP);",
+     "        Field(\"Recovery target\",refname,SetBBTgt);",
+     "        Number(\"Acceleration limit (m/s2)\",acc_lim,SetACC);",
+     "        bool recover = afs_status != 0;",
+     "        if (ImGui::Checkbox(\"Enable booster recovery\", &recover)) {",
+     "            bool haveTarget = oapiGetVesselByName(refname) || oapiGetBaseByName(vessel->GetGravityRef(), refname);",
+     "            afs_status = recover && haveTarget ? 1 : 0;",
+     "            vessel->SendBufferedKey(COMM_CALC_FRE);",
+     "        }",
+     "        Toggle(\"Entry and landing only\", edlo_sw);",
+     "        if (is_tanker) {",
+     "            vessel->SendBufferedKey(COMM_GET_PLD, false, nullptr);",
+     "            double fuel = tanker_payload;",
+     "            if (ImGui::InputDouble(\"Transfer payload (kg)\", &fuel, 0, 0, \"%.0f\", ImGuiInputTextFlags_EnterReturnsTrue)) {",
+     "                char text[64];",
+     "                std::snprintf(text, sizeof(text), \"%.6f\", fuel);",
+     "                if (SetTankFuel(nullptr, text, nullptr)) vessel->SendBufferedKey(COMM_CALC_MASS);",
+     "            }",
+     "        }",
+     "        ImGui::EndDisabled();",
+     "        Field(\"Landing target\", tgtname, SetTGT);",
+     "        ImGui::InputText(\"Payload vessel\", payload, sizeof(payload));",
+     "        if (ImGui::Button(\"Attach payload\")) {",
+     "            if (SetPLD(nullptr, payload, nullptr)) {",
+     "                vessel->SendBufferedKey(COMM_CALC_MASS);",
+     "                payload[0] = 0;",
+     "                payloadFeedback = \"Payload attached.\";",
+     "            } else payloadFeedback = \"Select an available vessel with a free attachment.\";",
+     "        }",
+     "        if (*payloadFeedback) ImGui::TextUnformatted(payloadFeedback);",
+     "        if(ImGui::Button(\"Toggle autopilot (V)\"))vessel->SendBufferedKey(OAPI_KEY_V);",
+     "        if(ImGui::Button(\"Jettison (J)\"))vessel->SendBufferedKey(OAPI_KEY_J);",
+     "        ImGui::SameLine();if(ImGui::Button(\"Stage (N)\"))vessel->SendBufferedKey(OAPI_KEY_N);",
+     "        ImGui::Text(\"Launch time %02d:%02d:%02d\",lot_hh,lot_mm,lot_ss);",
+     "        int clock[3]={lot_hh,lot_mm,lot_ss};",
+     "        if(ImGui::InputInt3(\"UTC launch\",clock)) {",
+     "            if(clock[0]>=0 && clock[0]<24 && clock[1]>=0 && clock[1]<60 && clock[2]>=0 && clock[2]<60) {",
+     "                lot_hh=clock[0];lot_mm=clock[1];lot_ss=clock[2];",
+     "            }",
+     "        }",
+     "        if(ImGui::Button(lot_status?\"Disable launch timer\":\"Enable launch timer\")) {",
+     "            if(lot_status)lot_status=0;else if(!apop_status)lot_status=1;",
+     "        }",
+     "        if(ImGui::Button(\"Release hold-down\")) {",
+     "            auto pad=vessel->GetAttachmentStatus(lpd_attach);",
+     "            if(pad)oapiGetVesselInterface(pad)->SendBufferedKey(OAPI_KEY_G);",
+     "        }",
+     "    }",
+     "};",
+     "std::unique_ptr<NativeControls> nativeControls;",
+     "}",
+     "void NativeReleaseControls(OBJHANDLE owner) {",
+     "    if(nativeControls && nativeControls->Owner()==owner) {",
+     "        if(nativeControls->IsActive())oapiCloseDialog(nativeControls.get());",
+     "        nativeControls.reset();",
+     "    }",
+     "}",
+     "void NativeToggleControls(OBJHANDLE owner) {",
+     "    if(nativeControls && nativeControls->IsActive()) {oapiCloseDialog(nativeControls.get());nativeControls.reset();}",
+     "    else {nativeControls=std::make_unique<NativeControls>(owner);oapiOpenDialog(nativeControls.get());}",
+     "}",
+     "#endif",
+     ""
+    ]
+   ]
+  ],
+  "crlf": true,
+  "exceptions": [],
+  "sha256": "74e0e0c46919e7229d18dc48f8e3f51d07b4d9ad4ed85ec1c0fed44708ecd4dc"
+ },
+ "Orbitersdk/samples/spacex_starship/ss_upper.rc": {
+  "member": "Orbitersdk/samples/spacex_starship/ss_upper.rc",
+  "sha256": "c0ceaf6ff02efb678bc5e5d4435784c8a1d2988607b53649590ab45bec152e7c"
+ },
+ "Orbitersdk/samples/spacex_starship/ss_upper_resource.h": {
+  "member": "Orbitersdk/samples/spacex_starship/ss_upper_resource.h",
+  "sha256": "c54648c0f9f0b7df91b4341d62c5796a6dff9a9a28821b7334c1532d70bdf1b7"
+ },
+ "Scenarios/Spacex Starship/Starship/100k RTLS test.scn": {
+  "member": "Scenarios/Spacex Starship/Starship/100k RTLS test.scn",
+  "sha256": "a81352a058e6f7a94396145d9b518cc341773e43bf20e90cd9957cd55b4a09ce"
+ },
+ "Scenarios/Spacex Starship/Starship/10km Hop to Catch.scn": {
+  "member": "Scenarios/Spacex Starship/Starship/10km Hop to Catch.scn",
+  "sha256": "e602f413755c4a094b780466891e5cd9da026683023db282323ef8ce20005049"
+ },
+ "Scenarios/Spacex Starship/Starship/15k RTLS test.scn": {
+  "member": "Scenarios/Spacex Starship/Starship/15k RTLS test.scn",
+  "sha256": "1c72da4f4d321deb61e3367c2d5e8a3480e56a810af29e6d8bc70136038afb29"
+ },
+ "Scenarios/Spacex Starship/Starship/25k RTLS test.scn": {
+  "member": "Scenarios/Spacex Starship/Starship/25k RTLS test.scn",
+  "sha256": "43e68e26ccacee056e0b5c000de7b828538695ad47a8a5845e722abb3c94dc92"
+ },
+ "Scenarios/Spacex Starship/Starship/50k RTLS test.scn": {
+  "member": "Scenarios/Spacex Starship/Starship/50k RTLS test.scn",
+  "sha256": "ad09e100bd719294835ef64a918335114ef882df3c1bb4ff50a0d37253e1b66b"
+ },
+ "Scenarios/Spacex Starship/Starship/BocaChica 10km Hop.scn": {
+  "member": "Scenarios/Spacex Starship/Starship/BocaChica 10km Hop.scn",
+  "sha256": "efd9998b84e67617d1de9ef35438eede3c497b3335fd24abeec62a30d93bbf45"
+ },
+ "Scenarios/Spacex Starship/Starship/Double Starship Launch.scn": {
+  "member": "Scenarios/Spacex Starship/Starship/Double Starship Launch.scn",
+  "sha256": "8aceea8daf658f406b740c7388bc59734259a49033424d86ac0004579fd3d08a"
+ },
+ "Scenarios/Spacex Starship/Starship/Flight Test 1.scn": {
+  "member": "Scenarios/Spacex Starship/Starship/Flight Test 1.scn",
+  "sha256": "b04fe439d928e10c856150011bc0bdcb7c49c61916a85027a0dd8cf4271d467b"
+ },
+ "Scenarios/Spacex Starship/Starship/Mars Launch 2026.scn": {
+  "member": "Scenarios/Spacex Starship/Starship/Mars Launch 2026.scn",
+  "sha256": "eab04ae5f2ec6ce5c7185e3f2c12991045354cae4a193b3a8c259aa061a0fafc"
+ },
+ "Scenarios/Spacex Starship/Starship/Starship Mars Reentry test.scn": {
+  "member": "Scenarios/Spacex Starship/Starship/Starship Mars Reentry test.scn",
+  "sha256": "9ba4c56a864f9ac7d8ac2203b9e74ab23b43571bccb91653c999082d625502de"
+ },
+ "Scenarios/Spacex Starship/Starship/Starship approaching Mars.scn": {
+  "member": "Scenarios/Spacex Starship/Starship/Starship approaching Mars.scn",
+  "sha256": "71a9c86c3def5f4e7f3495d04e239308d5968a83fa6c097c301380ee128268f1"
+ },
+ "Scenarios/Spacex Starship/Tanker/Double Tanker Launch.scn": {
+  "member": "Scenarios/Spacex Starship/Tanker/Double Tanker Launch.scn",
+  "sha256": "c83976f50fa7af8d68c4488bd5afcb383b4003fe6135693ac7986372cf0d3a6c"
+ },
+ "Scenarios/Spacex Starship/Tanker/Tanker Docking and Transfer test.scn": {
+  "member": "Scenarios/Spacex Starship/Tanker/Tanker Docking and Transfer test.scn",
+  "sha256": "378e2cbe28e1cb42fae6a797712d7367044b240c9365f839bba8d1b5cb63c964"
+ },
+ "Scenarios/Spacex Starship/Tanker/Tanker Docking and Transfer test2.scn": {
+  "member": "Scenarios/Spacex Starship/Tanker/Tanker Docking and Transfer test2.scn",
+  "sha256": "d6c7bcdf938f2b808e69619d6590b1791b9eaea15aae9fbc69b19e619b0cc636"
+ },
+ "Scenarios/Spacex Starship/Tanker/Tanker Docking and Transfer test3.scn": {
+  "member": "Scenarios/Spacex Starship/Tanker/Tanker Docking and Transfer test3.scn",
+  "edits": [
+   [
+    10,
+    11,
+    [
+     "  Ship Starship_1"
+    ]
+   ]
+  ],
+  "crlf": true,
+  "exceptions": [],
+  "sha256": "88088e31d7f7e4a71cf6ce8709ca4fef18406bea873167010f1ad011b092a4d2"
+ },
+ "Scenarios/Spacex Starship/Tanker/Tanker Launch 125k test.scn": {
+  "member": "Scenarios/Spacex Starship/Tanker/Tanker Launch 125k test.scn",
+  "sha256": "c2aa93d27beaf51420e23ce8b0f1ff301c4f96a7a979c521a577fea3e483a6b3"
+ },
+ "Scenarios/Spacex Starship/Tanker/Tanker and Starship Launch.scn": {
+  "member": "Scenarios/Spacex Starship/Tanker/Tanker and Starship Launch.scn",
+  "sha256": "2f8856c8f5227338fa519be5245e3cd8691fa1ea62427a0b13592cb1c13c62cf"
+ }
+}

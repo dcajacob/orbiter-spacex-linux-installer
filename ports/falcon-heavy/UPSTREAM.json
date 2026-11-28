@@ -1,0 +1,13 @@
+{
+  "url": "https://www.orbiter-forum.com/resources/falconheavy-for-orbiter2016.3287/download",
+  "resolved_url": "https://www.orbiter-forum.com/resources/falconheavy-for-orbiter2016.3287/download",
+  "content_type": "application/octet-stream",
+  "disposition": "attachment; filename=\"falconheavy_o2016_250126.zip\"",
+  "bytes": 11648259,
+  "project": "Falcon Heavy for Orbiter 2016",
+  "version": "250126",
+  "author": "BrianJ and credited contributors",
+  "archive_sha256": "b3184af2d3adb7760785bc5aaac47f39906171f5b8b7260cecef53df69e61049",
+  "upstream_repository": null,
+  "source_import": true
+}

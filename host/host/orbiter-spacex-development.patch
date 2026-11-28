@@ -1,0 +1,45 @@
+--- a/Src/Orbiter/Production/NativeApplication.cpp
++++ b/Src/Orbiter/Production/NativeApplication.cpp
+@@ -185,6 +185,8 @@
+     return false;
+ }
+ 
++#include "SpaceXAdmission.inc"
++
+ bool SupportedApolloVessel(Vessel& body,const char* type) {
+     const auto classname=ResourceResolver::Normalize(type);
+     const char* module=body.NativeModuleName();
+@@ -916,11 +918,14 @@
+             render.joystickTwistAxis=settings.GetInt("NativeJoystickRudderAxis",axis) && axis>=-1 && axis<=15 ? axis : 2;
+ #endif
+ #ifdef ORBITER_NATIVE_COCKPIT
+-        bool terminalMfdRequested=false, apolloRtccMfdRequested=false, projectApolloMfdRequested=false;
++        bool terminalMfdRequested=false, apolloRtccMfdRequested=false, projectApolloMfdRequested=false, crewDragonMfdRequested=false;
+         for(const auto& plugin:settings.GetActiveModules()) {
+             if(!CompareText(plugin.c_str(),"LuaMFD"))terminalMfdRequested=true;
+             else if(!CompareText(plugin.c_str(),"ApolloRTCCMFD"))apolloRtccMfdRequested=true;
+             else if(!CompareText(plugin.c_str(),"ProjectApolloMFD"))projectApolloMfdRequested=true;
++#ifdef ORBITER_SPACEX_DIAGNOSTIC
++            else if(!CompareText(plugin.c_str(),"CrewDragonMFD"))crewDragonMfdRequested=true;
++#endif
+             else unsupported("the requested application plugin");
+         }
+ #else
+@@ -1021,6 +1026,7 @@
+         if(terminalMfdRequested)scripts.LoadTerminalMfd();
+         if(apolloRtccMfdRequested)scripts.LoadApolloMfd("ApolloRTCCMFD");
+         if(projectApolloMfdRequested)scripts.LoadApolloMfd("ProjectApolloMFD");
++        if(crewDragonMfdRequested)scripts.LoadApolloMfd("CrewDragonMFD");
+         Instrument::GlobalInit(render.graphics);instrumentResources=true;
+ #endif
+         Base::CreateStaticDeviceObjects();baseResources=true;
+@@ -1061,6 +1067,9 @@
+ #endif
+         for(auto* body:system->GetVessels()) {
+             auto* vessel=body->GetModuleInterface();const char* type=vessel->GetClassName();
++#ifdef ORBITER_SPACEX_DIAGNOSTIC
++            if(SupportedSpaceXVessel(*body,type))continue;
++#endif
+             if(apolloWorld && SupportedApolloVessel(*body,type))continue;
+             const bool pb=CompareText(type,"ShuttlePB")==0 && vessel->Version()==2 && vessel->GetMeshCount()==1 && vessel->GetThrusterCount()==16 && vessel->GetPropellantCount()==1;
+             const bool iss=CompareText(type,"ProjectAlpha_ISS")==0 && vessel->Version()==0 && vessel->GetMeshCount()==1;

@@ -1,0 +1,71 @@
+BEGIN_DESC
+The original Mars reentry autopilot has landed at Olympus with the landing legs extended.
+END_DESC
+
+BEGIN_ENVIRONMENT
+  System Sol
+  Date MJD 57670.7058989463
+  Help CurrentState_img
+END_ENVIRONMENT
+
+BEGIN_FOCUS
+  Ship Starship
+END_FOCUS
+
+BEGIN_CAMERA
+  TARGET Starship
+  MODE Extern
+  POS 3.6 -65 -18
+  TRACKMODE TargetRelative
+  FOV 35
+END_CAMERA
+
+BEGIN_HUD
+  TYPE Surface
+END_HUD
+
+BEGIN_MFD Left
+  TYPE Orbit
+  PROJ Ship
+  FRAME Equator
+  ALT
+  REF Mars
+END_MFD
+
+BEGIN_MFD Right
+  TYPE Surface
+  SPDMODE 1
+END_MFD
+
+BEGIN_SHIPS
+Starship:spacex_starship\spacex_starship_legs
+  STATUS Landed Mars
+  BASE Olympus:1
+  POS -135.4300096 12.7399952
+  HEADING 273.36
+  ALT 18.931
+  AROT 161.858 44.722 -145.683
+  RCSMODE 2
+  PRPLEVEL 0:1.000000 1:1.000000
+  NAVFREQ 0 0
+  RSL 1
+  ACL 35.0000
+  UEC 1 0 0 0.0000
+  TGT 0 0 0 Olympus
+  EBR 0
+  RNT 1 0 0
+  FBW 0 0.00 70.00
+  DSP 2
+  PAF 0 0.0000
+  HAT 0 0.0000
+  CAN 1.0000 1.0000
+  WNG 0.8571 0.8571 0.0000
+  LEG 2 1.0000
+  SOST 1 0 0 0 1 2 0
+  SOPR 0.6220763 147000.0 147000.0 325027.0 115000.0 NULL 0.4549
+  LOTM 0 0 0 0 0.0000
+  NOZL 0.0000 0 0 1 0.0000
+  PUMP 0 0
+  MARS 1 0
+END
+END_SHIPS

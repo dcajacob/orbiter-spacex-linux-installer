@@ -1,0 +1,26 @@
+{
+  "crew-dragon": {
+    "url": "https://www.orbiter-forum.com/resources/crew-dragon-2022.312/download",
+    "sha256": "bb17930c8ae1d1d3e31d0738ffede77c832af11f433f07b5ea220469114dc3ba"
+  },
+  "falcon-heavy": {
+    "url": "https://www.orbiter-forum.com/resources/falconheavy-for-orbiter2016.3287/download",
+    "sha256": "b3184af2d3adb7760785bc5aaac47f39906171f5b8b7260cecef53df69e61049"
+  },
+  "falcon9": {
+    "url": "https://www.orbiter-forum.com/resources/falcon9-for-orbiter2016.291/download",
+    "sha256": "060d352d01205164fde7e563289eb9995b88138bf2a3d7c1874cce487137d036"
+  },
+  "starship": {
+    "url": "https://www.orbiter-forum.com/resources/spacex-starship-wip.126/download",
+    "sha256": "9a60ef32c234247a86d7a121207a2d6ebe4e6c4b68960edb5b07cb2bc8aed8c5"
+  },
+  "cape": {
+    "url": "https://www.orbiter-forum.com/resources/lc39a-spacex.3092/download",
+    "sha256": "724854e90b57f13e21b7495bde9914f54dc0b68b071fa3b2d5d2e662fe79c5f7"
+  },
+  "boca": {
+    "url": "https://www.orbiter-forum.com/resources/boca-chica-base.778/download",
+    "sha256": "b4f57a3d34b0e98aa87f2a895ad10c647e8c756dd95c5ae4d0f24a834cd75ccf"
+  }
+}

@@ -1,0 +1,16 @@
+--- a/Sound/XRSound/src/NativeXRSound.cpp
++++ b/Sound/XRSound/src/NativeXRSound.cpp
+@@ -69,3 +69,13 @@
+ {
+     return version == ORBITER_NATIVE_BOOTSTRAP_VERSION ? &descriptor : nullptr;
+ }
++
++// Native vessel clients are loaded with the same checked SDK/ABI as this
++// plugin. Return the plugin-owned interface; callers never delete it.
++extern "C" ORBITER_NATIVE_EXPORT XRSoundEngine30*
++GetXRSoundEngineInstance(OBJHANDLE vessel) noexcept
++{
++    if(!XRSoundDLL::s_pInstance)return nullptr;
++    try {return XRSoundDLL::GetXRSoundEngineInstance(vessel,true);}
++    catch(...) {return nullptr;}
++}

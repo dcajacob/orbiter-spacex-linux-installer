@@ -1,0 +1,50 @@
+# SPDX-License-Identifier: MIT
+cmake_minimum_required(VERSION 3.19)
+project(SpaceXNative LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(ORBITER_NATIVE_SOURCE_DIR "" CACHE PATH "Source matching the native Orbiter engine")
+set(ORBITER_NATIVE_BUILD_DIR "" CACHE PATH "Configured native Orbiter engine")
+if(WIN32 OR APPLE)
+    message(FATAL_ERROR "This first port targets native Linux. Original Windows sources are retained; other platforms are not yet qualified.")
+endif()
+if(NOT EXISTS "${ORBITER_NATIVE_BUILD_DIR}/native-sdk/OrbiterNativeBuild.h")
+    message(FATAL_ERROR "Set ORBITER_NATIVE_SOURCE_DIR and ORBITER_NATIVE_BUILD_DIR to a matching native SDK/engine pair")
+endif()
+add_library(native_sdk INTERFACE)
+target_include_directories(native_sdk INTERFACE "${CMAKE_CURRENT_SOURCE_DIR}/native/include")
+target_include_directories(native_sdk SYSTEM INTERFACE
+    "${ORBITER_NATIVE_SOURCE_DIR}/Orbitersdk/include"
+    "${ORBITER_NATIVE_SOURCE_DIR}/Src/Orbiter"
+    "${ORBITER_NATIVE_SOURCE_DIR}/Sound/XRSound/src"
+    "${ORBITER_NATIVE_BUILD_DIR}/native-sdk"
+    "${ORBITER_NATIVE_BUILD_DIR}/_deps/native_imgui-src")
+target_compile_definitions(native_sdk INTERFACE SPACEX_NATIVE ORBITER_NATIVE_BUILD_CONFIGURATION="$<CONFIG>")
+target_compile_options(native_sdk INTERFACE -Wno-write-strings)
+target_link_libraries(native_sdk INTERFACE
+    "${ORBITER_NATIVE_BUILD_DIR}/liborbiter_production_boundary.so"
+    "${ORBITER_NATIVE_BUILD_DIR}/liborbiter_production_vessels.so" ${CMAKE_DL_LIBS})
+function(native_vessel name source folder)
+    set(wrapper "${CMAKE_CURRENT_BINARY_DIR}/${name}_native.cpp")
+    file(READ "${CMAKE_CURRENT_SOURCE_DIR}/${source}" original)
+    set(hooks "")
+    if(original MATCHES "g_Param.font")
+        set(hooks "#define NATIVE_MODULE_RESOURCE_HOOKS\n")
+    endif()
+    file(WRITE "${wrapper}" "#include \"${CMAKE_CURRENT_SOURCE_DIR}/${source}\"\n${hooks}#include \"VesselBootstrap.h\"\n")
+    add_library(${name} MODULE "${wrapper}")
+    target_link_libraries(${name} PRIVATE native_sdk)
+    target_link_options(${name} PRIVATE -Wl,--no-undefined -Wl,-Bsymbolic)
+    set_target_properties(${name} PROPERTIES PREFIX "" CXX_VISIBILITY_PRESET hidden VISIBILITY_INLINES_HIDDEN YES
+        LIBRARY_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/NativeModules/Vessel/${folder}")
+    install(TARGETS ${name} LIBRARY DESTINATION "NativeModules/Vessel/${folder}")
+endfunction()
+native_vessel(asds "Orbitersdk/samples/spacex_starship/asds.cpp" spacex_starship)
+native_vessel(bc_pad "Orbitersdk/samples/spacex_starship/bc_pad.cpp" spacex_starship)
+native_vessel(bc_tower "Orbitersdk/samples/spacex_starship/bc_tower.cpp" spacex_starship)
+native_vessel(landingpad "Orbitersdk/samples/spacex_starship/landingpad.cpp" spacex_starship)
+native_vessel(booster "Orbitersdk/samples/spacex_starship/ss_booster.cpp" spacex_starship)
+native_vessel(starship "Orbitersdk/samples/spacex_starship/ss_upper.cpp" spacex_starship)
+native_vessel(starship_2 "Orbitersdk/samples/spacex_starship/ss_upper.cpp" spacex_starship)
+native_vessel(tanker "Orbitersdk/samples/spacex_starship/ss_upper.cpp" spacex_starship)
+native_vessel(tanker_2 "Orbitersdk/samples/spacex_starship/ss_upper.cpp" spacex_starship)

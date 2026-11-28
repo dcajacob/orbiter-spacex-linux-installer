@@ -1,0 +1,2645 @@
+{
+ "Config/GC/DM2_dm2_capsule.cfg": {
+  "member": "Config/GC/DM2_dm2_capsule.cfg",
+  "sha256": "32f7fbd00b03bd3289b0c8b95fc4cf01b37bf37d87b5b2af0c0aec62f67966e3"
+ },
+ "Config/GC/DM2_dm2_capsule_1_crew.cfg": {
+  "member": "Config/GC/DM2_dm2_capsule_1_crew.cfg",
+  "sha256": "028b3bb3d319cd026a3fcfcb1912a8f11e9292985834392169657cc2430149d1"
+ },
+ "Config/GC/DM2_dm2_capsule_axiom.cfg": {
+  "member": "Config/GC/DM2_dm2_capsule_axiom.cfg",
+  "sha256": "138e91cc01dc79039e231fea3d52c022bab4955fea47e46e17d6a0d8bf9832f3"
+ },
+ "Config/GC/DM2_dm2_capsule_cupola.cfg": {
+  "member": "Config/GC/DM2_dm2_capsule_cupola.cfg",
+  "sha256": "f05db4b140e036ad021fabecb84b5603ecb538f31c5200451b80d30912ce8587"
+ },
+ "Config/GC/DM2_dm2_capsule_nasa_worm_white.cfg": {
+  "member": "Config/GC/DM2_dm2_capsule_nasa_worm_white.cfg",
+  "sha256": "9e40e42bc95b955f7ccbf389e669d0670ab0fc62f6240b5e2b67cb765a1d51c7"
+ },
+ "Config/GC/DM2_dm2_capsule_polaris.cfg": {
+  "member": "Config/GC/DM2_dm2_capsule_polaris.cfg",
+  "sha256": "309aa09a5626c27a78be66ea0df8d998136efd0dc5d73096b2bfb555ac588cc4"
+ },
+ "Config/Vessels/AS350/as350.cfg": {
+  "member": "Config/Vessels/AS350/as350.cfg",
+  "sha256": "403494524f1a75dbb8056c5625a5115f47aec8e6a7b87d3a9f7159c0b1769ba5"
+ },
+ "Config/Vessels/DM2/dm2_capsule.cfg": {
+  "member": "Config/Vessels/DM2/dm2_capsule.cfg",
+  "sha256": "0419c742550b22aac13822718319e825ecd29ae4094d18a7bddbc5c37da551b4"
+ },
+ "Config/Vessels/DM2/dm2_capsule_1_crew.cfg": {
+  "member": "Config/Vessels/DM2/dm2_capsule_1_crew.cfg",
+  "sha256": "83df5ae1a92fa31c344c5791c163f710d721c9ea14a71613d29ce3fc09b878f5"
+ },
+ "Config/Vessels/DM2/dm2_capsule_axiom.cfg": {
+  "member": "Config/Vessels/DM2/dm2_capsule_axiom.cfg",
+  "sha256": "44fb62603375f650a0cd74da6bff4ffe71081df7255ce5527ccf7455c4a040ae"
+ },
+ "Config/Vessels/DM2/dm2_capsule_crew2.cfg": {
+  "member": "Config/Vessels/DM2/dm2_capsule_crew2.cfg",
+  "sha256": "112b9b3ec267daa13ea47c9ac59dc5d4f52b18dd52b14369bc4380497144404a"
+ },
+ "Config/Vessels/DM2/dm2_capsule_crew3.cfg": {
+  "member": "Config/Vessels/DM2/dm2_capsule_crew3.cfg",
+  "sha256": "25acb8e935f7683cc253f925096397dadfbd4ab73cc2e4699fa86a36948a86d7"
+ },
+ "Config/Vessels/DM2/dm2_capsule_cupola.cfg": {
+  "member": "Config/Vessels/DM2/dm2_capsule_cupola.cfg",
+  "edits": [
+   [
+    21,
+    21,
+    [
+     "LegacyAirfoilLoads = TRUE",
+     ""
+    ]
+   ]
+  ],
+  "crlf": true,
+  "exceptions": [],
+  "sha256": "7604afc59ce9d9dee6a4ba249e1da2e9f7afe9f8b1ee88f8c83aca316157a7aa"
+ },
+ "Config/Vessels/DM2/dm2_capsule_nasa_meatball_silver.cfg": {
+  "member": "Config/Vessels/DM2/dm2_capsule_nasa_meatball_silver.cfg",
+  "sha256": "1f07558e872654d446220911e0434b8c122c3361fa031230672b0960b3e92afe"
+ },
+ "Config/Vessels/DM2/dm2_capsule_nasa_meatball_white.cfg": {
+  "member": "Config/Vessels/DM2/dm2_capsule_nasa_meatball_white.cfg",
+  "sha256": "5c40a34ee947206a620985fe1fdec7dbc6094a5d8a57d82393322eeeae16024d"
+ },
+ "Config/Vessels/DM2/dm2_capsule_nasa_worm_white.cfg": {
+  "member": "Config/Vessels/DM2/dm2_capsule_nasa_worm_white.cfg",
+  "sha256": "971e7e9b5576d7eae92acd4baba5e01862f08c9524a7da45c132399354c9f8fc"
+ },
+ "Config/Vessels/DM2/dm2_capsule_no_crew.cfg": {
+  "member": "Config/Vessels/DM2/dm2_capsule_no_crew.cfg",
+  "sha256": "24759161bc7715ec776ac7242ee31ec6c01a49c80c70e5bdb978d4a2299a185d"
+ },
+ "Config/Vessels/DM2/dm2_capsule_polaris.cfg": {
+  "member": "Config/Vessels/DM2/dm2_capsule_polaris.cfg",
+  "sha256": "e7c3ae79d5e1d0479f2b8e2490298839dbe1026c1aeb812ff9fa0a5f08a5e7ac"
+ },
+ "Config/Vessels/DM2/dm2_chutes.cfg": {
+  "member": "Config/Vessels/DM2/dm2_chutes.cfg",
+  "sha256": "92ecae0bf4241ea4a87f49232cd58167b26f5d59287c3cbc10a4fc147e03fcb2"
+ },
+ "Config/Vessels/DM2/dm2_drogue.cfg": {
+  "member": "Config/Vessels/DM2/dm2_drogue.cfg",
+  "sha256": "516dd8a37c4c9c249faef387cc7a53902a5ee4711481460c65acae6e9bba15f7"
+ },
+ "Config/Vessels/DM2/dm2_eva.cfg": {
+  "member": "Config/Vessels/DM2/dm2_eva.cfg",
+  "sha256": "79a3dfc35570aceec601d655cb6d6666b30d4a57950f501f969ab03ded1b7b0a"
+ },
+ "Config/Vessels/DM2/dm2_trunk.cfg": {
+  "member": "Config/Vessels/DM2/dm2_trunk.cfg",
+  "sha256": "8fff90722070f816a56b87a27f733d76b7d34c797a8d326bcef9f22590d9109b"
+ },
+ "Config/Vessels/DM2/dm2_trunk_sd.cfg": {
+  "member": "Config/Vessels/DM2/dm2_trunk_sd.cfg",
+  "sha256": "9f88d33d4709f794c0e76bb3bd59dbc98dee665ad27965481c797ab6126939e6"
+ },
+ "Config/Vessels/DM2/f9h_drg2.cfg": {
+  "member": "Config/Vessels/DM2/f9h_drg2.cfg",
+  "sha256": "2f93c7cefda79522d68c78a59dacb963f683d10ef8df99d9b192624c34503b06"
+ },
+ "Config/Vessels/DM2/iss_dm2.cfg": {
+  "member": "Config/Vessels/DM2/iss_dm2.cfg",
+  "sha256": "2eb2daf8c99335427c65cfa8362e3d44fddc83d5a372abadcc23f08731d888a4"
+ },
+ "Config/Vessels/DM2/slc40abort.cfg": {
+  "member": "Config/Vessels/DM2/slc40abort.cfg",
+  "sha256": "0820964292597a572864cb58f83d3063bbc88eb33b6800921ed73a08e3f2a976"
+ },
+ "Config/Vessels/GoSearcher/go_searcher.cfg": {
+  "member": "Config/Vessels/GoSearcher/go_searcher.cfg",
+  "sha256": "8ae225cdc1c11718c264e07421f37da89a1a15dbca14bf14fa667500d88b0d17"
+ },
+ "Orbitersdk/samples/AS350/as350.cpp": {
+  "member": "Orbitersdk/samples/AS350/as350.cpp",
+  "edits": [
+   [
+    11,
+    11,
+    [
+     "#if defined(SPACEX_NATIVE)",
+     "#include <OrbiterSoundSDK40.h>",
+     "#else"
+    ]
+   ],
+   [
+    12,
+    12,
+    [
+     "#endif"
+    ]
+   ],
+   [
+    1463,
+    1464,
+    [
+     "\tsprintf(abuf,\"N/M = Rotor Tilt: %0.1f\u00c2\u00b0\", (rotor_trim * 10));"
+    ]
+   ],
+   [
+    1518,
+    1519,
+    [
+     "\tsprintf(abuf,\"Ground Speed %0.0f kts  Heading %0.1f\u00c2\u00b0\",(1.94384*ground_spd), (ground_hdg*DEG));"
+    ]
+   ],
+   [
+    1525,
+    1526,
+    [
+     "\tsprintf(abuf,\"P = Select Target: %s BRG %0.0f\u00c2\u00b0\",tgt_name, DEG*tgt_brg);"
+    ]
+   ]
+  ],
+  "crlf": true,
+  "exceptions": [],
+  "sha256": "9a7f77bbda6702a40b8aa975562dcf267f63ac28cdb11c56272596960c9bbc35"
+ },
+ "Orbitersdk/samples/CrewDragon 2022/dm2_capsule.cpp": {
+  "member": "Orbitersdk/samples/CrewDragon 2022/dm2_capsule.cpp",
+  "edits": [
+   [
+    16,
+    16,
+    [
+     "#if defined(SPACEX_NATIVE)",
+     "#include <OrbiterSoundSDK40.h>",
+     "#else"
+    ]
+   ],
+   [
+    17,
+    17,
+    [
+     "#endif"
+    ]
+   ],
+   [
+    68,
+    70,
+    [
+     "\t#ifdef SPACEX_NATIVE",
+     "    oapi::Font* font[1];",
+     "#else",
+     "    HFONT font[1];",
+     "#endif",
+     "\t#ifndef SPACEX_NATIVE",
+     "    HPEN pen[1];",
+     "#endif"
+    ]
+   ],
+   [
+    274,
+    274,
+    [
+     "\tvoid clbkVisualDestroyed (VISHANDLE vis, int refcount) override;",
+     "\tVISHANDLE currentVisual = nullptr;"
+    ]
+   ],
+   [
+    1540,
+    1541,
+    [
+     "\t#ifdef SPACEX_NATIVE",
+     "    g_Param.font[0] = oapiCreateFont(-16,true,\"Arial\");",
+     "#else",
+     "    g_Param.font[0] = CreateFont (-16, 0, 0, 0, 400, 0, 0, 0, 0, 0, 0, 0, 0, \"Arial\");",
+     "#endif"
+    ]
+   ],
+   [
+    1546,
+    1547,
+    [
+     "\t#ifdef SPACEX_NATIVE",
+     "    oapiReleaseFont(g_Param.font[0]);",
+     "#else",
+     "    DeleteObject (g_Param.font[0]);",
+     "#endif"
+    ]
+   ],
+   [
+    1567,
+    1567,
+    [
+     "void dm2_capsule::clbkVisualDestroyed (VISHANDLE vis, int refcount)",
+     "{",
+     "    if (vis != currentVisual) return;",
+     "    currentVisual = nullptr;",
+     "    dhMesh0 = dhMesh1 = dhMesh2 = dhMesh3 = nullptr;",
+     "    for (auto &mesh : dHMeshCrew) mesh = nullptr;",
+     "}",
+     ""
+    ]
+   ],
+   [
+    1569,
+    1569,
+    [
+     "currentVisual = vis;",
+     "dhMesh3 = nullptr;"
+    ]
+   ],
+   [
+    1818,
+    1819,
+    [
+     "\tif(sscanf(str, \"%f\", &new_ballast)!=1 || !std::isfinite(new_ballast))return false;"
+    ]
+   ],
+   [
+    3898,
+    3899,
+    [
+     "\tsprintf(abuf,\"Vel.Hdg. %0.2f\u00c2\u00b0\", curr_hdg*DEG);"
+    ]
+   ],
+   [
+    3905,
+    3906,
+    [
+     "\tsprintf(abuf,\"Req.Hdg. %0.2f\u00c2\u00b0\", req_hdg*DEG);"
+    ]
+   ],
+   [
+    3912,
+    3913,
+    [
+     "\tsprintf(abuf,\"Req.Inc. %0.2f\u00c2\u00b0\", req_inc*DEG );"
+    ]
+   ],
+   [
+    4172,
+    4173,
+    [
+     "//\tsprintf(abuf,\"Vel.Hdg. %0.2f\u00c2\u00b0\", curr_hdg*DEG);"
+    ]
+   ],
+   [
+    4179,
+    4180,
+    [
+     "//\tsprintf(abuf,\"Req.Hdg. %0.2f\u00c2\u00b0\", req_hdg*DEG);"
+    ]
+   ],
+   [
+    4186,
+    4187,
+    [
+     "//\tsprintf(abuf,\"Req.Inc. %0.2f\u00c2\u00b0\", req_inc*DEG );"
+    ]
+   ],
+   [
+    4750,
+    4751,
+    [
+     "{",
+     "\t// Physics may advance before the first visual exists. Retry on the next step.",
+     "\tif (!dhMesh2) return;",
+     ""
+    ]
+   ],
+   [
+    4766,
+    4768,
+    [
+     "\tif (dhMesh0) oapiSetTexture(dhMesh0,1,bs1);",
+     "\tif (dhMesh1) oapiSetTexture(dhMesh1,1,bs1);"
+    ]
+   ],
+   [
+    4777,
+    4778,
+    [
+     "\tif (tk_status == 0 && dhMesh3) oapiSetTexture(dhMesh3,1,sd3);"
+    ]
+   ],
+   [
+    6459,
+    6459,
+    [
+     "",
+     "#ifdef SPACEX_NATIVE",
+     "void dm2_capsule::RedrawPanel_MFDButton(SURFHANDLE surf,int mfd) {",
+     "    auto* skp=oapiGetSketchpad(surf);if(!skp)return;",
+     "    auto* old=skp->SetFont(g_Param.font[0]);",
+     "    skp->SetTextColor(oapiGetColour(225,255,216));",
+     "    skp->SetTextAlign(oapi::Sketchpad::CENTER);",
+     "    skp->SetBackgroundMode(oapi::Sketchpad::BK_TRANSPARENT);",
+     "    if(oapiGetMFDMode(mfd)!=MFD_NONE) {",
+     "        for(int bt=0;bt<12;++bt)if(auto label=oapiMFDButtonLabel(mfd,bt))",
+     "            skp->Text(bt<6?60:124,75+(bt%6)*73,label,std::strlen(label));",
+     "    }",
+     "    skp->SetFont(old);oapiReleaseSketchpad(skp);",
+     "}",
+     "#else"
+    ]
+   ],
+   [
+    6501,
+    6501,
+    [
+     "#endif"
+    ]
+   ]
+  ],
+  "crlf": true,
+  "exceptions": [],
+  "sha256": "1d0adef35f4cd3fa9d13f0ea0ae352020e0c3c5be2cff1c107fa889153f4b8de"
+ },
+ "Orbitersdk/samples/CrewDragon 2022/dm2_capsule_cupola.cpp": {
+  "member": "Orbitersdk/samples/CrewDragon 2022/dm2_capsule_cupola.cpp",
+  "edits": [
+   [
+    16,
+    16,
+    [
+     "#if defined(SPACEX_NATIVE)",
+     "#include <OrbiterSoundSDK40.h>",
+     "#else"
+    ]
+   ],
+   [
+    17,
+    17,
+    [
+     "#endif"
+    ]
+   ],
+   [
+    68,
+    70,
+    [
+     "\t#ifdef SPACEX_NATIVE",
+     "    oapi::Font* font[1];",
+     "#else",
+     "    HFONT font[1];",
+     "#endif",
+     "\t#ifndef SPACEX_NATIVE",
+     "    HPEN pen[1];",
+     "#endif"
+    ]
+   ],
+   [
+    275,
+    275,
+    [
+     "\tvoid clbkVisualDestroyed (VISHANDLE vis, int refcount) override;",
+     "\tVISHANDLE currentVisual = nullptr;"
+    ]
+   ],
+   [
+    1512,
+    1513,
+    [
+     "\t#ifdef SPACEX_NATIVE",
+     "    g_Param.font[0] = oapiCreateFont(-16,true,\"Arial\");",
+     "#else",
+     "    g_Param.font[0] = CreateFont (-16, 0, 0, 0, 400, 0, 0, 0, 0, 0, 0, 0, 0, \"Arial\");",
+     "#endif"
+    ]
+   ],
+   [
+    1518,
+    1519,
+    [
+     "\t#ifdef SPACEX_NATIVE",
+     "    oapiReleaseFont(g_Param.font[0]);",
+     "#else",
+     "    DeleteObject (g_Param.font[0]);",
+     "#endif"
+    ]
+   ],
+   [
+    1539,
+    1539,
+    [
+     "void dm2_capsule::clbkVisualDestroyed (VISHANDLE vis, int refcount)",
+     "{",
+     "    if (vis != currentVisual) return;",
+     "    currentVisual = nullptr;",
+     "    dhMesh0 = dhMesh1 = dhMesh2 = dhMesh3 = nullptr;",
+     "    for (auto &mesh : dHMeshCrew) mesh = nullptr;",
+     "}",
+     ""
+    ]
+   ],
+   [
+    1541,
+    1541,
+    [
+     "currentVisual = vis;",
+     "dhMesh3 = nullptr;"
+    ]
+   ],
+   [
+    1798,
+    1799,
+    [
+     "\tif(sscanf(str, \"%f\", &new_ballast)!=1 || !std::isfinite(new_ballast))return false;"
+    ]
+   ],
+   [
+    3773,
+    3774,
+    [
+     "\tsprintf(abuf,\"Vel.Hdg. %0.2f\u00c2\u00b0\", curr_hdg*DEG);"
+    ]
+   ],
+   [
+    3780,
+    3781,
+    [
+     "\tsprintf(abuf,\"Req.Hdg. %0.2f\u00c2\u00b0\", req_hdg*DEG);"
+    ]
+   ],
+   [
+    3787,
+    3788,
+    [
+     "\tsprintf(abuf,\"Req.Inc. %0.2f\u00c2\u00b0\", req_inc*DEG );"
+    ]
+   ],
+   [
+    4047,
+    4048,
+    [
+     "//\tsprintf(abuf,\"Vel.Hdg. %0.2f\u00c2\u00b0\", curr_hdg*DEG);"
+    ]
+   ],
+   [
+    4054,
+    4055,
+    [
+     "//\tsprintf(abuf,\"Req.Hdg. %0.2f\u00c2\u00b0\", req_hdg*DEG);"
+    ]
+   ],
+   [
+    4061,
+    4062,
+    [
+     "//\tsprintf(abuf,\"Req.Inc. %0.2f\u00c2\u00b0\", req_inc*DEG );"
+    ]
+   ],
+   [
+    4621,
+    4622,
+    [
+     "{",
+     "\t// Physics may advance before the first visual exists. Retry on the next step.",
+     "\tif (!dhMesh2) return;",
+     ""
+    ]
+   ],
+   [
+    4637,
+    4639,
+    [
+     "\tif (dhMesh0) oapiSetTexture(dhMesh0,1,bs1);",
+     "\tif (dhMesh1) oapiSetTexture(dhMesh1,1,bs1);"
+    ]
+   ],
+   [
+    4648,
+    4649,
+    [
+     "\tif (tk_status == 0 && dhMesh3) oapiSetTexture(dhMesh3,1,sd3);"
+    ]
+   ],
+   [
+    6332,
+    6332,
+    [
+     "",
+     "#ifdef SPACEX_NATIVE",
+     "void dm2_capsule::RedrawPanel_MFDButton(SURFHANDLE surf,int mfd) {",
+     "    auto* skp=oapiGetSketchpad(surf);if(!skp)return;",
+     "    auto* old=skp->SetFont(g_Param.font[0]);",
+     "    skp->SetTextColor(oapiGetColour(225,255,216));",
+     "    skp->SetTextAlign(oapi::Sketchpad::CENTER);",
+     "    skp->SetBackgroundMode(oapi::Sketchpad::BK_TRANSPARENT);",
+     "    if(oapiGetMFDMode(mfd)!=MFD_NONE) {",
+     "        for(int bt=0;bt<12;++bt)if(auto label=oapiMFDButtonLabel(mfd,bt))",
+     "            skp->Text(bt<6?60:124,75+(bt%6)*73,label,std::strlen(label));",
+     "    }",
+     "    skp->SetFont(old);oapiReleaseSketchpad(skp);",
+     "}",
+     "#else"
+    ]
+   ],
+   [
+    6374,
+    6374,
+    [
+     "#endif"
+    ]
+   ]
+  ],
+  "crlf": true,
+  "exceptions": [],
+  "sha256": "8f6da6be4a50093b9ed08c4b4293ed83a1cbcb74addfe0d173d388cfaccd2c6e"
+ },
+ "Orbitersdk/samples/CrewDragon 2022/dm2_capsule_polaris.cpp": {
+  "member": "Orbitersdk/samples/CrewDragon 2022/dm2_capsule_polaris.cpp",
+  "edits": [
+   [
+    16,
+    16,
+    [
+     "#if defined(SPACEX_NATIVE)",
+     "#include <OrbiterSoundSDK40.h>",
+     "#else"
+    ]
+   ],
+   [
+    17,
+    17,
+    [
+     "#endif"
+    ]
+   ],
+   [
+    68,
+    70,
+    [
+     "\t#ifdef SPACEX_NATIVE",
+     "    oapi::Font* font[1];",
+     "#else",
+     "    HFONT font[1];",
+     "#endif",
+     "\t#ifndef SPACEX_NATIVE",
+     "    HPEN pen[1];",
+     "#endif"
+    ]
+   ],
+   [
+    275,
+    275,
+    [
+     "\tvoid clbkVisualDestroyed (VISHANDLE vis, int refcount) override;",
+     "\tVISHANDLE currentVisual = nullptr;"
+    ]
+   ],
+   [
+    1512,
+    1513,
+    [
+     "\t#ifdef SPACEX_NATIVE",
+     "    g_Param.font[0] = oapiCreateFont(-16,true,\"Arial\");",
+     "#else",
+     "    g_Param.font[0] = CreateFont (-16, 0, 0, 0, 400, 0, 0, 0, 0, 0, 0, 0, 0, \"Arial\");",
+     "#endif"
+    ]
+   ],
+   [
+    1518,
+    1519,
+    [
+     "\t#ifdef SPACEX_NATIVE",
+     "    oapiReleaseFont(g_Param.font[0]);",
+     "#else",
+     "    DeleteObject (g_Param.font[0]);",
+     "#endif"
+    ]
+   ],
+   [
+    1539,
+    1539,
+    [
+     "void dm2_capsule_polaris::clbkVisualDestroyed (VISHANDLE vis, int refcount)",
+     "{",
+     "    if (vis != currentVisual) return;",
+     "    currentVisual = nullptr;",
+     "    dhMesh0 = dhMesh1 = dhMesh2 = dhMesh3 = nullptr;",
+     "    for (auto &mesh : dHMeshCrew) mesh = nullptr;",
+     "}",
+     ""
+    ]
+   ],
+   [
+    1541,
+    1541,
+    [
+     "currentVisual = vis;",
+     "dhMesh3 = nullptr;"
+    ]
+   ],
+   [
+    1798,
+    1799,
+    [
+     "\tif(sscanf(str, \"%f\", &new_ballast)!=1 || !std::isfinite(new_ballast))return false;"
+    ]
+   ],
+   [
+    4201,
+    4202,
+    [
+     "{",
+     "\t// Physics may advance before the first visual exists. Retry on the next step.",
+     "\tif (!dhMesh2) return;",
+     ""
+    ]
+   ],
+   [
+    4217,
+    4219,
+    [
+     "\tif (dhMesh0) oapiSetTexture(dhMesh0,1,bs1);",
+     "\tif (dhMesh1) oapiSetTexture(dhMesh1,1,bs1);"
+    ]
+   ],
+   [
+    4228,
+    4229,
+    [
+     "\tif (tk_status == 0 && dhMesh3) oapiSetTexture(dhMesh3,1,sd3);"
+    ]
+   ],
+   [
+    4976,
+    4976,
+    [
+     "",
+     "#ifdef SPACEX_NATIVE",
+     "void dm2_capsule_polaris::RedrawPanel_MFDButton(SURFHANDLE surf,int mfd) {",
+     "    auto* skp=oapiGetSketchpad(surf);if(!skp)return;",
+     "    auto* old=skp->SetFont(g_Param.font[0]);",
+     "    skp->SetTextColor(oapiGetColour(225,255,216));",
+     "    skp->SetTextAlign(oapi::Sketchpad::CENTER);",
+     "    skp->SetBackgroundMode(oapi::Sketchpad::BK_TRANSPARENT);",
+     "    if(oapiGetMFDMode(mfd)!=MFD_NONE) {",
+     "        for(int bt=0;bt<12;++bt)if(auto label=oapiMFDButtonLabel(mfd,bt))",
+     "            skp->Text(bt<6?60:124,75+(bt%6)*73,label,std::strlen(label));",
+     "    }",
+     "    skp->SetFont(old);oapiReleaseSketchpad(skp);",
+     "}",
+     "#else"
+    ]
+   ],
+   [
+    5018,
+    5018,
+    [
+     "#endif"
+    ]
+   ]
+  ],
+  "crlf": true,
+  "exceptions": [],
+  "sha256": "3c15eece447d19c38ffd9bf8f39964c2a156588d079d965d2a0a65e3a414e5b7"
+ },
+ "Orbitersdk/samples/CrewDragon 2022/dm2_chutes.cpp": {
+  "member": "Orbitersdk/samples/CrewDragon 2022/dm2_chutes.cpp",
+  "sha256": "2329d16dbed20059ccb4243055abd2e65038c57e4f79cdcc5484ff757aa648ae"
+ },
+ "Orbitersdk/samples/CrewDragon 2022/dm2_drogue.cpp": {
+  "member": "Orbitersdk/samples/CrewDragon 2022/dm2_drogue.cpp",
+  "sha256": "43aecafd7502a433aa71e1c615fbc9fecb8bd47a4d142e0f704ebe6937bd29c4"
+ },
+ "Orbitersdk/samples/CrewDragon 2022/dm2_eva.cpp": {
+  "member": "Orbitersdk/samples/CrewDragon 2022/dm2_eva.cpp",
+  "edits": [
+   [
+    19,
+    19,
+    [
+     "#if defined(SPACEX_NATIVE)",
+     "#include <OrbiterSoundSDK40.h>",
+     "#else"
+    ]
+   ],
+   [
+    20,
+    20,
+    [
+     "#endif"
+    ]
+   ]
+  ],
+  "crlf": true,
+  "exceptions": [],
+  "sha256": "0cb4cfec22cd50058ea3b3de9ce6218ce4577588342441d493d4297c72c20a5d"
+ },
+ "Orbitersdk/samples/CrewDragon 2022/dm2_trunk.cpp": {
+  "member": "Orbitersdk/samples/CrewDragon 2022/dm2_trunk.cpp",
+  "sha256": "ca540053b25efb675ec48027ca729a2097f9fc5152001347e1ed0d2dfbb96de5"
+ },
+ "Orbitersdk/samples/CrewDragon 2022/dm2_trunk_sd.cpp": {
+  "member": "Orbitersdk/samples/CrewDragon 2022/dm2_trunk_sd.cpp",
+  "sha256": "3bba9a331891c30f50f16baad31120129af9e474cc3efea91e67567ecf9adeb0"
+ },
+ "Orbitersdk/samples/CrewDragon 2022/slc40abort.cpp": {
+  "member": "Orbitersdk/samples/CrewDragon 2022/slc40abort.cpp",
+  "sha256": "148873970c7d3d5404081564e696a39370901578423d305dce0579724ecb5447"
+ },
+ "Orbitersdk/samples/CrewDragonMFD/CrewDragonMFD.cpp": {
+  "member": "Orbitersdk/samples/CrewDragonMFD/CrewDragonMFD.cpp",
+  "edits": [
+   [
+    12,
+    12,
+    [
+     "#ifndef SPACEX_NATIVE"
+    ]
+   ],
+   [
+    13,
+    13,
+    [
+     "#endif"
+    ]
+   ],
+   [
+    17,
+    17,
+    [
+     "#ifdef SPACEX_NATIVE",
+     "#include \"XRSoundPlatform.h\"",
+     "#include \"EntryBankTrace.h\"",
+     "#endif"
+    ]
+   ],
+   [
+    20,
+    20,
+    [
+     "",
+     "#ifdef SPACEX_NATIVE",
+     "static void MfdText(DragonMfdCanvas canvas,int x,int y,const char* value,int count) {canvas->Text(x,y,value,count);}",
+     "static void MfdTextColor(DragonMfdCanvas canvas,DWORD color) {canvas->SetTextColor(color);}",
+     "static void MfdTextAlign(DragonMfdCanvas canvas,int align) {canvas->SetTextAlign(align?oapi::Sketchpad::RIGHT:oapi::Sketchpad::LEFT);}",
+     "constexpr int DRAGON_ALIGN_LEFT=0,DRAGON_ALIGN_RIGHT=1;",
+     "#else",
+     "static void MfdText(DragonMfdCanvas canvas,int x,int y,const char* value,int count) {TextOut(canvas,x,y,value,count);}",
+     "static void MfdTextColor(DragonMfdCanvas canvas,DWORD color) {SetTextColor(canvas,color);}",
+     "static void MfdTextAlign(DragonMfdCanvas canvas,int align) {SetTextAlign(canvas,align);}",
+     "constexpr int DRAGON_ALIGN_LEFT=TA_LEFT,DRAGON_ALIGN_RIGHT=TA_RIGHT;",
+     "#endif",
+     ""
+    ]
+   ],
+   [
+    49,
+    50,
+    [
+     ""
+    ]
+   ],
+   [
+    73,
+    73,
+    [
+     "static OBJHANDLE sampled_entry_vessel = NULL;",
+     "static OBJHANDLE sampled_entry_body = NULL;"
+    ]
+   ],
+   [
+    106,
+    107,
+    [
+     ""
+    ]
+   ],
+   [
+    118,
+    119,
+    [
+     ""
+    ]
+   ],
+   [
+    120,
+    121,
+    [
+     "\tMFDMODESPECEX spec{};"
+    ]
+   ],
+   [
+    129,
+    130,
+    [
+     ""
+    ]
+   ],
+   [
+    185,
+    185,
+    [
+     "\tsampled_entry_vessel = NULL;",
+     "\tsampled_entry_body = NULL;",
+     "\tpost_step = 0;"
+    ]
+   ],
+   [
+    195,
+    195,
+    [
+     "// The entry controller differentiates horizon velocity. A restored scenario",
+     "// has no previous sample, and its local attitude may still be initializing.",
+     "static bool HaveEntrySample()",
+     "{",
+     "\tif (sampled_entry_vessel == MyVes && sampled_entry_body == gBod && post_step > 0)",
+     "\t\treturn true;",
+     "",
+     "\tVECTOR3 velocity;",
+     "\tvme->GetGroundspeedVector(FRAME_HORIZON, velocity);",
+     "\told_hSpeed = length(_V(velocity.x, 0, velocity.z));",
+     "\told_vSpeed = velocity.y;",
+     "\tsampled_entry_vessel = MyVes;",
+     "\tsampled_entry_body = gBod;",
+     "\tbank_timer = 0;",
+     "\tvSpeed_adjust = 0;",
+     "\treturn false;",
+     "}",
+     ""
+    ]
+   ],
+   [
+    202,
+    204,
+    [
+     "\tif (post_step <= 0) post_step = SimDT;",
+     "",
+     ""
+    ]
+   ],
+   [
+    221,
+    222,
+    []
+   ],
+   [
+    223,
+    224,
+    [
+     "",
+     ""
+    ]
+   ],
+   [
+    251,
+    252,
+    [
+     ""
+    ]
+   ],
+   [
+    254,
+    255,
+    [
+     "\tif (strlen(mfdtgtname) == 0)"
+    ]
+   ],
+   [
+    290,
+    291,
+    [
+     ""
+    ]
+   ],
+   [
+    292,
+    292,
+    [
+     "\tif (has_parent || (auto_reentry_sw != 1 && auto_reentry_sw != 2))",
+     "\t\tsampled_entry_vessel = NULL;"
+    ]
+   ],
+   [
+    304,
+    305,
+    [
+     ""
+    ]
+   ],
+   [
+    317,
+    318,
+    [
+     "else if (auto_reentry_sw == 1 || auto_reentry_sw == 2)"
+    ]
+   ],
+   [
+    319,
+    320,
+    []
+   ],
+   [
+    321,
+    330,
+    [
+     "\tif (vme->GetAltitude() < 15000)"
+    ]
+   ],
+   [
+    331,
+    332,
+    [
+     "\t\tCrewDragonMFD::KillAllRCS();"
+    ]
+   ],
+   [
+    333,
+    333,
+    [
+     "\t\tsampled_entry_vessel = NULL;"
+    ]
+   ],
+   [
+    334,
+    343,
+    [
+     "\telse if (HaveEntrySample())"
+    ]
+   ],
+   [
+    344,
+    346,
+    [
+     "\t\tif (auto_reentry_sw == 1)",
+     "\t\t\tCrewDragonMFD::CalculateFlightVectorReentry();",
+     "\t\telse",
+     "\t\t\tCrewDragonMFD::CalculateFlightVectorReentryNT();",
+     "\t\tCrewDragonMFD::GoToFlightVectorReentry();"
+    ]
+   ],
+   [
+    351,
+    352,
+    [
+     "else"
+    ]
+   ],
+   [
+    438,
+    439,
+    [
+     ""
+    ]
+   ],
+   [
+    479,
+    480,
+    [
+     "\telse"
+    ]
+   ],
+   [
+    496,
+    497,
+    [
+     "\telse"
+    ]
+   ],
+   [
+    534,
+    535,
+    [
+     ""
+    ]
+   ],
+   [
+    549,
+    550,
+    [
+     ""
+    ]
+   ],
+   [
+    554,
+    555,
+    [
+     ""
+    ]
+   ],
+   [
+    592,
+    593,
+    [
+     ""
+    ]
+   ],
+   [
+    608,
+    609,
+    [
+     ""
+    ]
+   ],
+   [
+    656,
+    657,
+    [
+     ""
+    ]
+   ],
+   [
+    670,
+    671,
+    [
+     "\telse"
+    ]
+   ],
+   [
+    687,
+    688,
+    [
+     "\telse"
+    ]
+   ],
+   [
+    704,
+    705,
+    [
+     "\telse"
+    ]
+   ],
+   [
+    779,
+    780,
+    [
+     "\telse"
+    ]
+   ],
+   [
+    789,
+    790,
+    [
+     "{"
+    ]
+   ],
+   [
+    817,
+    819,
+    [
+     "",
+     ""
+    ]
+   ],
+   [
+    885,
+    886,
+    [
+     ""
+    ]
+   ],
+   [
+    887,
+    888,
+    [
+     ""
+    ]
+   ],
+   [
+    903,
+    904,
+    [
+     ""
+    ]
+   ],
+   [
+    906,
+    907,
+    [
+     ""
+    ]
+   ],
+   [
+    919,
+    920,
+    [
+     ""
+    ]
+   ],
+   [
+    928,
+    929,
+    [
+     ""
+    ]
+   ],
+   [
+    980,
+    981,
+    [
+     ""
+    ]
+   ],
+   [
+    999,
+    1000,
+    [
+     ""
+    ]
+   ],
+   [
+    1017,
+    1018,
+    [
+     ""
+    ]
+   ],
+   [
+    1076,
+    1079,
+    [
+     "",
+     "",
+     ""
+    ]
+   ],
+   [
+    1178,
+    1179,
+    [
+     "\tif (flt_tgt_arc > PI2)"
+    ]
+   ],
+   [
+    1190,
+    1191,
+    [
+     ""
+    ]
+   ],
+   [
+    1213,
+    1214,
+    [
+     ""
+    ]
+   ],
+   [
+    1266,
+    1267,
+    [
+     ""
+    ]
+   ],
+   [
+    1332,
+    1333,
+    [
+     ""
+    ]
+   ],
+   [
+    1355,
+    1356,
+    [
+     ""
+    ]
+   ],
+   [
+    1359,
+    1360,
+    [
+     "\tif (flt_tgt_arc > PI2)"
+    ]
+   ],
+   [
+    1371,
+    1372,
+    [
+     ""
+    ]
+   ],
+   [
+    1393,
+    1395,
+    [
+     "",
+     ""
+    ]
+   ],
+   [
+    1417,
+    1418,
+    [
+     ": DragonMfdBase (w, h, vessel)"
+    ]
+   ],
+   [
+    1484,
+    1485,
+    [
+     "DragonMfdResult CrewDragonMFD::MsgProc (UINT msg, UINT mfd, WPARAM wparam, LPARAM lparam)"
+    ]
+   ],
+   [
+    1488,
+    1489,
+    [
+     "\t\treturn (DragonMfdResult)(new CrewDragonMFD ((wparam & 0xffff), ((wparam >> 16) & 0xffff), (VESSEL*)lparam));"
+    ]
+   ],
+   [
+    1497,
+    1498,
+    [
+     ""
+    ]
+   ],
+   [
+    1673,
+    1674,
+    [
+     ""
+    ]
+   ],
+   [
+    1751,
+    1752,
+    [
+     ""
+    ]
+   ],
+   [
+    1758,
+    1760,
+    [
+     "\telse",
+     "\t{"
+    ]
+   ],
+   [
+    1774,
+    1775,
+    [
+     "\t{"
+    ]
+   ],
+   [
+    1795,
+    1796,
+    [
+     "\t{"
+    ]
+   ],
+   [
+    1803,
+    1804,
+    [
+     ""
+    ]
+   ],
+   [
+    1811,
+    1812,
+    [
+     ""
+    ]
+   ],
+   [
+    1828,
+    1829,
+    [
+     ""
+    ]
+   ],
+   [
+    1833,
+    1834,
+    [
+     "#ifdef SPACEX_NATIVE",
+     "bool CrewDragonMFD::Update(oapi::Sketchpad* hDC)",
+     "#else",
+     "void CrewDragonMFD::Update(HDC hDC)",
+     "#endif"
+    ]
+   ],
+   [
+    1876,
+    1877,
+    [
+     ""
+    ]
+   ],
+   [
+    1881,
+    1882,
+    [
+     ""
+    ]
+   ],
+   [
+    1907,
+    1908,
+    [
+     "\t#ifdef SPACEX_NATIVE",
+     "        hDC->SetFont(GetDefaultFont(0));",
+     "#else",
+     "        SelectDefaultFont(hDC,0);",
+     "#endif"
+    ]
+   ],
+   [
+    1911,
+    1914,
+    []
+   ],
+   [
+    1915,
+    1916,
+    [
+     "\t\t#ifdef SPACEX_NATIVE",
+     "        hDC->SetFont(GetDefaultFont(0));",
+     "#else",
+     "        SelectDefaultFont(hDC,0);",
+     "#endif",
+     "\t\tMfdTextColor(hDC, 0x0033FF33);\t// green"
+    ]
+   ],
+   [
+    1917,
+    1918,
+    [
+     "\t\tMfdText(hDC,(0.5*cw),(ch*2.7),\"Vessel\", 6);"
+    ]
+   ],
+   [
+    1919,
+    1920,
+    [
+     "\t\tMfdText(hDC,(0.5*cw),(ch*6),\"Target\", 6);"
+    ]
+   ],
+   [
+    1921,
+    1922,
+    [
+     "\t\tMfdText(hDC,(0.5*cw),(ch*9.3),\"Ref.Planet\", 10);",
+     "",
+     "\t\tMfdTextColor(hDC, 0x0033FFFF);\t// Yellow"
+    ]
+   ],
+   [
+    1926,
+    1927,
+    [
+     "\t\tMfdText(hDC,(cw*0.5),(ch*3.7),kbuf,strlen(kbuf));"
+    ]
+   ],
+   [
+    1932,
+    1933,
+    [
+     "\t\tMfdText(hDC,(cw*0.5),(ch*7),dbuf,strlen(dbuf));"
+    ]
+   ],
+   [
+    1938,
+    1939,
+    [
+     "\t\tMfdText(hDC,(cw*0.5),(ch*10.3),kbuf,strlen(kbuf));"
+    ]
+   ],
+   [
+    1941,
+    1943,
+    [
+     "\t\tMfdTextColor(hDC, 0x0033FF33);\t// green",
+     "\t\tMfdText(hDC,(0.5*cw),(ch*12.6),\"Auto De-Orbit\", 13);"
+    ]
+   ],
+   [
+    1945,
+    1947,
+    [
+     "\t\t\tMfdTextColor(hDC, 0x0033FF33);",
+     "\t\t\tMfdText(hDC,(0.5*cw),(ch*13.6),\"N/A\", 3);"
+    ]
+   ],
+   [
+    1950,
+    1952,
+    [
+     "\t\t\tMfdTextColor(hDC, 0x0033FF33);",
+     "\t\t\tMfdText(hDC,(0.5*cw),(ch*13.6),\"OFF\", 3);"
+    ]
+   ],
+   [
+    1955,
+    1957,
+    [
+     "\t\t\tMfdTextColor(hDC, 0x005555FF);",
+     "\t\t\tMfdText(hDC,(0.5*cw),(ch*13.6),\"ACTIVE\", 6);"
+    ]
+   ],
+   [
+    1960,
+    1962,
+    [
+     "\t\t\tMfdTextColor(hDC, 0x00FFFFFF);",
+     "\t\t\tMfdText(hDC,(0.5*cw),(ch*13.6),\"FINISHED\", 8);"
+    ]
+   ],
+   [
+    1964,
+    1966,
+    [
+     "\t\tMfdTextColor(hDC, 0x0033FF33);\t// green",
+     "\t\tMfdText(hDC,(0.5*cw),(ch*15.9),\"Auto Re-Entry\", 13);"
+    ]
+   ],
+   [
+    1969,
+    1971,
+    [
+     "\t\t\tMfdTextColor(hDC, 0x0033FF33);",
+     "\t\t\tMfdText(hDC,(0.5*cw),(ch*16.9),\"OFF\", 3);"
+    ]
+   ],
+   [
+    1974,
+    1976,
+    [
+     "\t\t\tMfdTextColor(hDC, 0x0033FF33);",
+     "\t\t\tMfdText(hDC,(0.5*cw),(ch*16.9),\"FINISHED\", 8);"
+    ]
+   ],
+   [
+    1979,
+    1981,
+    [
+     "\t\t\tMfdTextColor(hDC, 0x005555FF);",
+     "\t\t\tMfdText(hDC,(0.5*cw),(ch*16.9),\"ACTIVE\", 6);"
+    ]
+   ],
+   [
+    1983,
+    1985,
+    [
+     "\t\tMfdTextColor(hDC, 0x0033FF33);\t// green",
+     "\t\tMfdText(hDC,(0.5*cw),(ch*19.2),\"Chutes Arm/Safe\", 15);"
+    ]
+   ],
+   [
+    1987,
+    1989,
+    [
+     "\t\tMfdTextColor(hDC, 0x005555FF);",
+     "\t\tMfdText(hDC,(0.5*cw),(ch*20.2),\"ARMED\", 5);"
+    ]
+   ],
+   [
+    1992,
+    1994,
+    [
+     "\t\t//MfdTextColor(hDC, 0x0033FFFF);",
+     "\t\t//MfdText(hDC,(0.5*cw),(ch*20.2),\"DEPLOYED\", 8);"
+    ]
+   ],
+   [
+    1995,
+    1996,
+    [
+     "\t\telse MfdText(hDC,(0.5*cw),(ch*20.2),\"SAFE\", 4);"
+    ]
+   ],
+   [
+    1998,
+    1999,
+    [
+     "\t\tMfdTextAlign(hDC, DRAGON_ALIGN_RIGHT);"
+    ]
+   ],
+   [
+    2000,
+    2002,
+    [
+     "\t\tMfdTextColor(hDC, 0x0033FF33);\t// green",
+     "\t\tMfdText(hDC,(37*cw),(ch*19.7),\"MFD Display\", 11);"
+    ]
+   ],
+   [
+    2003,
+    2004,
+    [
+     "\t\tMfdTextAlign(hDC, DRAGON_ALIGN_LEFT);"
+    ]
+   ],
+   [
+    2005,
+    2017,
+    [
+     "\t\t//MfdTextColor(hDC, 0x0033FF33);\t// green",
+     "\t\tMfdTextColor(hDC, 0x00FF6666);\t// blue",
+     "",
+     "\t\tMfdText(hDC,(16.5*cw),(ch*7.7),\"T-to-Burn\",9);",
+     "\t\tMfdText(hDC,(16.5*cw),(ch*8.7),\"Tgt.Range\",9);",
+     "\t\tMfdText(hDC,(16.5*cw),(ch*9.7),\"Cross-Range\",11);",
+     "\t\tMfdText(hDC,(16.5*cw),(ch*10.7),\"Required Inc\",12);",
+     "\t//\tMfdText(hDC,(16.5*cw),(ch*6.7),\"Required Hdg\",12);",
+     "\t//\tMfdText(hDC,(16.5*cw),(ch*7.7),\"Current Hdg\",11);",
+     "\t\tMfdText(hDC,(16.5*cw),(ch*17),\"Available dV\",12);",
+     "\t\tMfdText(hDC,(16.5*cw),(ch*18),\"De-Orbit dV\",11);",
+     ""
+    ]
+   ],
+   [
+    2020,
+    2021,
+    [
+     "\t\tMfdText(hDC,(16.5*cw),(ch*14.7),kbuf,strlen(kbuf));"
+    ]
+   ],
+   [
+    2026,
+    2027,
+    [
+     "\t\tMfdText(hDC,(16.5*cw),(ch*2.7),kbuf,strlen(kbuf));"
+    ]
+   ],
+   [
+    2030,
+    2032,
+    [
+     "\t\tMfdTextColor(hDC, 0x00FFFFFF);\t// white",
+     "\t\tMfdTextAlign(hDC, DRAGON_ALIGN_RIGHT);"
+    ]
+   ],
+   [
+    2035,
+    2036,
+    [
+     "\t\tMfdText(hDC,(32*cw),(ch*7.7),\"N/A   \", 3);"
+    ]
+   ],
+   [
+    2039,
+    2040,
+    [
+     "\t\tMfdText(hDC,(32*cw),(ch*7.7),\"N/A   \", 3);"
+    ]
+   ],
+   [
+    2047,
+    2048,
+    [
+     "\t\t\tMfdText(hDC,(36*cw),(ch*7.7),kbuf,strlen(kbuf));"
+    ]
+   ],
+   [
+    2051,
+    2053,
+    [
+     "\t\t\tMfdTextColor(hDC, 0x005555FF);",
+     "\t\t\tMfdText(hDC,(35*cw),(ch*7.7),\"BURNING\", 7);"
+    ]
+   ],
+   [
+    2054,
+    2055,
+    [
+     "\t\tMfdTextColor(hDC, 0x00FFFFFF);"
+    ]
+   ],
+   [
+    2058,
+    2059,
+    [
+     "\t\tMfdText(hDC,(35*cw),(ch*7.7),\"FINISHED\", 8);"
+    ]
+   ],
+   [
+    2064,
+    2065,
+    [
+     "\t\tMfdText(hDC,(37*cw),(ch*8.7),kbuf,strlen(kbuf));"
+    ]
+   ],
+   [
+    2070,
+    2071,
+    [
+     "\t\tMfdText(hDC,(37*cw),(ch*9.7),kbuf,strlen(kbuf));"
+    ]
+   ],
+   [
+    2075,
+    2077,
+    [
+     "\t\tsprintf(kbuf,\"%0.2f\u00ef\u00bf\u00bd\", req_inc*DEG);",
+     "\t\tMfdText(hDC,(37*cw),(ch*10.7),kbuf,strlen(kbuf));"
+    ]
+   ],
+   [
+    2082,
+    2084,
+    [
+     "\t\tsprintf(kbuf,\"%0.1f\u00ef\u00bf\u00bd\", req_hdg*DEG);",
+     "\t\tMfdText(hDC,(36*cw),(ch*6.7),kbuf,strlen(kbuf));"
+    ]
+   ],
+   [
+    2088,
+    2090,
+    [
+     "\t\tsprintf(kbuf,\"%0.1f\u00ef\u00bf\u00bd\", curr_hdg*DEG);",
+     "\t\tMfdText(hDC,(36*cw),(ch*7.7),kbuf,strlen(kbuf));"
+    ]
+   ],
+   [
+    2095,
+    2096,
+    [
+     "\t\tMfdText(hDC,(37*cw),(ch*17),kbuf,strlen(kbuf));"
+    ]
+   ],
+   [
+    2105,
+    2106,
+    [
+     "\t\tMfdText(hDC,(37*cw),(ch*18),kbuf,strlen(kbuf));"
+    ]
+   ],
+   [
+    2111,
+    2112,
+    [
+     "\t\tMfdText(hDC,(34*cw),(ch*14.7),kbuf,strlen(kbuf));"
+    ]
+   ],
+   [
+    2119,
+    2121,
+    [
+     "\t\tMfdTextAlign(hDC, DRAGON_ALIGN_LEFT);",
+     "\t\tMfdText(hDC,(29*cw),(ch*2.7),kbuf,strlen(kbuf));"
+    ]
+   ],
+   [
+    2125,
+    2127,
+    [
+     "\t\tMfdTextColor(hDC, 0x00FF6666);\t// blue",
+     "\t\tMfdTextAlign(hDC, DRAGON_ALIGN_LEFT);"
+    ]
+   ],
+   [
+    2129,
+    2130,
+    [
+     "\t\tMfdText(hDC,(16.5*cw),(ch*3.7),kbuf,strlen(kbuf));"
+    ]
+   ],
+   [
+    2132,
+    2133,
+    [
+     "\t\tMfdText(hDC,(16.5*cw),(ch*4.7),kbuf,strlen(kbuf));"
+    ]
+   ],
+   [
+    2135,
+    2136,
+    [
+     "\t\tMfdText(hDC,(16.5*cw),(ch*5.7),kbuf,strlen(kbuf));"
+    ]
+   ],
+   [
+    2137,
+    2138,
+    [
+     "\t\tMfdTextColor(hDC, 0x00FFFFFF);\t// white"
+    ]
+   ],
+   [
+    2140,
+    2141,
+    [
+     "\t\tMfdText(hDC,(29*cw),(ch*3.7),kbuf,strlen(kbuf));"
+    ]
+   ],
+   [
+    2142,
+    2144,
+    [
+     "\t\tsprintf(kbuf,\"%0.3f\u00ef\u00bf\u00bd\", hud_omega*DEG);",
+     "\t\tMfdText(hDC,(29*cw),(ch*4.7),kbuf,strlen(kbuf));"
+    ]
+   ],
+   [
+    2145,
+    2147,
+    [
+     "\t\tsprintf(kbuf,\"%0.1f\u00ef\u00bf\u00bd\", hud_lambda);",
+     "\t\tMfdText(hDC,(29*cw),(ch*5.7),kbuf,strlen(kbuf));"
+    ]
+   ],
+   [
+    2152,
+    2153,
+    [
+     "\t//\tMfdText(hDC,(35*cw),(ch*12.7),kbuf,strlen(kbuf));"
+    ]
+   ],
+   [
+    2155,
+    2157,
+    []
+   ],
+   [
+    2158,
+    2159,
+    [
+     "//\t\tMfdTextColor(hDC, 0x00FF6666);\t// blue",
+     "",
+     "//\t\tMfdTextColor(hDC, 0x00999999);\t// white"
+    ]
+   ],
+   [
+    2162,
+    2164,
+    [
+     "\t#ifdef SPACEX_NATIVE",
+     "        hDC->SetFont(GetDefaultFont(0));",
+     "#else",
+     "        SelectDefaultFont(hDC,0);",
+     "#endif",
+     "\tMfdTextColor(hDC, 0x0033FF33);\t// green"
+    ]
+   ],
+   [
+    2165,
+    2166,
+    [
+     "\tMfdText(hDC,(0.5*cw),(ch*2.7),\"Nose Hatch\", 10);"
+    ]
+   ],
+   [
+    2167,
+    2168,
+    [
+     "\tMfdText(hDC,(0.5*cw),(ch*6),\"Side Hatch\", 10);"
+    ]
+   ],
+   [
+    2169,
+    2170,
+    [
+     "\tMfdText(hDC,(0.5*cw),(ch*9.3),\"Nose Cone\", 9);"
+    ]
+   ],
+   [
+    2171,
+    2174,
+    [
+     "\tMfdText(hDC,(0.5*cw),(ch*12.6),\"Jettison Payload\", 16);"
+    ]
+   ],
+   [
+    2175,
+    2176,
+    [
+     "\tMfdText(hDC,(0.5*cw),(ch*15.9),\"Jettison Trunk\", 14);",
+     "",
+     "\tMfdText(hDC,(0.5*cw),(ch*19.2),\"RCS Normal/Reentry\", 18);"
+    ]
+   ],
+   [
+    2180,
+    2182,
+    [
+     "\t\tMfdTextColor(hDC, 0x005555FF);",
+     "\t\tMfdText(hDC,(0.5*cw),(ch*3.7),\"OPEN\", 4);"
+    ]
+   ],
+   [
+    2184,
+    2187,
+    [
+     "\t\t{",
+     "\t\tMfdTextColor(hDC, 0x0033FF33);",
+     "\t\tMfdText(hDC,(0.5*cw),(ch*3.7),\"CLOSED\", 6);"
+    ]
+   ],
+   [
+    2189,
+    2192,
+    [
+     "\t\t{",
+     "\t\tMfdTextColor(hDC, 0x0033FFFF);",
+     "\t\tMfdText(hDC,(0.5*cw),(ch*3.7),\"OPENING\", 7);"
+    ]
+   ],
+   [
+    2194,
+    2197,
+    [
+     "\t\t{",
+     "\t\tMfdTextColor(hDC, 0x0033FFFF);",
+     "\t\tMfdText(hDC,(0.5*cw),(ch*3.7),\"CLOSING\", 7);"
+    ]
+   ],
+   [
+    2201,
+    2203,
+    [
+     "\t\tMfdTextColor(hDC, 0x005555FF);",
+     "\t\tMfdText(hDC,(0.5*cw),(ch*7),\"OPEN\", 4);"
+    ]
+   ],
+   [
+    2205,
+    2208,
+    [
+     "\t\t{",
+     "\t\tMfdTextColor(hDC, 0x0033FF33);",
+     "\t\tMfdText(hDC,(0.5*cw),(ch*7),\"CLOSED\", 6);"
+    ]
+   ],
+   [
+    2210,
+    2213,
+    [
+     "\t\t{",
+     "\t\tMfdTextColor(hDC, 0x0033FFFF);",
+     "\t\tMfdText(hDC,(0.5*cw),(ch*7),\"OPENING\", 7);"
+    ]
+   ],
+   [
+    2215,
+    2218,
+    [
+     "\t\t{",
+     "\t\tMfdTextColor(hDC, 0x0033FFFF);",
+     "\t\tMfdText(hDC,(0.5*cw),(ch*7),\"CLOSING\", 7);"
+    ]
+   ],
+   [
+    2222,
+    2224,
+    [
+     "\t\tMfdTextColor(hDC, 0x005555FF);",
+     "\t\tMfdText(hDC,(0.5*cw),(ch*10.3),\"OPEN\", 4);"
+    ]
+   ],
+   [
+    2226,
+    2229,
+    [
+     "\t\t{",
+     "\t\tMfdTextColor(hDC, 0x0033FF33);",
+     "\t\tMfdText(hDC,(0.5*cw),(ch*10.3),\"CLOSED\", 6);"
+    ]
+   ],
+   [
+    2231,
+    2234,
+    [
+     "\t\t{",
+     "\t\tMfdTextColor(hDC, 0x0033FFFF);",
+     "\t\tMfdText(hDC,(0.5*cw),(ch*10.3),\"OPENING\", 7);"
+    ]
+   ],
+   [
+    2236,
+    2239,
+    [
+     "\t\t{",
+     "\t\tMfdTextColor(hDC, 0x0033FFFF);",
+     "\t\tMfdText(hDC,(0.5*cw),(ch*10.3),\"CLOSING\", 7);"
+    ]
+   ],
+   [
+    2243,
+    2245,
+    [
+     "\t\tMfdTextColor(hDC, 0x0033FF33);",
+     "\t\tMfdText(hDC,(0.5*cw),(ch*13.6),\"STOWED\", 6);"
+    ]
+   ],
+   [
+    2247,
+    2250,
+    [
+     "\t\t{",
+     "\t\tMfdTextColor(hDC, 0x0033FF33);",
+     "\t\tMfdText(hDC,(0.5*cw),(ch*13.6),\"JETTISONED\", 10);"
+    ]
+   ],
+   [
+    2254,
+    2256,
+    [
+     "\t\tMfdTextColor(hDC, 0x0033FF33);",
+     "\t\tMfdText(hDC,(0.5*cw),(ch*16.9),\"JETTISONED\", 10);"
+    ]
+   ],
+   [
+    2258,
+    2261,
+    [
+     "\t\t{",
+     "\t\tMfdTextColor(hDC, 0x0033FF33);",
+     "\t\tMfdText(hDC,(0.5*cw),(ch*16.9),\"ATTACHED\", 8);"
+    ]
+   ],
+   [
+    2265,
+    2267,
+    [
+     "\t\tMfdTextColor(hDC, 0x005555FF);",
+     "\t\tMfdText(hDC,(0.5*cw),(ch*20.2),\"REENTRY\", 7);"
+    ]
+   ],
+   [
+    2269,
+    2272,
+    [
+     "\t\t{",
+     "\t\tMfdTextColor(hDC, 0x0033FF33);",
+     "\t\tMfdText(hDC,(0.5*cw),(ch*20.2),\"NORMAL\", 6);"
+    ]
+   ],
+   [
+    2274,
+    2275,
+    [
+     ""
+    ]
+   ],
+   [
+    2277,
+    2280,
+    [
+     "\tMfdTextAlign(hDC, DRAGON_ALIGN_RIGHT);",
+     "\tMfdTextColor(hDC, 0x0033FF33);",
+     "\tMfdText(hDC,(37*cw),(ch*2.7),\"Extend/Retract Dock\", 19);"
+    ]
+   ],
+   [
+    2281,
+    2282,
+    [
+     "\tMfdText(hDC,(37*cw),(ch*6),\"Cabin Lights\", 12);"
+    ]
+   ],
+   [
+    2283,
+    2284,
+    [
+     "\tMfdText(hDC,(37*cw),(ch*9.3),\"NAV Beacons\", 11);"
+    ]
+   ],
+   [
+    2285,
+    2286,
+    [
+     "\tMfdText(hDC,(37*cw),(ch*12.6),\"Fwd.Lamp 1\", 10);"
+    ]
+   ],
+   [
+    2287,
+    2288,
+    [
+     "\tMfdText(hDC,(37*cw),(ch*15.9),\"Fwd.Lamp 2\", 10);"
+    ]
+   ],
+   [
+    2289,
+    2290,
+    [
+     "\tMfdText(hDC,(37*cw),(ch*19.7),\"MFD Display\", 11);"
+    ]
+   ],
+   [
+    2294,
+    2296,
+    [
+     "\t\tMfdTextColor(hDC, 0x005555FF);",
+     "\t\tMfdText(hDC,(37*cw),(ch*3.7),\"EXTENDED\", 8);"
+    ]
+   ],
+   [
+    2298,
+    2301,
+    [
+     "\t\t{",
+     "\t\tMfdTextColor(hDC, 0x0033FF33);",
+     "\t\tMfdText(hDC,(37*cw),(ch*3.7),\"RETRACTED\", 9);"
+    ]
+   ],
+   [
+    2303,
+    2306,
+    [
+     "\t\t{",
+     "\t\tMfdTextColor(hDC, 0x0033FFFF);",
+     "\t\tMfdText(hDC,(37*cw),(ch*3.7),\"EXTENDING\", 9);"
+    ]
+   ],
+   [
+    2308,
+    2311,
+    [
+     "\t\t{",
+     "\t\tMfdTextColor(hDC, 0x0033FFFF);",
+     "\t\tMfdText(hDC,(37*cw),(ch*3.7),\"RETRACTING\", 10);"
+    ]
+   ],
+   [
+    2315,
+    2317,
+    [
+     "\t\tMfdTextColor(hDC, 0x0033FF33);",
+     "\t\tMfdText(hDC,(37*cw),(ch*7),\"OFF\", 3);"
+    ]
+   ],
+   [
+    2319,
+    2322,
+    [
+     "\t\t{",
+     "\t\tMfdTextColor(hDC, 0x0033FFFF);",
+     "\t\tMfdText(hDC,(37*cw),(ch*7),\"ON\", 2);"
+    ]
+   ],
+   [
+    2326,
+    2328,
+    [
+     "\t\tMfdTextColor(hDC, 0x0033FFFF);",
+     "\t\tMfdText(hDC,(37*cw),(ch*10.3),\"ON\", 2);"
+    ]
+   ],
+   [
+    2330,
+    2333,
+    [
+     "\t\t{",
+     "\t\tMfdTextColor(hDC, 0x0033FF33);",
+     "\t\tMfdText(hDC,(37*cw),(ch*10.3),\"OFF\", 3);"
+    ]
+   ],
+   [
+    2337,
+    2339,
+    [
+     "\t\tMfdTextColor(hDC, 0x0033FFFF);",
+     "\t\tMfdText(hDC,(37*cw),(ch*13.6),\"ON\", 2);"
+    ]
+   ],
+   [
+    2341,
+    2344,
+    [
+     "\t\t{",
+     "\t\tMfdTextColor(hDC, 0x0033FF33);",
+     "\t\tMfdText(hDC,(37*cw),(ch*13.6),\"OFF\", 3);"
+    ]
+   ],
+   [
+    2348,
+    2350,
+    [
+     "\t\tMfdTextColor(hDC, 0x0033FFFF);",
+     "\t\tMfdText(hDC,(37*cw),(ch*16.9),\"ON\", 2);"
+    ]
+   ],
+   [
+    2352,
+    2355,
+    [
+     "\t\t{",
+     "\t\tMfdTextColor(hDC, 0x0033FF33);",
+     "\t\tMfdText(hDC,(37*cw),(ch*16.9),\"OFF\", 3);"
+    ]
+   ],
+   [
+    2359,
+    2359,
+    [
+     "#ifdef SPACEX_NATIVE",
+     "    return true;",
+     "#endif"
+    ]
+   ],
+   [
+    2377,
+    2378,
+    [
+     "//"
+    ]
+   ],
+   [
+    2399,
+    2400,
+    [
+     "//\tif(altd < 85000)"
+    ]
+   ],
+   [
+    2401,
+    2402,
+    [
+     "//"
+    ]
+   ],
+   [
+    2406,
+    2407,
+    [
+     "//"
+    ]
+   ],
+   [
+    2441,
+    2442,
+    [
+     "//"
+    ]
+   ],
+   [
+    2467,
+    2468,
+    [
+     "//"
+    ]
+   ],
+   [
+    2469,
+    2470,
+    [
+     "//"
+    ]
+   ],
+   [
+    2492,
+    2493,
+    [
+     ""
+    ]
+   ],
+   [
+    2522,
+    2522,
+    [
+     "// Keep the legacy '$' encoding in scenario files without changing live guidance.",
+     "static void EncodeScenarioName(const char *name, char (&buffer)[256])",
+     "{",
+     "    snprintf(buffer, sizeof(buffer), \"%s\", name);",
+     "    for (char *p = buffer; *p; ++p) {",
+     "        if (*p == ' ') *p = '$';",
+     "    }",
+     "}",
+     ""
+    ]
+   ],
+   [
+    2524,
+    2558,
+    [
+     "    char encoded[256];",
+     "    EncodeScenarioName(mfdtgtname, encoded);",
+     "    oapiWriteScenario_string(scn, \"TGT\", encoded);",
+     "    EncodeScenarioName(vesname, encoded);",
+     "    oapiWriteScenario_string(scn, \"VES\", encoded);",
+     "    EncodeScenarioName(gbodyname, encoded);",
+     "    oapiWriteScenario_string(scn, \"GBD\", encoded);"
+    ]
+   ],
+   [
+    2574,
+    2575,
+    [
+     "\t\t\tsscanf (line+3, \"%255s\", mfdtgtname);"
+    ]
+   ],
+   [
+    2576,
+    2577,
+    [
+     "\t\t\tsscanf (line+3, \"%255s\", vesname);"
+    ]
+   ],
+   [
+    2578,
+    2579,
+    [
+     "\t\t\tsscanf (line+3, \"%255s\", gbodyname);"
+    ]
+   ],
+   [
+    2587,
+    2588,
+    [
+     "\tfor (int i = 0; i < (int)strlen(mfdtgtname); i++)"
+    ]
+   ],
+   [
+    2589,
+    2590,
+    [
+     "\t\tif (mfdtgtname[i] == '$')"
+    ]
+   ],
+   [
+    2597,
+    2598,
+    [
+     "\tfor (int i = 0; i < (int)strlen(vesname); i++)"
+    ]
+   ],
+   [
+    2599,
+    2600,
+    [
+     "\t\tif (vesname[i] == '$')"
+    ]
+   ],
+   [
+    2606,
+    2607,
+    [
+     "\tfor (int i = 0; i < (int)strlen(gbodyname); i++)"
+    ]
+   ],
+   [
+    2608,
+    2609,
+    [
+     "\t\tif (gbodyname[i] == '$')"
+    ]
+   ],
+   [
+    2649,
+    2650,
+    [
+     "\tsaveprm.sp3\t\t = auto_reentry_sw;"
+    ]
+   ],
+   [
+    2658,
+    2659,
+    [
+     ""
+    ]
+   ],
+   [
+    2670,
+    2671,
+    [
+     ""
+    ]
+   ],
+   [
+    2672,
+    2674,
+    [
+     "",
+     "\tVECTOR3 vel_loc, pos_loc;"
+    ]
+   ],
+   [
+    2685,
+    2686,
+    [
+     ""
+    ]
+   ],
+   [
+    2694,
+    2698,
+    [
+     "",
+     "",
+     "",
+     "\tif(hTgt == NULL)"
+    ]
+   ],
+   [
+    2724,
+    2725,
+    [
+     ""
+    ]
+   ],
+   [
+    2749,
+    2750,
+    [
+     ""
+    ]
+   ],
+   [
+    2779,
+    2780,
+    [
+     ""
+    ]
+   ],
+   [
+    2865,
+    2866,
+    [
+     ""
+    ]
+   ],
+   [
+    2879,
+    2880,
+    [
+     ""
+    ]
+   ],
+   [
+    2882,
+    2883,
+    [
+     ""
+    ]
+   ],
+   [
+    2918,
+    2919,
+    [
+     ""
+    ]
+   ],
+   [
+    2927,
+    2928,
+    [
+     ""
+    ]
+   ],
+   [
+    2938,
+    2938,
+    [
+     "#ifdef SPACEX_NATIVE",
+     "\tTraceEntryBank(vel_unit, nml_unit, new_bank_angle);",
+     "#endif"
+    ]
+   ],
+   [
+    2949,
+    2950,
+    [
+     ""
+    ]
+   ],
+   [
+    2951,
+    2953,
+    [
+     "",
+     "\tVECTOR3 vel_loc, pos_loc;"
+    ]
+   ],
+   [
+    2964,
+    2965,
+    [
+     ""
+    ]
+   ],
+   [
+    3003,
+    3004,
+    [
+     ""
+    ]
+   ],
+   [
+    3007,
+    3009,
+    [
+     "",
+     ""
+    ]
+   ],
+   [
+    3011,
+    3012,
+    [
+     ""
+    ]
+   ],
+   [
+    3027,
+    3028,
+    [
+     ""
+    ]
+   ],
+   [
+    3036,
+    3038,
+    [
+     "",
+     ""
+    ]
+   ],
+   [
+    3040,
+    3041,
+    [
+     ""
+    ]
+   ],
+   [
+    3048,
+    3049,
+    [
+     ""
+    ]
+   ],
+   [
+    3067,
+    3067,
+    [
+     "#ifdef SPACEX_NATIVE",
+     "#include \"Production/NativeApolloRtccMfd.h\"",
+     "#include \"Production/NativeAbi.h\"",
+     "#include \"Production/ModuleBootstrap.h\"",
+     "namespace {",
+     "void NativeMfdStep(double t,double dt,double mjd) {opcPreStep(t,dt,mjd);opcPostStep(t,dt,mjd);}",
+     "void NativeMfdDelete(OBJHANDLE handle) {",
+     "    if(handle==MyVes) {vme=nullptr;MyVes=nullptr;ves_is_dragon=false;auto_burn_sw=auto_reentry_sw=0;}",
+     "    if(handle==hTgt)hTgt=nullptr;",
+     "}",
+     "orbiter::production::NativeApolloMfdApi nativeMfdApi{sizeof(nativeMfdApi),NativeMfdStep,NativeMfdDelete,opcCloseRenderViewport};",
+     "int NativeMfdInitialize(const OrbiterNativeHost* host,void** instance,char* error,std::uint32_t capacity) noexcept {",
+     "    if(!host || host->struct_size!=sizeof(*host) || !host->context || !instance) {",
+     "        std::snprintf(error,capacity,\"Invalid Crew Dragon MFD host\");return 1;",
+     "    }",
+     "    InitModule(nullptr);*instance=&nativeMfdApi;return 0;",
+     "}",
+     "void NativeMfdShutdown(void*) noexcept {opcCloseRenderViewport();ExitModule(nullptr);}",
+     "const OrbiterNativeModuleDescriptor nativeMfdDescriptor{",
+     "    sizeof(nativeMfdDescriptor),ORBITER_NATIVE_BOOTSTRAP_VERSION,sizeof(void*),ORBITER_NATIVE_PLUGIN,",
+     "    \"Crew Dragon MFD\",ORBITER_NATIVE_SDK_BUILD,ORBITER_NATIVE_CPP_ABI,NativeMfdInitialize,NativeMfdShutdown",
+     "};",
+     "}",
+     "extern \"C\" ORBITER_NATIVE_EXPORT const OrbiterNativeModuleDescriptor*",
+     "OrbiterNativeQuery(std::uint32_t version) noexcept {return version==ORBITER_NATIVE_BOOTSTRAP_VERSION?&nativeMfdDescriptor:nullptr;}",
+     "#endif",
+     ""
+    ]
+   ]
+  ],
+  "crlf": true,
+  "exceptions": [],
+  "sha256": "3363637b625eff932de063764a26c8af42dd9922919f2002efb6452221f99aea"
+ },
+ "Orbitersdk/samples/CrewDragonMFD/CrewDragonMFD.h": {
+  "member": "Orbitersdk/samples/CrewDragonMFD/CrewDragonMFD.h",
+  "edits": [
+   [
+    36,
+    37,
+    [
+     "#ifdef SPACEX_NATIVE",
+     "using DragonMfdBase=MFD2;",
+     "using DragonMfdCanvas=oapi::Sketchpad*;",
+     "using DragonMfdResult=std::intptr_t;",
+     "#else",
+     "using DragonMfdBase=GraphMFD;",
+     "using DragonMfdCanvas=HDC;",
+     "using DragonMfdResult=int;",
+     "#endif",
+     "class CrewDragonMFD: public DragonMfdBase {"
+    ]
+   ],
+   [
+    47,
+    48,
+    [
+     "\t#ifdef SPACEX_NATIVE",
+     "    bool Update(oapi::Sketchpad* canvas) override;",
+     "#else",
+     "    void Update(HDC canvas);",
+     "#endif"
+    ]
+   ],
+   [
+    52,
+    53,
+    [
+     "\tstatic DragonMfdResult MsgProc (UINT msg, UINT mfd, WPARAM wparam, LPARAM lparam);"
+    ]
+   ]
+  ],
+  "crlf": true,
+  "exceptions": [],
+  "sha256": "3232c86b48cfb0842b183cc33dc1910de8c6ebe5a267b7fcf5c29127c0c9d072"
+ },
+ "Orbitersdk/samples/GoSearcher/go_searcher.cpp": {
+  "member": "Orbitersdk/samples/GoSearcher/go_searcher.cpp",
+  "edits": [
+   [
+    14,
+    14,
+    [
+     "#if defined(SPACEX_NATIVE)",
+     "#include <OrbiterSoundSDK40.h>",
+     "#else"
+    ]
+   ],
+   [
+    15,
+    15,
+    [
+     "#endif"
+    ]
+   ]
+  ],
+  "crlf": true,
+  "exceptions": [],
+  "sha256": "90647c3818b5fb16919e2d5a7fe9e5d9dd2fc1915e7b089aa08d070a06055e30"
+ },
+ "Scenarios/Crew Dragon 2022/Axiom3 launch 17 Jan 2024.scn": {
+  "member": "Scenarios/Crew Dragon 2022/Axiom3 launch 17 Jan 2024.scn",
+  "sha256": "48c003e6df80cd68e3cc08561f74986c77a154c1ab5dd938a902cf9d2f4c9802"
+ },
+ "Scenarios/Crew Dragon 2022/Capsule Skins/Axiom.scn": {
+  "member": "Scenarios/Crew Dragon 2022/Capsule Skins/Axiom.scn",
+  "sha256": "ee073577474cc70d8a8862c500c16d53e13ededc2d8073830954c8e405f05beb"
+ },
+ "Scenarios/Crew Dragon 2022/Capsule Skins/Crew2.scn": {
+  "member": "Scenarios/Crew Dragon 2022/Capsule Skins/Crew2.scn",
+  "sha256": "fe66b889610eaf5f81a8becb10b9bb722044c4626cc3c5c272bf3bcf347b0608"
+ },
+ "Scenarios/Crew Dragon 2022/Capsule Skins/Crew3.scn": {
+  "member": "Scenarios/Crew Dragon 2022/Capsule Skins/Crew3.scn",
+  "sha256": "5414b579fb59c24e345d0fecb033719ee2f29434b6523b7bdb9b61eab1f7b744"
+ },
+ "Scenarios/Crew Dragon 2022/Capsule Skins/Default.scn": {
+  "member": "Scenarios/Crew Dragon 2022/Capsule Skins/Default.scn",
+  "sha256": "00eaee97b04129a25825145168ed93155d529ebd4da51c1fbacfd0250f539fac"
+ },
+ "Scenarios/Crew Dragon 2022/Capsule Skins/Inspiration4.scn": {
+  "member": "Scenarios/Crew Dragon 2022/Capsule Skins/Inspiration4.scn",
+  "sha256": "cd7dd87603465360fe82b92597747c3dc55fa5defd536f4dac92807f1328cd67"
+ },
+ "Scenarios/Crew Dragon 2022/Capsule Skins/NASA meatball silver.scn": {
+  "member": "Scenarios/Crew Dragon 2022/Capsule Skins/NASA meatball silver.scn",
+  "sha256": "1f76a7e8c0226f25255bf6972ffed4d96946ca223c135ab12e65110eb32b6071"
+ },
+ "Scenarios/Crew Dragon 2022/Capsule Skins/NASA meatball white.scn": {
+  "member": "Scenarios/Crew Dragon 2022/Capsule Skins/NASA meatball white.scn",
+  "sha256": "d5a56d7c37558b4282fb6b9d0db6c705c96bf98211bbd8a07de8de5571f61727"
+ },
+ "Scenarios/Crew Dragon 2022/Capsule Skins/NASA worm white.scn": {
+  "member": "Scenarios/Crew Dragon 2022/Capsule Skins/NASA worm white.scn",
+  "sha256": "64381ea4aad00446d1b64cf73eedc90284633eaca15da64a92df664de6928cbd"
+ },
+ "Scenarios/Crew Dragon 2022/DM1/DM-1 Launch.scn": {
+  "member": "Scenarios/Crew Dragon 2022/DM1/DM-1 Launch.scn",
+  "sha256": "10918a16cb203a67af053ae7f3c44302dfc301a9d296690f64c38d4d98b73ce4"
+ },
+ "Scenarios/Crew Dragon 2022/DM1/DM-1 Undock and Deorbit.scn": {
+  "member": "Scenarios/Crew Dragon 2022/DM1/DM-1 Undock and Deorbit.scn",
+  "sha256": "8274914e36e8a9d74449e4f9639a6986298f31aad196bbaa50fdb9ec6e19728b"
+ },
+ "Scenarios/Crew Dragon 2022/DM2/DM2 Docking 31 May 2020.scn": {
+  "member": "Scenarios/Crew Dragon 2022/DM2/DM2 Docking 31 May 2020.scn",
+  "sha256": "13228ca2ffc4abb3aa6355024bfc6f6bae2d01dac11a6e0fac05204a70aeb8b0"
+ },
+ "Scenarios/Crew Dragon 2022/DM2/DM2 Launch 30 May 2020.scn": {
+  "member": "Scenarios/Crew Dragon 2022/DM2/DM2 Launch 30 May 2020.scn",
+  "sha256": "18b5f2dcf14dc326e509610b0bbd2e698302bf36af33b8ec61dd5d4c7b0ae9bd"
+ },
+ "Scenarios/Crew Dragon 2022/DM2/DM2 Reentry 02 Aug 2020.scn": {
+  "member": "Scenarios/Crew Dragon 2022/DM2/DM2 Reentry 02 Aug 2020.scn",
+  "sha256": "00eaee97b04129a25825145168ed93155d529ebd4da51c1fbacfd0250f539fac"
+ },
+ "Scenarios/Crew Dragon 2022/DM2/DM2 Undocking 02 Aug 2020.scn": {
+  "member": "Scenarios/Crew Dragon 2022/DM2/DM2 Undocking 02 Aug 2020.scn",
+  "sha256": "45ea47182bebe0cfdb362155e94d7326f24c4d2b49abfdfb60ba38d19bce7bf0"
+ },
+ "Scenarios/Crew Dragon 2022/FalconHeavy Launch.scn": {
+  "member": "Scenarios/Crew Dragon 2022/FalconHeavy Launch.scn",
+  "sha256": "1107f85dfbe8fbe68fc0e214a9514e466e0e6a50e28bcaa84f7db74465e14c07"
+ },
+ "Scenarios/Crew Dragon 2022/Inspiration4/Inspiration4 launch 15 Sept 2021.scn": {
+  "member": "Scenarios/Crew Dragon 2022/Inspiration4/Inspiration4 launch 15 Sept 2021.scn",
+  "sha256": "165745c1908ff6d6a9d3e1ccc3beaac612982f3588549978f249f899c40b5c9f"
+ },
+ "Scenarios/Crew Dragon 2022/Inspiration4/On orbit 15 Sept 2021.scn": {
+  "member": "Scenarios/Crew Dragon 2022/Inspiration4/On orbit 15 Sept 2021.scn",
+  "sha256": "499bdd58dcc14b8eb5edd8a11408c550b54e297dbca9a3c65e01d4244f5dbefb"
+ },
+ "Scenarios/Crew Dragon 2022/Inspiration4/Reentry 18 Sept 2021.scn": {
+  "member": "Scenarios/Crew Dragon 2022/Inspiration4/Reentry 18 Sept 2021.scn",
+  "sha256": "2f9a143fb72668885fc9eba7a7ad99e6ece54faa4d825393253e69bcf8b954b2"
+ },
+ "Scenarios/Crew Dragon 2022/Pad Abort Test.scn": {
+  "member": "Scenarios/Crew Dragon 2022/Pad Abort Test.scn",
+  "sha256": "f2bff4a05b9e7138c0bccc7e223adda17c602aa9831906a1cc926a98d0147fc0"
+ }
+}

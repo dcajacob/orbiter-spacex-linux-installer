@@ -1,0 +1,13 @@
+{
+  "url": "https://www.orbiter-forum.com/resources/spacex-starship-wip.126/download",
+  "resolved_url": "https://www.orbiter-forum.com/resources/spacex-starship-wip.126/download",
+  "content_type": "application/octet-stream",
+  "disposition": "attachment; filename=\"spacex_starship_250618.zip\"",
+  "bytes": 6365214,
+  "project": "SpaceX Starship",
+  "version": "250618",
+  "author": "BrianJ and credited contributors",
+  "archive_sha256": "9a60ef32c234247a86d7a121207a2d6ebe4e6c4b68960edb5b07cb2bc8aed8c5",
+  "upstream_repository": null,
+  "source_import": true
+}

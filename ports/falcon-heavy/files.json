@@ -1,0 +1,1029 @@
+{
+ "Config/GC/tesla_roadster_tesla_roadster.cfg": {
+  "member": "Config/GC/tesla_roadster_tesla_roadster.cfg",
+  "sha256": "3c3fc62cd4c532c145f5b4f6e1e689d39b8c11172b23bb1ebc14fe8f6a9509f5"
+ },
+ "Config/Vessels/FalconHeavy/10k_sat.cfg": {
+  "member": "Config/Vessels/FalconHeavy/10k_sat.cfg",
+  "sha256": "6dde23c78fc3a6fc2d8c79dedc1423c30251666cd970866d73195cb1c6b3b46f"
+ },
+ "Config/Vessels/FalconHeavy/13k_sat.cfg": {
+  "member": "Config/Vessels/FalconHeavy/13k_sat.cfg",
+  "sha256": "7aca060ff32eec86ecd29b97f6f67a9b25ad76ab1e637accf623f775465fc402"
+ },
+ "Config/Vessels/FalconHeavy/14k_sat.cfg": {
+  "member": "Config/Vessels/FalconHeavy/14k_sat.cfg",
+  "sha256": "d56cec623d502ca503601972483ab4de3a424b70ca6425de055529cc0bb8e1ee"
+ },
+ "Config/Vessels/FalconHeavy/15k_sat.cfg": {
+  "member": "Config/Vessels/FalconHeavy/15k_sat.cfg",
+  "sha256": "3fd56bbabe197f2c815ff9b05bc7e722fad681857cc1852a2783536b8b326aaf"
+ },
+ "Config/Vessels/FalconHeavy/20k_sat.cfg": {
+  "member": "Config/Vessels/FalconHeavy/20k_sat.cfg",
+  "sha256": "9f71eff3649aa82d43374357fc1cc6bb17460d3e7c2d9910af363ba32ad07fb0"
+ },
+ "Config/Vessels/FalconHeavy/21k_sat.cfg": {
+  "member": "Config/Vessels/FalconHeavy/21k_sat.cfg",
+  "sha256": "81f0480d8c457f94d1f023604a1f7a08163d3a6a66aa6a9e05388168027490c9"
+ },
+ "Config/Vessels/FalconHeavy/23k_sat.cfg": {
+  "member": "Config/Vessels/FalconHeavy/23k_sat.cfg",
+  "sha256": "aac3fa10d7d5713e0734709003242b7e3371ed45c400e9a04535e2222e4e09df"
+ },
+ "Config/Vessels/FalconHeavy/24k_sat.cfg": {
+  "member": "Config/Vessels/FalconHeavy/24k_sat.cfg",
+  "sha256": "68b326fc3f7df5e7a174e9fe8ff444801f6fc08dc8f8594a989543b189d10e44"
+ },
+ "Config/Vessels/FalconHeavy/2500kg_sat.cfg": {
+  "member": "Config/Vessels/FalconHeavy/2500kg_sat.cfg",
+  "sha256": "5da68e8e0a12da6290feb5d3041bc6b2631c4a92bc7dd7169e9dfb8e92794e9a"
+ },
+ "Config/Vessels/FalconHeavy/25k_sat.cfg": {
+  "member": "Config/Vessels/FalconHeavy/25k_sat.cfg",
+  "sha256": "339b62c4228c122c5428b788c4e68ba335589bc166d999f3383226a1c3eabc73"
+ },
+ "Config/Vessels/FalconHeavy/27k_sat.cfg": {
+  "member": "Config/Vessels/FalconHeavy/27k_sat.cfg",
+  "sha256": "f12567b122440f5203c4c7f0e9fba2dc46404c54ae3786aff71205cfd37dc3eb"
+ },
+ "Config/Vessels/FalconHeavy/29k_sat.cfg": {
+  "member": "Config/Vessels/FalconHeavy/29k_sat.cfg",
+  "sha256": "7035db8de75df79b4edd50375920781473c5336b4846b1be76293dbcf873a1d3"
+ },
+ "Config/Vessels/FalconHeavy/31k_sat.cfg": {
+  "member": "Config/Vessels/FalconHeavy/31k_sat.cfg",
+  "sha256": "c586ed23a679ec0e7af55bde788dfedf2a3d5d56166109beca6bb6379c54ae20"
+ },
+ "Config/Vessels/FalconHeavy/33k_sat.cfg": {
+  "member": "Config/Vessels/FalconHeavy/33k_sat.cfg",
+  "sha256": "0faeb6e394fb3537ba01b6704fb878bf29b6ea5e7e4d767d76bd8ff33d33b3b0"
+ },
+ "Config/Vessels/FalconHeavy/36k_sat.cfg": {
+  "member": "Config/Vessels/FalconHeavy/36k_sat.cfg",
+  "sha256": "c8e12dfde0714e191be2c967a06c79c23f53cf2927a581b45e46827e2f04784a"
+ },
+ "Config/Vessels/FalconHeavy/38k_sat.cfg": {
+  "member": "Config/Vessels/FalconHeavy/38k_sat.cfg",
+  "sha256": "28ebc020ea08cafbecf62534ca953f2d6ad7c5e0d3b6ecd99bb946b81021e605"
+ },
+ "Config/Vessels/FalconHeavy/41k_sat.cfg": {
+  "member": "Config/Vessels/FalconHeavy/41k_sat.cfg",
+  "sha256": "02da34ca6896cf1e08617f936b49a3125984e3525676524021ef4c37ec4d65af"
+ },
+ "Config/Vessels/FalconHeavy/63k_sat.cfg": {
+  "member": "Config/Vessels/FalconHeavy/63k_sat.cfg",
+  "sha256": "8d82d7385bb6fb29a27ec89560f75e6ff7d5ab9502325ecae9106a5fcf523eff"
+ },
+ "Config/Vessels/FalconHeavy/64k_sat.cfg": {
+  "member": "Config/Vessels/FalconHeavy/64k_sat.cfg",
+  "sha256": "304ad5e9d230fc365a9978522cda31b09c1d64fc2041418815f7afa92960de52"
+ },
+ "Config/Vessels/FalconHeavy/barge.cfg": {
+  "member": "Config/Vessels/FalconHeavy/barge.cfg",
+  "sha256": "8eb4a6b319cd0f87bacc7a2b07d6dea443f581554b4b269c6e404b468883a2fb"
+ },
+ "Config/Vessels/FalconHeavy/f9h.cfg": {
+  "member": "Config/Vessels/FalconHeavy/f9h.cfg",
+  "sha256": "c53a7af6447f21b634cf83d15ea62b62e84b65ced2b1374a94cf6b912f64045f"
+ },
+ "Config/Vessels/FalconHeavy/f9h_double.cfg": {
+  "member": "Config/Vessels/FalconHeavy/f9h_double.cfg",
+  "sha256": "c386d64286072a649c86a2208ccf579a8bb48a66ae761c844fcb41e9ee9a9331"
+ },
+ "Config/Vessels/FalconHeavy/f9h_drg.cfg": {
+  "member": "Config/Vessels/FalconHeavy/f9h_drg.cfg",
+  "sha256": "8b2a39ea63f26da5ba14bc8cfcd9b484e288f6a5cf15a1f0ca5030e023850d41"
+ },
+ "Config/Vessels/FalconHeavy/f9h_expendable_all.cfg": {
+  "member": "Config/Vessels/FalconHeavy/f9h_expendable_all.cfg",
+  "sha256": "cc7ad8257ff89bc025c84410c85ba5c38df92b17363dcbeef2cef058afb030fa"
+ },
+ "Config/Vessels/FalconHeavy/f9h_expendable_core.cfg": {
+  "member": "Config/Vessels/FalconHeavy/f9h_expendable_core.cfg",
+  "sha256": "6928c33dd8e0df3409cc59fbc18219e4626228e45644729b9c396fb3c9535f18"
+ },
+ "Config/Vessels/FalconHeavy/f9h_fair.cfg": {
+  "member": "Config/Vessels/FalconHeavy/f9h_fair.cfg",
+  "sha256": "2f1416b8f93638768ba3c66eb2cc1099a382ba531dfd6b4288b5f9a98ede82a5"
+ },
+ "Config/Vessels/FalconHeavy/f9h_fair_1.cfg": {
+  "member": "Config/Vessels/FalconHeavy/f9h_fair_1.cfg",
+  "sha256": "44c6d412bab0d066fa236a994bb218a677110f6c4be786c98dc5c9a948720d44"
+ },
+ "Config/Vessels/FalconHeavy/f9h_fair_2.cfg": {
+  "member": "Config/Vessels/FalconHeavy/f9h_fair_2.cfg",
+  "sha256": "91a42feb1df0718a30c12cbdd9485a871f1b5f34f04e663e8161a395d1ebdf87"
+ },
+ "Config/Vessels/FalconHeavy/f9h_fair_large.cfg": {
+  "member": "Config/Vessels/FalconHeavy/f9h_fair_large.cfg",
+  "sha256": "30bb73939a296958f5c2e2f23c9dcedff491da3c8f3bdf7a2d4a5ba423b6659e"
+ },
+ "Config/Vessels/FalconHeavy/f9h_fair_recovery.cfg": {
+  "member": "Config/Vessels/FalconHeavy/f9h_fair_recovery.cfg",
+  "sha256": "7894d2547c1210e1cd746311fe16c02b8c838bf98b4b808bae61ff6298f8e341"
+ },
+ "Config/Vessels/FalconHeavy/f9h_large_fairing.cfg": {
+  "member": "Config/Vessels/FalconHeavy/f9h_large_fairing.cfg",
+  "sha256": "be9e051b0a67703e51b2a8f0356848520f9cdbdbdb7a7064e726de7844e91ea1"
+ },
+ "Config/Vessels/FalconHeavy/f9h_star48.cfg": {
+  "member": "Config/Vessels/FalconHeavy/f9h_star48.cfg",
+  "sha256": "2bddb148dabb03e3f7818ddd7351fee2a35dc5410ba4df2aac1b2884abed9be1"
+ },
+ "Config/Vessels/FalconHeavy/f9h_stg1_centre.cfg": {
+  "member": "Config/Vessels/FalconHeavy/f9h_stg1_centre.cfg",
+  "sha256": "918ef177b0da85d9cf741f2a47c875340036239eda2804d955581ee0d904ad5c"
+ },
+ "Config/Vessels/FalconHeavy/f9h_stg1_centre_expendable.cfg": {
+  "member": "Config/Vessels/FalconHeavy/f9h_stg1_centre_expendable.cfg",
+  "sha256": "0978220a1f8b252957477c07bcc6223154895b5ed2c03ffb6fd4df5623c21439"
+ },
+ "Config/Vessels/FalconHeavy/f9h_stg1_port.cfg": {
+  "member": "Config/Vessels/FalconHeavy/f9h_stg1_port.cfg",
+  "sha256": "30b756920d2a0e4f2fdbb30d16f78565eb52ab622f31177805c872037371db43"
+ },
+ "Config/Vessels/FalconHeavy/f9h_stg1_port_expendable.cfg": {
+  "member": "Config/Vessels/FalconHeavy/f9h_stg1_port_expendable.cfg",
+  "sha256": "a8330eca0ac0e8f6d2cfe5101ef19b1399686ead3927fb5c68060cc8a2a98d97"
+ },
+ "Config/Vessels/FalconHeavy/f9h_stg1_starboard.cfg": {
+  "member": "Config/Vessels/FalconHeavy/f9h_stg1_starboard.cfg",
+  "sha256": "4843245470c0351a8cee58b9774f97a10fa48069902ec37fc489139f6e887e44"
+ },
+ "Config/Vessels/FalconHeavy/f9h_stg1_starboard_expendable.cfg": {
+  "member": "Config/Vessels/FalconHeavy/f9h_stg1_starboard_expendable.cfg",
+  "sha256": "94f52db3fbc7a8dcce3fe353e24ae93bafc1734af7e2c96ce407c8efa3e76ea7"
+ },
+ "Config/Vessels/FalconHeavy/f9h_ussf44.cfg": {
+  "member": "Config/Vessels/FalconHeavy/f9h_ussf44.cfg",
+  "sha256": "b92e10af7cbb0b33dd5e045aa93239a26dde1018640e25641179744ffc6ba251"
+ },
+ "Config/Vessels/FalconHeavy/frv.cfg": {
+  "member": "Config/Vessels/FalconHeavy/frv.cfg",
+  "sha256": "a88d5c4db00db495ff6c1e95bf264aa5b4720b5300a34669557f52a19d7fb30e"
+ },
+ "Config/Vessels/FalconHeavy/landingpad.cfg": {
+  "member": "Config/Vessels/FalconHeavy/landingpad.cfg",
+  "sha256": "919d2ca31a9e226fb05ce239268847b6044942793ce3e9fd6b52e082da90a3c0"
+ },
+ "Config/Vessels/FalconHeavy/lc39a_strongback_h.cfg": {
+  "member": "Config/Vessels/FalconHeavy/lc39a_strongback_h.cfg",
+  "sha256": "a555749b45df01eb89cd08bf3ae80cb5bceaeb6a4496424b54b89f41f565b0a0"
+ },
+ "Config/Vessels/FalconHeavy/slc40h.cfg": {
+  "member": "Config/Vessels/FalconHeavy/slc40h.cfg",
+  "sha256": "9fca599350811c19f2b4e30576e748a45f33c5b4fad9c0cad40f816cdfbe4eac"
+ },
+ "Config/Vessels/FalconHeavy/slc4eh.cfg": {
+  "member": "Config/Vessels/FalconHeavy/slc4eh.cfg",
+  "sha256": "d4cd0c6ffd9405d6d148179abc480b101919b90cb98d85a0a45dea489e088fa4"
+ },
+ "Config/Vessels/FalconHeavy/star48bv.cfg": {
+  "member": "Config/Vessels/FalconHeavy/star48bv.cfg",
+  "sha256": "e7b3b8f809cff23b000da1797451c1bf8dba88902f8ddc90db643b50b10514c6"
+ },
+ "Config/Vessels/FalconHeavy/weather_balloon.cfg": {
+  "member": "Config/Vessels/FalconHeavy/weather_balloon.cfg",
+  "sha256": "ce9b2cce7fc09f2ac5a150be30d1905c29b809debbebb4d59a42c61a31493bd5"
+ },
+ "Config/Vessels/stp2/armadillo.cfg": {
+  "member": "Config/Vessels/stp2/armadillo.cfg",
+  "sha256": "2356aa6f0608ea264940d6d401b40f89148e6af99aebf270187818af4ff6c357"
+ },
+ "Config/Vessels/stp2/bricsat2.cfg": {
+  "member": "Config/Vessels/stp2/bricsat2.cfg",
+  "sha256": "614b6e068f601834efc25e037882bda174dcce1c7d8ad975edf2df726d4400ac"
+ },
+ "Config/Vessels/stp2/cosmic2.cfg": {
+  "member": "Config/Vessels/stp2/cosmic2.cfg",
+  "sha256": "2b789a6094153b3c0ee121e75f10f8dbd4b49bbff1c4df9ac8021daa726764a5"
+ },
+ "Config/Vessels/stp2/dsx.cfg": {
+  "member": "Config/Vessels/stp2/dsx.cfg",
+  "sha256": "546ed23e8d3fadf9b89fccab4de21011d5074c9de6fd2a4f5a93e6cb8c83cfbb"
+ },
+ "Config/Vessels/stp2/etbex.cfg": {
+  "member": "Config/Vessels/stp2/etbex.cfg",
+  "sha256": "d2c0cbc0a35f687621424805f9c46fd10b752a3028b49639bf51b878a9b86986"
+ },
+ "Config/Vessels/stp2/f9h_stp2.cfg": {
+  "member": "Config/Vessels/stp2/f9h_stp2.cfg",
+  "sha256": "198132309a6d7bc9af7500097916be5e237d0748a926322d39c43d0483c0a9de"
+ },
+ "Config/Vessels/stp2/falconsat7.cfg": {
+  "member": "Config/Vessels/stp2/falconsat7.cfg",
+  "sha256": "3e33474ca9091dadd69c12390a2cd2d07068e14632da8ad713ec8d085ac98547"
+ },
+ "Config/Vessels/stp2/gpim.cfg": {
+  "member": "Config/Vessels/stp2/gpim.cfg",
+  "sha256": "2213d233fa2ef43a35961e5eddb7dd5def57ad3181f3bfc90ed44c38582a5978"
+ },
+ "Config/Vessels/stp2/leo.cfg": {
+  "member": "Config/Vessels/stp2/leo.cfg",
+  "sha256": "646504632d291b6cc789260caa517d8cfab3db79f76d3dd20749370bfee3dfc0"
+ },
+ "Config/Vessels/stp2/npsat1.cfg": {
+  "member": "Config/Vessels/stp2/npsat1.cfg",
+  "sha256": "d92a54e8e64669e1adc658687c1c4cde0235e8221a4073d83a3b438bad052ba8"
+ },
+ "Config/Vessels/stp2/oculus.cfg": {
+  "member": "Config/Vessels/stp2/oculus.cfg",
+  "sha256": "e9e6b1caa243bf323ab3ff8ec2f8297afafcac843a30b8e8b9b9efc270f585a5"
+ },
+ "Config/Vessels/stp2/otb1.cfg": {
+  "member": "Config/Vessels/stp2/otb1.cfg",
+  "sha256": "d5cc0e034f0d000e801f108caecff0dac0b44fc3f8d7d78a9784798683ce1ffc"
+ },
+ "Config/Vessels/stp2/prox1.cfg": {
+  "member": "Config/Vessels/stp2/prox1.cfg",
+  "sha256": "c7843073159fcb9b4ad02bd37e7f32ad95bcbeff82694379f84dc86929879386"
+ },
+ "Config/Vessels/stp2/psat2.cfg": {
+  "member": "Config/Vessels/stp2/psat2.cfg",
+  "sha256": "43a7476411d157dbcb133d24008e9e55e229766b77a99165e1a7905cdd65bf03"
+ },
+ "Config/Vessels/stp2/stangsat.cfg": {
+  "member": "Config/Vessels/stp2/stangsat.cfg",
+  "sha256": "ffe3e84d7d45bf969e5105b7cfa3216c081bbc50c2efbb10b1a1e72d3e615f28"
+ },
+ "Config/Vessels/stp2/tepce.cfg": {
+  "member": "Config/Vessels/stp2/tepce.cfg",
+  "sha256": "e719b660fabfc7a1b5dc92562b28cb64fe16a2a051595352790987755f73a48a"
+ },
+ "Config/Vessels/tesla_roadster/f9h.cfg": {
+  "member": "Config/Vessels/tesla_roadster/f9h.cfg",
+  "sha256": "6d0d79f2810173fb0a90cfe0a8543c623bee64335aea69f5a3ea7ec186394a0e"
+ },
+ "Config/Vessels/tesla_roadster/tesla_roadster.cfg": {
+  "member": "Config/Vessels/tesla_roadster/tesla_roadster.cfg",
+  "sha256": "ea5364de4b58700175c67d1e35da1243281e95edf6c080471fdc9da5e1c51535"
+ },
+ "Orbitersdk/samples/FalconHeavy for Orbiter2016/OrbiterSoundSDK40.h": {
+  "member": "Orbitersdk/samples/FalconHeavy for Orbiter2016/OrbiterSoundSDK40.h",
+  "sha256": "9547fc5cec1a1b3f873db1820a9192a95d5e6b4611d694b4bdbf99934a34f790"
+ },
+ "Orbitersdk/samples/FalconHeavy for Orbiter2016/barge.cpp": {
+  "member": "Orbitersdk/samples/FalconHeavy for Orbiter2016/barge.cpp",
+  "sha256": "3471aa5fe896994daa4c5f4cdad8838ee066176d64f0e8a0d036ea8f4b1156be"
+ },
+ "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_fair.cpp": {
+  "member": "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_fair.cpp",
+  "edits": [
+   [
+    15,
+    15,
+    [
+     "#if defined(SPACEX_NATIVE)",
+     "#include <OrbiterSoundSDK40.h>",
+     "#else"
+    ]
+   ],
+   [
+    16,
+    16,
+    [
+     "#endif"
+    ]
+   ]
+  ],
+  "crlf": true,
+  "exceptions": [],
+  "sha256": "ee9a493ef6339da28db796a6a57ae667e8d683feae4143d9ab38b223a01bfbdc"
+ },
+ "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_fair_1.cpp": {
+  "member": "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_fair_1.cpp",
+  "edits": [
+   [
+    15,
+    15,
+    [
+     "#if defined(SPACEX_NATIVE)",
+     "#include <OrbiterSoundSDK40.h>",
+     "#else"
+    ]
+   ],
+   [
+    16,
+    16,
+    [
+     "#endif"
+    ]
+   ]
+  ],
+  "crlf": true,
+  "exceptions": [],
+  "sha256": "1fc1bf0e4ba972bfcc4dbb2ed319dcbaa3c019e575c7e693465409092bb07e21"
+ },
+ "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_fair_2.cpp": {
+  "member": "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_fair_2.cpp",
+  "edits": [
+   [
+    15,
+    15,
+    [
+     "#if defined(SPACEX_NATIVE)",
+     "#include <OrbiterSoundSDK40.h>",
+     "#else"
+    ]
+   ],
+   [
+    16,
+    16,
+    [
+     "#endif"
+    ]
+   ]
+  ],
+  "crlf": true,
+  "exceptions": [],
+  "sha256": "0c1270b031544b13be667fc50677c32d597ae533a8d41ff43f7ec78d50a5c5fd"
+ },
+ "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_fair_large.cpp": {
+  "member": "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_fair_large.cpp",
+  "edits": [
+   [
+    15,
+    15,
+    [
+     "#if defined(SPACEX_NATIVE)",
+     "#include <OrbiterSoundSDK40.h>",
+     "#else"
+    ]
+   ],
+   [
+    16,
+    16,
+    [
+     "#endif"
+    ]
+   ]
+  ],
+  "crlf": true,
+  "exceptions": [],
+  "sha256": "c080e59442590c217ea81af657042e86499779459fca6ad2712f3756778c777e"
+ },
+ "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_fair_nopara.cpp": {
+  "member": "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_fair_nopara.cpp",
+  "edits": [
+   [
+    15,
+    15,
+    [
+     "#if defined(SPACEX_NATIVE)",
+     "#include <OrbiterSoundSDK40.h>",
+     "#else"
+    ]
+   ],
+   [
+    16,
+    16,
+    [
+     "#endif"
+    ]
+   ]
+  ],
+  "crlf": true,
+  "exceptions": [],
+  "sha256": "18301ac16e115b9fb298e0f90071ca83f1207697dc02c984dd8a4d79ebefe5f5"
+ },
+ "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_stg1_centre.cpp": {
+  "member": "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_stg1_centre.cpp",
+  "sha256": "5372367e84f8a0ee48f88c62c8bb4ba755f1968797b0378def798a9ff834e67d"
+ },
+ "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_stg1_centre_expendable.cpp": {
+  "member": "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_stg1_centre_expendable.cpp",
+  "sha256": "eb05860b670c21036d4e373c7b37284db6052c3c8a5bee9065642f2cf6aff120"
+ },
+ "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_stg1_port.cpp": {
+  "member": "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_stg1_port.cpp",
+  "sha256": "8f994648c2070e7e6de1ad191369b0b75c0f07a01396d30c6629d8a964619176"
+ },
+ "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_stg1_portBAK.cpp": {
+  "member": "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_stg1_portBAK.cpp",
+  "sha256": "c96eb04e9f44586ccc3b0f75d703372e0d85f5323f9f98c5d5d8fefd992c47c2"
+ },
+ "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_stg1_port_expendable.cpp": {
+  "member": "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_stg1_port_expendable.cpp",
+  "sha256": "5b896d58b41cccb483dfd52931485603ec2a83862adfff51fa82ea901c80be70"
+ },
+ "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_stg1_starboard.cpp": {
+  "member": "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_stg1_starboard.cpp",
+  "sha256": "8eeb5272c2110217b9860ca49258b97a08f2e28cef7fd9ddceb8fec1ee67cfb9"
+ },
+ "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_stg1_starboardBAK.cpp": {
+  "member": "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_stg1_starboardBAK.cpp",
+  "sha256": "f0a02032539cfd7361c5fe2dc583fe72e1e6e63d3ed600ceb5d5bf403cc3c6ab"
+ },
+ "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_stg1_starboard_expendable.cpp": {
+  "member": "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_stg1_starboard_expendable.cpp",
+  "sha256": "24aa12d596925e5e9dd276836147d8a71f8563be48f01322a25a078a52d979ad"
+ },
+ "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_stg2.cpp": {
+  "member": "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_stg2.cpp",
+  "edits": [
+   [
+    11,
+    11,
+    [
+     "#if defined(SPACEX_NATIVE)",
+     "#include <OrbiterSoundSDK40.h>",
+     "#else"
+    ]
+   ],
+   [
+    12,
+    12,
+    [
+     "#endif"
+    ]
+   ],
+   [
+    16,
+    16,
+    [
+     "#ifndef SPACEX_NATIVE"
+    ]
+   ],
+   [
+    17,
+    17,
+    [
+     "#endif"
+    ]
+   ],
+   [
+    95,
+    96,
+    [
+     "char pldname[100][256];"
+    ]
+   ],
+   [
+    1491,
+    1492,
+    [
+     "\tif(sscanf(str, \"%f\", &new_mode)!=1 || !std::isfinite(new_mode))return false;"
+    ]
+   ],
+   [
+    1513,
+    1514,
+    [
+     "\tif(sscanf(str, \"%f\", &new_mode)!=1 || !std::isfinite(new_mode))return false;"
+    ]
+   ],
+   [
+    1535,
+    1536,
+    [
+     "\tif(sscanf(str, \"%f\", &new_inc)!=1 || !std::isfinite(new_inc))return false;"
+    ]
+   ],
+   [
+    1555,
+    1556,
+    [
+     "\tif(sscanf(str, \"%f\", &new_rf)!=1 || !std::isfinite(new_rf))return false;"
+    ]
+   ],
+   [
+    1570,
+    1571,
+    [
+     "\tif(sscanf(str, \"%f\", &new_op_insertion)!=1 || !std::isfinite(new_op_insertion))return false;"
+    ]
+   ],
+   [
+    1593,
+    1594,
+    [
+     "\tif(sscanf(str, \"%f\", &new_rf)!=1 || !std::isfinite(new_rf))return false;"
+    ]
+   ],
+   [
+    1606,
+    1607,
+    [
+     "\tif(sscanf(str, \"%f\", &new_ap)!=1 || !std::isfinite(new_ap))return false;"
+    ]
+   ],
+   [
+    1679,
+    1680,
+    [
+     "\tif(sscanf(str, \"%f\", &new_ope)!=1 || !std::isfinite(new_ope))return false;"
+    ]
+   ],
+   [
+    1711,
+    1712,
+    [
+     "\tif(sscanf(str, \"%f\", &new_oap)!=1 || !std::isfinite(new_oap))return false;"
+    ]
+   ],
+   [
+    1741,
+    1743,
+    [
+     "\tif (sscanf(str, \"%255s\", cbuf) != 1) return false;",
+     "\tOBJHANDLE hPld = oapiGetVesselByName(cbuf);"
+    ]
+   ],
+   [
+    1770,
+    1770,
+    [
+     "\treturn false;"
+    ]
+   ],
+   [
+    1797,
+    1797,
+    [
+     "#ifndef SPACEX_NATIVE"
+    ]
+   ],
+   [
+    1798,
+    1798,
+    [
+     "#endif"
+    ]
+   ],
+   [
+    1853,
+    1854,
+    [
+     "\t\t//oapiOpenInputBox(\"Enter Equ.Inc\u00c2\u00b0(+North : -South)\",SetINC, 0, 50, 0);"
+    ]
+   ],
+   [
+    1921,
+    1921,
+    [
+     "#ifdef SPACEX_NATIVE",
+     "            NativeToggleControls(GetHandle());",
+     "#else",
+     ""
+    ]
+   ],
+   [
+    1924,
+    1924,
+    [
+     "#endif"
+    ]
+   ],
+   [
+    2027,
+    2027,
+    [
+     "",
+     "",
+     "#ifndef SPACEX_NATIVE"
+    ]
+   ],
+   [
+    2034,
+    2034,
+    [
+     "#endif"
+    ]
+   ],
+   [
+    2035,
+    2035,
+    [
+     "",
+     "#ifndef SPACEX_NATIVE"
+    ]
+   ],
+   [
+    2040,
+    2040,
+    [
+     "#endif",
+     "",
+     "#ifndef SPACEX_NATIVE"
+    ]
+   ],
+   [
+    2045,
+    2047,
+    [
+     "\tchar lotbuf[16];",
+     "\tchar lotbuftemp[16];"
+    ]
+   ],
+   [
+    2235,
+    2235,
+    [
+     "#endif"
+    ]
+   ],
+   [
+    2236,
+    2236,
+    [
+     "",
+     "#ifndef SPACEX_NATIVE"
+    ]
+   ],
+   [
+    2493,
+    2493,
+    [
+     "#endif"
+    ]
+   ],
+   [
+    2659,
+    2660,
+    [
+     "\tsnprintf(abuf, sizeof(abuf), \"Next Payload: %s\", pld_att_status > 0 ? pldname[pld_att_status-1] : \"None\");"
+    ]
+   ],
+   [
+    3344,
+    3345,
+    [
+     "\t\toapiGetObjectName(hpld, pldname[i], sizeof(pldname[i]));"
+    ]
+   ],
+   [
+    4600,
+    4603,
+    [
+     "char cbuf_hh[16];",
+     "char cbuf_mm[16];",
+     "char cbuf_ss[16];"
+    ]
+   ],
+   [
+    4628,
+    4628,
+    [
+     "#ifndef SPACEX_NATIVE",
+     ""
+    ]
+   ],
+   [
+    4630,
+    4630,
+    [
+     "#endif"
+    ]
+   ],
+   [
+    4645,
+    4645,
+    [
+     "#ifndef SPACEX_NATIVE",
+     ""
+    ]
+   ],
+   [
+    4647,
+    4647,
+    [
+     "#endif"
+    ]
+   ],
+   [
+    4942,
+    4942,
+    [
+     "#ifdef SPACEX_NATIVE",
+     "#include \"imgui.h\"",
+     "#include <memory>",
+     "namespace {",
+     "#define SPACEX_NATIVE_CONTROL_DIALOG 1",
+     "class NativeControls final:public ImGuiDialog {",
+     "    OBJHANDLE owner;",
+     "    char payload[256]{};",
+     "    const char *payloadFeedback = \"\";",
+     "",
+     "    static void Toggle(const char *label, int &flag) {",
+     "        bool checked = flag != 0;",
+     "        if (ImGui::Checkbox(label, &checked)) flag = checked ? 1 : 0;",
+     "    }",
+     "    static void Field(const char* label,const char* initial,bool(*apply)(void*,char*,void*)) {",
+     "        ImGui::PushID(label);char edit[256]{};",
+     "        // InputText owns the active edit buffer internally; initialize the display from current state.",
+     "        std::snprintf(edit,sizeof(edit),\"%s\",initial);",
+     "        if(ImGui::InputText(label,edit,sizeof(edit),ImGuiInputTextFlags_EnterReturnsTrue))apply(nullptr,edit,nullptr);",
+     "        ImGui::PopID();",
+     "    }",
+     "    static void Number(const char* label,double value,bool(*apply)(void*,char*,void*)) {",
+     "        char valueText[64];std::snprintf(valueText,sizeof(valueText),\"%.5f\",value);Field(label,valueText,apply);",
+     "    }",
+     "public:",
+     "    explicit NativeControls(OBJHANDLE vessel)",
+     "        : ImGuiDialog((std::string(\"Flight controls - \") + oapiGetVesselInterface(vessel)->GetName()).c_str(),",
+     "                      {650.f, 540.f}), owner(vessel) {}",
+     "    OBJHANDLE Owner() const {return owner;}",
+     "    void OnDraw() override {",
+     "        auto* vessel=oapiGetVesselInterface(owner);if(!vessel)return;",
+     "        ImGui::TextUnformatted(\"Enter a value and press Enter to apply.\");",
+     "        Number(\"Inclination (deg)\",tgt_inc*DEG,SetINC);",
+     "        Number(\"Perigee (km)\",op_meco_alt*0.001,SetOPE);",
+     "        Number(\"Apogee (km)\",op_tgt*0.001,SetOAP);",
+     "        ImGui::BeginDisabled(eng_status != 0);",
+     "        Number(\"First stage apogee (km)\",ap_tgt*0.001,SetAP);",
+     "        Field(\"Recovery target\",refname,SetBBTgt);",
+     "        Number(\"Core reserve (kg)\",fuel_reserve,SetRF);",
+     "        Number(\"Booster reserve (kg)\",booster_fuel_reserve,SetRF1);",
+     "        Field(\"Port booster target\",refnamep,SetBBTgtP);",
+     "        Field(\"Starboard booster target\",refnames,SetBBTgtS);",
+     "        Number(\"Insertion altitude (km)\", op_insertion * 0.001, SetRF0);",
+     "        float limit = static_cast<float>(accel_limit);",
+     "        if (ImGui::InputFloat(\"Acceleration limit (m/s2)\", &limit, 0, 0, \"%.2f\",",
+     "                              ImGuiInputTextFlags_EnterReturnsTrue) && std::isfinite(limit) && limit > 25)",
+     "            accel_limit = limit;",
+     "        bool recover = afs_status != 0;",
+     "        if (ImGui::Checkbox(\"Enable core recovery\", &recover)) {",
+     "            bool haveTarget = oapiGetVesselByName(refname) || oapiGetBaseByName(vessel->GetGravityRef(), refname);",
+     "            afs_status = recover && haveTarget ? 1 : 0;",
+     "        }",
+     "        Toggle(\"Core entry and landing only\", edlo_sw_core);",
+     "        Toggle(\"Enable side booster recovery\", bafs_status);",
+     "        Toggle(\"Side booster entry and landing only\", edlo_sw_boosters);",
+     "        if (eng_status == 0) {",
+     "            vessel->SendBufferedKey(COMM_CALC_FRE);",
+     "            ImGui::Text(\"Estimated core reserve: %.0f kg\", fuel_res_est);",
+     "            ImGui::SameLine();",
+     "            if (ImGui::Button(\"Apply core estimate\")) {",
+     "                char kg[32];",
+     "                std::snprintf(kg, sizeof(kg), \"%.0f\", fuel_res_est);",
+     "                SetRF(nullptr, kg, nullptr);",
+     "            }",
+     "            ImGui::Text(\"Estimated booster reserve: %.0f kg\", booster_fuel_res_est);",
+     "            ImGui::SameLine();",
+     "            if (ImGui::Button(\"Apply booster estimate\")) {",
+     "                char kg[32];",
+     "                std::snprintf(kg, sizeof(kg), \"%.0f\", booster_fuel_res_est);",
+     "                SetRF1(nullptr, kg, nullptr);",
+     "            }",
+     "            ImGui::Text(\"Core droneship: %.3f lon, %.3f lat (deg)\", asds_core_lng * DEG, asds_core_lat * DEG);",
+     "            ImGui::Text(\"Booster droneship: %.3f lon, %.3f lat (deg)\", asds_bstr_lng * DEG, asds_bstr_lat * DEG);",
+     "            ImGui::Text(\"Fairing recovery ship: %.3f lon, %.3f lat (deg)\", frv_core_lng * DEG, frv_core_lat * DEG);",
+     "        }",
+     "        ImGui::EndDisabled();",
+     "        ImGui::InputText(\"Payload vessel\", payload, sizeof(payload));",
+     "        if (ImGui::Button(\"Attach payload\")) {",
+     "            if (SetPLD(nullptr, payload, nullptr)) {",
+     "                vessel->SendBufferedKey(COMM_CALC_MASS);",
+     "                payload[0] = 0;",
+     "                payloadFeedback = \"Payload attached.\";",
+     "            } else payloadFeedback = \"Select an available vessel with a free attachment.\";",
+     "        }",
+     "        if (*payloadFeedback) ImGui::TextUnformatted(payloadFeedback);",
+     "        if(ImGui::Button(\"Toggle autopilot (V)\"))vessel->SendBufferedKey(OAPI_KEY_V);",
+     "        if(ImGui::Button(\"Jettison (J)\"))vessel->SendBufferedKey(OAPI_KEY_J);",
+     "        ImGui::SameLine();if(ImGui::Button(\"Stage (N)\"))vessel->SendBufferedKey(OAPI_KEY_N);",
+     "        ImGui::Text(\"Launch time %02d:%02d:%02d\",lot_hh,lot_mm,lot_ss);",
+     "        int clock[3]={lot_hh,lot_mm,lot_ss};",
+     "        if(ImGui::InputInt3(\"UTC launch\",clock)) {",
+     "            if(clock[0]>=0 && clock[0]<24 && clock[1]>=0 && clock[1]<60 && clock[2]>=0 && clock[2]<60) {",
+     "                lot_hh=clock[0];lot_mm=clock[1];lot_ss=clock[2];",
+     "            }",
+     "        }",
+     "        if(ImGui::Button(lot_status?\"Disable launch timer\":\"Enable launch timer\")) {",
+     "            if(lot_status)lot_status=0;else if(!apop_status)lot_status=1;",
+     "        }",
+     "        if(ImGui::Button(\"Release hold-down\")) {",
+     "            auto pad=vessel->GetAttachmentStatus(lpd_attach);",
+     "            if(pad)oapiGetVesselInterface(pad)->SendBufferedKey(OAPI_KEY_G);",
+     "        }",
+     "    }",
+     "};",
+     "std::unique_ptr<NativeControls> nativeControls;",
+     "}",
+     "void NativeReleaseControls(OBJHANDLE owner) {",
+     "    if(nativeControls && nativeControls->Owner()==owner) {",
+     "        if(nativeControls->IsActive())oapiCloseDialog(nativeControls.get());",
+     "        nativeControls.reset();",
+     "    }",
+     "}",
+     "void NativeToggleControls(OBJHANDLE owner) {",
+     "    if (nativeControls && nativeControls->IsActive()) {",
+     "        bool closingOwner = nativeControls->Owner() == owner;",
+     "        oapiCloseDialog(nativeControls.get());",
+     "        nativeControls.reset();",
+     "        if (closingOwner) return;",
+     "    }",
+     "    nativeControls = std::make_unique<NativeControls>(owner);",
+     "    oapiOpenDialog(nativeControls.get());",
+     "}",
+     "#endif",
+     ""
+    ]
+   ]
+  ],
+  "crlf": true,
+  "exceptions": [],
+  "sha256": "3444d42e3503d1e416eb4b678eeb41cee09129c647bf31361bd90ed97b259e89"
+ },
+ "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_stg2.rc": {
+  "member": "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_stg2.rc",
+  "sha256": "1d1611714f39b9bb9c4853d54caaf56caf8d2ede51a88c92964a23717813f40d"
+ },
+ "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_stg2BAK.cpp": {
+  "member": "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_stg2BAK.cpp",
+  "sha256": "753d9ce7ce9a3da3a77f6544407a5c6e9150a7dd2749b15a40e9f4c003713f4e"
+ },
+ "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_stg2_resource.h": {
+  "member": "Orbitersdk/samples/FalconHeavy for Orbiter2016/f9h_stg2_resource.h",
+  "sha256": "710f70e622e98383f8cbe23704a6a24dcf52734138702d9904df8a03dac11259"
+ },
+ "Orbitersdk/samples/FalconHeavy for Orbiter2016/frv.cpp": {
+  "member": "Orbitersdk/samples/FalconHeavy for Orbiter2016/frv.cpp",
+  "edits": [
+   [
+    14,
+    14,
+    [
+     "#if defined(SPACEX_NATIVE)",
+     "#include <OrbiterSoundSDK40.h>",
+     "#else"
+    ]
+   ],
+   [
+    15,
+    15,
+    [
+     "#endif"
+    ]
+   ],
+   [
+    791,
+    792,
+    [
+     "\t\tsprintf(abuf,\"Fair1: Brg.%0.1f\u00c2\u00b0 Alt.%0.1fkm Dist.%0.1fkm Flight Range %0.1fkm\",(fair1_brg*DEG),(fair1_alt*0.001), (fair1_dist*0.001), (fair1_range*0.001));"
+    ]
+   ],
+   [
+    815,
+    816,
+    [
+     "\t\tsprintf(abuf,\"Fair2: Brg.%0.1f\u00c2\u00b0 Alt.%0.1fkm Dist.%0.1fkm Flight Range %0.1fkm\",(fair2_brg*DEG),(fair2_alt*0.001), (fair2_dist*0.001), (fair2_range*0.001));"
+    ]
+   ],
+   [
+    841,
+    842,
+    [
+     "\t\tsprintf(abuf,\"Average Wind to %dm : Brg.%0.1f\u00c2\u00b0 Spd.%0.1fm/s \", (int)(wind_data_alt), wind_brg*DEG, wind_spd);"
+    ]
+   ]
+  ],
+  "crlf": true,
+  "exceptions": [],
+  "sha256": "3e16c4dade8b23848f215f33a5229deae9449447997cf6c08e1b44f0a0237e60"
+ },
+ "Orbitersdk/samples/FalconHeavy for Orbiter2016/landpad_a.cpp": {
+  "member": "Orbitersdk/samples/FalconHeavy for Orbiter2016/landpad_a.cpp",
+  "sha256": "d2fa7c1cc8472e216fa42a1635c46ad0a58f0323c00cce4426e21f13c436d868"
+ },
+ "Orbitersdk/samples/FalconHeavy for Orbiter2016/licence.txt": {
+  "member": "Orbitersdk/samples/FalconHeavy for Orbiter2016/licence.txt",
+  "sha256": "01c0bd6b0928d84456f1f2390a0701d58ea86b78a3bea50b31b33553fd9ae7f5"
+ },
+ "Orbitersdk/samples/FalconHeavy for Orbiter2016/slc39ah.cpp": {
+  "member": "Orbitersdk/samples/FalconHeavy for Orbiter2016/slc39ah.cpp",
+  "sha256": "cf1ea030ef5ae2b65066bc468901e0d12a4fcf6b17c82e98d48a1ed73b381eb1"
+ },
+ "Orbitersdk/samples/FalconHeavy for Orbiter2016/slc39ahOLD.cpp": {
+  "member": "Orbitersdk/samples/FalconHeavy for Orbiter2016/slc39ahOLD.cpp",
+  "sha256": "7dd34828c559045cd83093b56dbd7a29da93fc4f9f5ed38b43ae942dbe3d4c46"
+ },
+ "Orbitersdk/samples/FalconHeavy for Orbiter2016/slc40h.cpp": {
+  "member": "Orbitersdk/samples/FalconHeavy for Orbiter2016/slc40h.cpp",
+  "sha256": "157660df3c63737d2c1457e4906ff8d134cfcab637077cbffc00d1a7f6f504be"
+ },
+ "Orbitersdk/samples/FalconHeavy for Orbiter2016/slc4eh.cpp": {
+  "member": "Orbitersdk/samples/FalconHeavy for Orbiter2016/slc4eh.cpp",
+  "sha256": "320d1c65c2a465f7a616ef6b7c86523ec96227bbe5973e031a0fb860fa8e1896"
+ },
+ "Orbitersdk/samples/FalconHeavy for Orbiter2016/star48bv.cpp": {
+  "member": "Orbitersdk/samples/FalconHeavy for Orbiter2016/star48bv.cpp",
+  "edits": [
+   [
+    280,
+    280,
+    [
+     "\treturn false;"
+    ]
+   ]
+  ],
+  "crlf": true,
+  "exceptions": [],
+  "sha256": "ae76494ef219c97cd91f733d06de5fcacdfddbae2dce0e79af2a9e511e707111"
+ },
+ "Orbitersdk/samples/FalconHeavy for Orbiter2016/weather_balloon.cpp": {
+  "member": "Orbitersdk/samples/FalconHeavy for Orbiter2016/weather_balloon.cpp",
+  "sha256": "59197d7a1930dc3bc2edde32f57c9cd5a66e1423f5425b95cffbe1ea476d36a7"
+ },
+ "Scenarios/FalconHeavy for Orbiter2016/Double Launch.scn": {
+  "member": "Scenarios/FalconHeavy for Orbiter2016/Double Launch.scn",
+  "sha256": "a44222ede5f289631c58527c7f37fa6f3b3e85c162c452ee11b45596a89f4ab1"
+ },
+ "Scenarios/FalconHeavy for Orbiter2016/Fairing Recovery.scn": {
+  "member": "Scenarios/FalconHeavy for Orbiter2016/Fairing Recovery.scn",
+  "sha256": "e0bee0dac0becbae62a0d61eeb416e89cc29cd27c35db9fa8489fe2c46cedff3"
+ },
+ "Scenarios/FalconHeavy for Orbiter2016/GTO 200km Orbit +2500dV/13K to GTO(LC39A) Core ASDS Bstr LZ.scn": {
+  "member": "Scenarios/FalconHeavy for Orbiter2016/GTO 200km Orbit +2500dV/13K to GTO(LC39A) Core ASDS Bstr LZ.scn",
+  "sha256": "cbf952975b69f832f67ddfbc083026021f2b12016bb0324cc062d3fa71b8e66f"
+ },
+ "Scenarios/FalconHeavy for Orbiter2016/GTO 200km Orbit +2500dV/14K to GTO(LC39A) Core ASDS Bstr ASDS.scn": {
+  "member": "Scenarios/FalconHeavy for Orbiter2016/GTO 200km Orbit +2500dV/14K to GTO(LC39A) Core ASDS Bstr ASDS.scn",
+  "sha256": "3b2ccf42fc221ea93f10d10019ba93fb96ab19373d4214ed4af9cccd45536ab0"
+ },
+ "Scenarios/FalconHeavy for Orbiter2016/GTO 200km Orbit +2500dV/21K to GTO(LC40) Core EXP Bstr LZ.scn": {
+  "member": "Scenarios/FalconHeavy for Orbiter2016/GTO 200km Orbit +2500dV/21K to GTO(LC40) Core EXP Bstr LZ.scn",
+  "sha256": "533c97306891d1ccd0b64bd9b7e24839fa0bfede421cd61a841dbaa093ed7fb7"
+ },
+ "Scenarios/FalconHeavy for Orbiter2016/GTO 200km Orbit +2500dV/27K to GTO(LC40) Core EXP Bstr EXP.scn": {
+  "member": "Scenarios/FalconHeavy for Orbiter2016/GTO 200km Orbit +2500dV/27K to GTO(LC40) Core EXP Bstr EXP.scn",
+  "sha256": "25c7e3cb5cc8276350ad4cec670e3eca41136b7d61fb41393b5bd3e5e4472b05"
+ },
+ "Scenarios/FalconHeavy for Orbiter2016/ISS 350km Orbit/21K to ISS(LC39A) Core LZ Bstr LZ.scn": {
+  "member": "Scenarios/FalconHeavy for Orbiter2016/ISS 350km Orbit/21K to ISS(LC39A) Core LZ Bstr LZ.scn",
+  "sha256": "88859339fd0a26bcae1ca96c25c4bb4bc8b212735572638370d2acef64e9cf5b"
+ },
+ "Scenarios/FalconHeavy for Orbiter2016/ISS 350km Orbit/29K to ISS(LC40) Core ASDS Bstr LZ.scn": {
+  "member": "Scenarios/FalconHeavy for Orbiter2016/ISS 350km Orbit/29K to ISS(LC40) Core ASDS Bstr LZ.scn",
+  "sha256": "4ed53656cfb2139b6230355cada95c76e0ae4b48f7034ca0f04196b59370f924"
+ },
+ "Scenarios/FalconHeavy for Orbiter2016/ISS 350km Orbit/36K to ISS(LC39A) Core+Bstrs EDL Only to ASDS.scn": {
+  "member": "Scenarios/FalconHeavy for Orbiter2016/ISS 350km Orbit/36K to ISS(LC39A) Core+Bstrs EDL Only to ASDS.scn",
+  "sha256": "f928c892113c572b68fe33a766dc0d3d4f63cbf244a90e376abdc61541d81fdc"
+ },
+ "Scenarios/FalconHeavy for Orbiter2016/LEO 200km Orbit/25K to LEO(LC39A) Core LZ Bstr LZ.scn": {
+  "member": "Scenarios/FalconHeavy for Orbiter2016/LEO 200km Orbit/25K to LEO(LC39A) Core LZ Bstr LZ.scn",
+  "sha256": "e0bee0dac0becbae62a0d61eeb416e89cc29cd27c35db9fa8489fe2c46cedff3"
+ },
+ "Scenarios/FalconHeavy for Orbiter2016/LEO 200km Orbit/33K to LEO(LC40) Core ASDS Bstr LZ.scn": {
+  "member": "Scenarios/FalconHeavy for Orbiter2016/LEO 200km Orbit/33K to LEO(LC40) Core ASDS Bstr LZ.scn",
+  "sha256": "9d83ff0f5c6dd9b629c81404fc5f46eea952a94ee3f53605c87d88963cb8acf2"
+ },
+ "Scenarios/FalconHeavy for Orbiter2016/LEO 200km Orbit/38K to LEO(LC40) Core ASDS(EDL only) Bstr LZ.scn": {
+  "member": "Scenarios/FalconHeavy for Orbiter2016/LEO 200km Orbit/38K to LEO(LC40) Core ASDS(EDL only) Bstr LZ.scn",
+  "sha256": "a8dff7ed4131115b7cea30d5f4f64b6eaaeace814cc0edc52b2751062761fcab"
+ },
+ "Scenarios/FalconHeavy for Orbiter2016/LEO 200km Orbit/41K to LEO(LC39A) Core+Bstrs EDL Only to ASDS.scn": {
+  "member": "Scenarios/FalconHeavy for Orbiter2016/LEO 200km Orbit/41K to LEO(LC39A) Core+Bstrs EDL Only to ASDS.scn",
+  "sha256": "72bc01525bfafd217e93babf4ca5a4e9988bc7f6519f715d8f2a789632fb8c62"
+ },
+ "Scenarios/FalconHeavy for Orbiter2016/LEO 200km Orbit/63K to LEO(LC39A) Core EXP Bstr EXP.scn": {
+  "member": "Scenarios/FalconHeavy for Orbiter2016/LEO 200km Orbit/63K to LEO(LC39A) Core EXP Bstr EXP.scn",
+  "sha256": "e6de1a257eb9268bd979bfc32ef3e53633ee1b1a62dcfbb9bcb075fe3d97ea5e"
+ },
+ "Scenarios/FalconHeavy for Orbiter2016/Large Fairing.scn": {
+  "member": "Scenarios/FalconHeavy for Orbiter2016/Large Fairing.scn",
+  "sha256": "ef5cecc07d4e5ac0b12fd22884d973b130497b92a730f2c01481865510715f04"
+ },
+ "Scenarios/FalconHeavy for Orbiter2016/Polar 700km Orbit/15K to Polar(LC4E) Core LZ Bstr LZ.scn": {
+  "member": "Scenarios/FalconHeavy for Orbiter2016/Polar 700km Orbit/15K to Polar(LC4E) Core LZ Bstr LZ.scn",
+  "sha256": "f5b6e0aafbeecab8f3b7cfa3d4e2835be24982a66930cf53ae25a4711ff9cabc"
+ },
+ "Scenarios/FalconHeavy for Orbiter2016/Polar 700km Orbit/20K to Polar(LC4E) Core ASDS Bstr LZ.scn": {
+  "member": "Scenarios/FalconHeavy for Orbiter2016/Polar 700km Orbit/20K to Polar(LC4E) Core ASDS Bstr LZ.scn",
+  "sha256": "6a0ebd8d12d279c16ab03e29985effb34e3b6c1f8acb1f9f39546934d4449a7e"
+ },
+ "Scenarios/FalconHeavy for Orbiter2016/Polar 700km Orbit/31K to Polar(LC4E) Core+Bstrs EDL Only to ASDS.scn": {
+  "member": "Scenarios/FalconHeavy for Orbiter2016/Polar 700km Orbit/31K to Polar(LC4E) Core+Bstrs EDL Only to ASDS.scn",
+  "sha256": "207d05b97b3f8e89db914b2a33e4345829462f20a2fa71c64711e9b5554121a5"
+ },
+ "Scenarios/FalconHeavy for Orbiter2016/Polar 700km Orbit/HiRes VAFB Scenarios/15K to Polar(LC4E) Core LZ Bstr LZ.scn": {
+  "member": "Scenarios/FalconHeavy for Orbiter2016/Polar 700km Orbit/HiRes VAFB Scenarios/15K to Polar(LC4E) Core LZ Bstr LZ.scn",
+  "sha256": "86f1ec02e2126913020ff6ea43134103537b8546f99e92d651f26de08603968e"
+ },
+ "Scenarios/FalconHeavy for Orbiter2016/Polar 700km Orbit/HiRes VAFB Scenarios/20K to Polar(LC4E) Core ASDS Bstr LZ.scn": {
+  "member": "Scenarios/FalconHeavy for Orbiter2016/Polar 700km Orbit/HiRes VAFB Scenarios/20K to Polar(LC4E) Core ASDS Bstr LZ.scn",
+  "sha256": "62a7a971f7d29d3989334f6c9d95b605f34ffcbada39d51ec681f4a8b2eedb9c"
+ },
+ "Scenarios/FalconHeavy for Orbiter2016/Polar 700km Orbit/HiRes VAFB Scenarios/31K to Polar(LC4E) Core+Bstrs EDL Only to ASDS.scn": {
+  "member": "Scenarios/FalconHeavy for Orbiter2016/Polar 700km Orbit/HiRes VAFB Scenarios/31K to Polar(LC4E) Core+Bstrs EDL Only to ASDS.scn",
+  "sha256": "1572db75cad0135743a3dbadaa6ccf9567b0b8a8d6d64f7c15f278b343484db6"
+ },
+ "Scenarios/FalconHeavy for Orbiter2016/STP2 launch 25 June 2019.scn": {
+  "member": "Scenarios/FalconHeavy for Orbiter2016/STP2 launch 25 June 2019.scn",
+  "sha256": "428b1b819538a10fc6c4b58dc88188f7606ea3a3b083ee640a94f650e3bb3fd9"
+ },
+ "Scenarios/FalconHeavy for Orbiter2016/Star48BV+15K to LEO.scn": {
+  "member": "Scenarios/FalconHeavy for Orbiter2016/Star48BV+15K to LEO.scn",
+  "sha256": "fd612e854aeef04a064aefd057508879527116496e0ac33f2966443bcea3abd8"
+ },
+ "Scenarios/FalconHeavy for Orbiter2016/Tesla Roadster launch.scn": {
+  "member": "Scenarios/FalconHeavy for Orbiter2016/Tesla Roadster launch.scn",
+  "sha256": "3dca712f70cb15f043b9779c519255233ebabeca035463334526d32b6da9cce5"
+ },
+ "Scenarios/FalconHeavy for Orbiter2016/USSF_44.scn": {
+  "member": "Scenarios/FalconHeavy for Orbiter2016/USSF_44.scn",
+  "sha256": "971988f3007bfbf83a6369c69649d0995113766aed5de084d0dd76ab25f8db24"
+ }
+}

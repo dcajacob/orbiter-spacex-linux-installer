@@ -1,0 +1,38 @@
+--- a/Src/Orbiter/Vessel.cpp
++++ b/Src/Orbiter/Vessel.cpp
+@@ -498,6 +498,7 @@
+ 	}
+ 
+ 	GetItemBool   (ifs, "EnableFocus", enablefocus);
++	GetItemBool   (ifs, "LegacyAirfoilLoads", legacyAirfoilLoads);
+ 	GetItemReal   (ifs, "Size", size);
+ 	GetItemReal   (ifs, "ClipRadius", clipradius);
+ 	GetItemReal   (ifs, "Mass", emass);
+@@ -994,7 +995,7 @@
+ 	Vector M(Amom_add); // angular momentum excluding gravity gradient torque and ground contact torques
+ 	collision_during_update |=
+ 		AddSurfaceForces (&F, &M, &state, tfrac, dt, update_with_collision); // add ground contact forces and moments
+-	if (&state != s0 && nairfoil && sp.is_in_atm && fstatus == FLIGHTSTATUS_FREEFLIGHT && !supervessel)
++	if (!legacyAirfoilLoads && &state != s0 && nairfoil && sp.is_in_atm && fstatus == FLIGHTSTATUS_FREEFLIGHT && !supervessel)
+ 		AddAerodynamicCorrection (F, M, state, dt);
+ 	RigidBody::GetIntermediateMoments (acc, tau, state, tfrac, dt);  // get gravitational component
+ 	acc += mul (state.Q, F/mass);
+@@ -6411,7 +6412,7 @@
+ 				bool savedCanStabilise = bCanUpdateStabilised;
+ 				if (collisionCooldownT > GetRigidBodyServices().Time().SimT0)
+ 					bCanUpdateStabilised = false;
+-				if (nairfoil && sp.is_in_atm) {
++				if (!legacyAirfoilLoads && nairfoil && sp.is_in_atm) {
+ 					Vector tau;
+ 					GetIntermediateMoments (acc, tau, *s0, 0.0, GetRigidBodyServices().Time().SimDT);
+ 					arot = EulerInv_full (tau, s0->omega);
+--- a/Src/Orbiter/Vessel.h
++++ b/Src/Orbiter/Vessel.h
+@@ -1633,6 +1633,7 @@
+ 	oapi::UInt32 ctrlsurfmode;          // disable/enable airfoil control surfaces. bit0=elevator, bit1=rudder, bit2=aileron
+ 
+ 	bool nosesteering;           // nosewheel steering active?
++	bool legacyAirfoilLoads = false; // evaluate airfoils once per step, as in Orbiter 2016
+ 	double nosewheeldir;         // nosewheel orientation (-1..1)
+ 
+ 	double E0_comp;              // compression energy due to surface impact at current time step

@@ -1,0 +1,27 @@
+{
+  "engine/orbiter-production": [
+    "4ab43eff6e85568c652c5e22aff9b812913d08f04e4afdf97ebc913f6c0531f8",
+    "c5844a719f384ff0fc74ffc0a317c58eb9250d3a6314f1e14f1a7f0b21e36bb8"
+  ],
+  "engine/liborbiter_production_vessels.so": [
+    "025188327b9d30df5af40d5c915aa8e25c96f7550159975fd370f72a3a49f39c",
+    "b94145cf24bcd1d9aca0c98c0e23272307ca014be69dcce2ee39c296488b9a66"
+  ],
+  "engine/liborbiter_production_boundary.so": [
+    "814a832906319e906e16f207ef6ac68925427e171c8b48ac08add1b24e66be93"
+  ],
+  "engine/NativeModules/Graphics/OGLClient.so": [
+    "7d51c5e8c49b27c8a95585dd829e3da91ccf0087d63d36f473acb66037484fc7",
+    "b45beffbd573779990c1a71fc6f75836456c1594e358c34a60cdaf7c654d629c"
+  ],
+  "engine/NativeModules/Plugin/XRSound.so": [
+    "5418f9b807355d29cf4a079dc56f60fbc458a735ca95d08fdd13a8f7acc32e9f",
+    "60b8edc655e7f89afca3701daa73349ff0ac2118174536201f33a809b93164d3"
+  ],
+  "resources/Modules/OGLClient/Mesh.fs": [
+    "12d97dda4e1fe0de2fabe7206130ee6d755a11ce269490fdfc19c02e6136a453"
+  ],
+  "resources/Modules/OGLClient/Mesh.vs": [
+    "a651cb991168198fff43964aa7a89c2149e3e178293f16763c6218826ddf0ddf"
+  ]
+}

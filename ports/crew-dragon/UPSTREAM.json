@@ -1,0 +1,13 @@
+{
+  "url": "https://www.orbiter-forum.com/resources/crew-dragon-2022.312/download",
+  "resolved_url": "https://www.orbiter-forum.com/resources/crew-dragon-2022.312/download",
+  "content_type": "application/octet-stream",
+  "disposition": "attachment; filename=\"crewdragon2022_251003.zip\"",
+  "bytes": 95676325,
+  "project": "Crew Dragon 2022",
+  "version": "251003",
+  "author": "BrianJ and credited contributors",
+  "archive_sha256": "bb17930c8ae1d1d3e31d0738ffede77c832af11f433f07b5ea220469114dc3ba",
+  "upstream_repository": null,
+  "source_import": true
+}
