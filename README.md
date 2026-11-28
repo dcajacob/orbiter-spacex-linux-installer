@@ -1,42 +1,38 @@
 # SpaceX add-ons for native Linux Orbiter
 
-This source installer adds Falcon 9, Falcon Heavy, Starship and Crew Dragon to a copy of a working Ubuntu 26.04 x86-64 OpenGL Orbiter profile. It downloads the four original add-on ZIPs and the LC39A and Boca Chica scenery ZIPs from Orbiter-Forum, checks their SHA-256 hashes, applies the native port edits and builds the modules locally. The download URLs and fingerprints are in [data/archives.json](data/archives.json).
+Fly Falcon 9, Falcon Heavy, Crew Dragon and Starship in native OpenGL Orbiter on **Ubuntu 26.04 x86-64**. The installer supplies the compiled simulator, normal Qt launcher, OpenGL client, XRSound bridge and matching SDK headers. It obtains the original spacecraft, launch sites and stock Orbiter data over HTTPS and builds the four spacecraft ports automatically.
 
-## Install
+## Install and fly
 
-Start with a working native Orbiter Qt launcher profile, its matching Orbiter source tree and configured Ninja engine build. The base provides the stock spacecraft and planetary data, SPICE ephemerides, textures, native OpenGL client and XRSound resources. Use [HOST.md](HOST.md) to prepare a compatible build from public source when your installation does not already include the SpaceX host support.
-
-On Ubuntu 26.04 install the add-on build tools:
-
-```sh
-sudo apt install build-essential cmake ninja-build python3 binutils patchelf patch git
-```
-
-Download and extract the installer release, or check out its release tag. From its top-level directory, run the following, substituting your actual paths. Choose a new output directory with space for a copy of the base profile and an SSD work directory.
+1. Download the installer archive from [Releases](https://github.com/dcajacob/orbiter-spacex-linux-installer/releases/latest) and extract it.
+2. Open a terminal in the extracted folder. Run these commands as your regular desktop user.
 
 ```sh
-export TMPDIR="$HOME/.cache/orbiter-build/tmp"
-mkdir -p "$TMPDIR"
-python3 install.py \
-  --base /path/to/native-opengl-profile --output "$HOME/Games/Orbiter-SpaceX" \
-  --orbiter-source /path/to/orbiter-source --engine-build /path/to/engine-build \
-  --cache "$HOME/.cache/orbiter-author-archives" --work "$TMPDIR"
+./install-ubuntu.sh
 "$HOME/Games/Orbiter-SpaceX/launch-orbiter"
 ```
 
-For a locally built host, add `--renderer-module /path/to/engine-build/NativeModules/Graphics/OGLClient.so` to the installer command. The profile copy gets its own writable saves directory and a 5% XRSound master volume. If the download site requires access through your browser, save the six exact archives in the cache as `falcon9.zip`, `falcon-heavy.zip`, `starship.zip`, `crew-dragon.zip`, `cape.zip` and `boca.zip`. The installer verifies cached downloads too. It stops before publishing the output directory on a hash mismatch or failed build.
+The first command asks for your Ubuntu password if system packages are missing. Allow **20 GB free** for the downloads, installation and temporary files. The default installation goes in `~/Games/Orbiter-SpaceX` and starts with XRSound at 5%.
 
-## Fly
+Choose a scenario in the launcher and click **Launch**. **SpaceX Verified Flights** contains 20 saved checkpoints and **SpaceX Showcase** contains four exterior views. The four vehicle folders contain the 81 original scenarios. Press **Space** to resume a paused simulation. In the original Inspiration4 reentry, press **L** once to arm the parachutes.
 
-Open **SpaceX Verified Flights** for the 20 saved checkpoints, **SpaceX Showcase** for the four exterior views, or any of the 81 original scenarios. Click **Launch** and press **Space** if paused. In the original Inspiration4 reentry, press **L** once to arm the parachutes.
+## Installation options
 
-The 2026.11.27 qualification uses Ubuntu 26.04 x86-64, Xwayland, a Qt 6.10 launcher and Intel Mesa OpenGL 4.6. The software flight suite covers 32 replays. The separate hardware checks cover launcher startup, resume, quicksave and exit for all 105 entries. See the release assets for individual launcher results. To repeat the sweep, use a dedicated X11 or Xwayland desktop, a private 5% PulseAudio sink, and the command below. This script drives the pointer and keyboard on that display.
+Use `./install-ubuntu.sh --help` for paths and compiler parallelism. For example, `./install-ubuntu.sh --output "$HOME/Games/SpaceX-test" --jobs 4` creates a second profile. Choose a new output directory. The installer verifies SHA-256 fingerprints on both new and cached inputs and only puts the profile at the chosen destination after the install succeeds.
+
+Downloads are kept in `~/.cache/orbiter-spacex/downloads` for retries. Temporary compiler and extraction files use `~/.cache/orbiter-spacex/work`. Use `--cache` and `--work` to choose another disk. If you download the original ZIPs by hand, use the names listed in [the stock data manifest](fresh.py) and [the authors' archive manifest](data/archives.json), with a `.zip` extension.
+
+Developers who already maintain a native profile and want to use their own Orbiter build can use [the existing-host instructions](HOST.md).
+
+## Qualification
+
+The release assets include individual launcher results for Ubuntu 26.04 and hardware OpenGL. A launcher check selects the scenario, launches the simulator, resumes it, makes a quicksave, checks that simulation time advanced and closes the flight. The separate flight qualification covers 32 replays. The launcher check drives the mouse and keyboard and should run on a dedicated X11 or Xwayland display with a private low-volume sink.
 
 ```sh
-SPACEX_REQUIRE_DRI=1 python3 verify_launcher.py --runtime "$HOME/Games/Orbiter-SpaceX" --output "$TMPDIR/launcher-check"
+SPACEX_REQUIRE_DRI=1 python3 verify_launcher.py --runtime "$HOME/Games/Orbiter-SpaceX" --output "$HOME/launcher-check"
 ```
 
-## Credits and scope
+## Credits
 
-Original spacecraft add-ons are by BrianJ and the contributors credited in each author's archive. The downloaded packages keep their original terms, including the restrictions on Falcon Heavy contributors' code. Respect the terms supplied with each original when using or sharing a locally built profile. This public release distributes installer code, port edits and simulator checkpoints. Users obtain the spacecraft and scenery packages directly from their sources. Original meshes, textures, sounds, Windows DLLs, and complete upstream spacecraft source files are excluded. The installer is an add-on for native Linux Orbiter; Windows and macOS have separate qualification requirements.
+The four original spacecraft add-ons are by BrianJ and the contributors credited in each archive. Their spacecraft, LC39A and Boca Chica scenery and original sounds come from the authors' Orbiter-Forum downloads. Planet and other stock data come from the pinned Orbiter releases. Each download retains its original terms. See the [native host notices](bootstrap/NOTICE.md) for Orbiter, XRSound and the bundled runtime components.
 

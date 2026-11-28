@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Install four native SpaceX add-ons alongside an existing Ubuntu OpenGL Orbiter profile."""
+"""Install OpenGL Orbiter and four SpaceX add-ons on Ubuntu 26.04 x86-64."""
 import argparse
 import hashlib
 import json
 import os
 import re
+import platform
 import shutil
 import subprocess
 import sys
@@ -14,6 +15,7 @@ import zipfile
 from pathlib import Path
 
 from host import integrate
+import fresh
 
 ROOT = Path(__file__).resolve().parent
 VEHICLES = ('falcon9', 'falcon-heavy', 'starship', 'crew-dragon')
@@ -24,6 +26,7 @@ def digest(path):
 
 def acquire(name, entry, cache):
     archive = cache / (name + '.zip')
+    print(f"Verifying {archive.name}" if archive.exists() else f"Downloading {entry['url']}", flush=True)
     if not archive.exists():
         with tempfile.NamedTemporaryFile(dir=cache, delete=False) as stream:
             tmp = Path(stream.name)
@@ -82,11 +85,31 @@ def relocate(engine):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    for name in ('base','output','orbiter-source','engine-build','cache','work'):
-        parser.add_argument('--'+name, required=True, type=lambda s:Path(s).expanduser().resolve())
-    parser.add_argument('--renderer-module', type=lambda s:Path(s).expanduser().resolve(), help='Build host integration from prepared Orbiter sources (see HOST.md)')
-    parser.add_argument('--jobs', type=int, default=3)
-    args = parser.parse_args()
+    path_arg = lambda s: Path(s).expanduser().resolve()
+    parser.add_argument('--output', type=path_arg, default=Path.home()/'Games/Orbiter-SpaceX')
+    parser.add_argument('--cache', type=path_arg, default=Path.home()/'.cache/orbiter-spacex/downloads')
+    parser.add_argument('--work', type=path_arg, default=Path.home()/'.cache/orbiter-spacex/work')
+    for name in ('base','orbiter-source','engine-build'):
+        parser.add_argument('--'+name,type=path_arg,help='Optional existing-host mode; supply all three paths together')
+    parser.add_argument('--renderer-module',type=path_arg,help='Optional existing-host source-build integration (HOST.md)')
+    parser.add_argument('--jobs',type=int,default=3)
+    args=parser.parse_args()
+    if args.jobs < 1 or args.output.exists():
+        parser.error('Choose a new output directory and a positive job count')
+    supplied=[args.base,args.orbiter_source,args.engine_build]
+    if any(supplied):
+        if not all(supplied): parser.error('--base, --orbiter-source and --engine-build must be supplied together')
+        install_profile(args,parser)
+        return
+    if args.renderer_module: parser.error('--renderer-module requires an existing host and engine build')
+    if platform.machine()!='x86_64' or sys.platform!='linux':
+        parser.error('The packaged host targets Ubuntu 26.04 x86-64')
+    for d in [args.work,args.cache]: d.mkdir(parents=True,exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix='native-orbiter-',dir=args.work) as tmp:
+        args.base,args.orbiter_source,args.engine_build=fresh.assemble(Path(tmp),args.cache,acquire,digest)
+        install_profile(args,parser,prepared=True)
+
+def install_profile(args,parser,prepared=False):
     if args.output.exists() or args.output.is_relative_to(args.base):
         parser.error('--output must be a new directory outside --base')
     if any(p.is_relative_to(args.base) for p in [args.work,args.cache]):
@@ -111,8 +134,14 @@ def main():
     with tempfile.TemporaryDirectory(dir=args.work, prefix='spacex-build-') as build, tempfile.TemporaryDirectory(dir=args.output.parent,prefix='.spacex-install-') as install:
         work=Path(build)
         pkg=Path(install)/'runtime'
-        shutil.copytree(args.base,pkg,ignore=lambda folder,files: {'user','verification'} if Path(folder)==args.base else set())
-        (pkg/'user/Scenarios').mkdir(parents=True)
+        if prepared:
+            # The fresh profile is private staging. Move it into place on the same
+            # filesystem to avoid a second full copy of the planetary archives.
+            shutil.move(args.base, pkg)
+            args.engine_build = pkg/'engine'
+        else:
+            shutil.copytree(args.base,pkg,ignore=lambda folder,files: {'user','verification'} if Path(folder)==args.base else set())
+        (pkg/'user/Scenarios').mkdir(parents=True,exist_ok=True)
         integrate.install(args,pkg,work)
         for name in VEHICLES:
             tree=prepare(name,inputs[name],work)

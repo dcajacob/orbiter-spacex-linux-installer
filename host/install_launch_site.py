@@ -19,8 +19,7 @@ def destination(root, name):
         raise ValueError(f"Destination escapes the runtime: {path}")
     return path
 
-def enable_cape(assets):
-    path = destination(assets, PurePosixPath("Config/Earth.cfg"))
+def enable_cape(path):
     original = path.read_bytes()
     entry = b"DIR Earth\\BaseSpaceX CONTEXT SpaceX"
     if entry.lower() in (line.strip().lower() for line in original.splitlines()):
@@ -58,7 +57,10 @@ def main():
                     tile.parent.mkdir(parents=True, exist_ok=True)
                     shutil.copyfile(path, tile)
     if site == "cape":
-        enable_cape(assets)
+        enable_cape(destination(assets, PurePosixPath("Config/Earth.cfg")))
+        legacy_earth = destination(assets, PurePosixPath("Config/SpaceX/Earth2016.cfg"))
+        if legacy_earth.is_file():
+            enable_cape(legacy_earth)
 
 if __name__ == "__main__":
     main()
