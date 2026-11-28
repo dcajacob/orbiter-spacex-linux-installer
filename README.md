@@ -14,7 +14,7 @@ Fly Falcon 9, Falcon Heavy, Crew Dragon and Starship in native OpenGL Orbiter on
 
 The first command asks for your Ubuntu password if system packages are missing. Allow **20 GB free** for the downloads, installation and temporary files. The default installation goes in `~/Games/Orbiter-SpaceX` and starts with XRSound at 5%.
 
-Choose a scenario in the launcher and click **Launch**. **SpaceX Verified Flights** contains 20 saved checkpoints and **SpaceX Showcase** contains four exterior views. The four vehicle folders contain the 81 original scenarios. Press **Space** to resume a paused simulation. In the original Inspiration4 reentry, press **L** once to arm the parachutes.
+The installer adds all **137 launcher entries**. Choose a scenario and click **Launch**. Open **Saved scenarios → SpaceX Flight Replays** for the 32 final replay saves, grouped by vehicle. The Crew Dragon folder includes the Inspiration4 splashdown at the 0.05-second Windows reference step. **SpaceX Verified Flights** contains 20 saved checkpoints and **SpaceX Showcase** contains four exterior views. The four vehicle folders contain the 81 original scenarios. Press **Space** to resume a paused simulation. In the original Inspiration4 reentry, press **L** once to arm the parachutes.
 
 ## Installation options
 
@@ -26,7 +26,7 @@ Developers who already maintain a native profile and want to use their own Orbit
 
 ## Qualification
 
-The release assets include individual launcher results for Ubuntu 26.04 and hardware OpenGL. A launcher check selects the scenario, launches the simulator, resumes it, makes a quicksave, checks that simulation time advanced and closes the flight. The separate flight qualification covers 32 replays. The launcher check drives the mouse and keyboard and should run on a dedicated X11 or Xwayland display with a private low-volume sink.
+The release assets include individual launcher results for the 105 scenarios and checkpoints and the 32 installed replay saves on Ubuntu 26.04 with hardware OpenGL. A launcher check selects the scenario, launches the simulator, resumes it, makes a quicksave, checks that simulation time advanced and closes the flight. The separate flight qualification covers 32 replays. The launcher check drives the mouse and keyboard and should run on a dedicated X11 or Xwayland display with a private low-volume sink.
 
 ```sh
 SPACEX_REQUIRE_DRI=1 python3 verify_launcher.py --runtime "$HOME/Games/Orbiter-SpaceX" --output "$HOME/launcher-check"

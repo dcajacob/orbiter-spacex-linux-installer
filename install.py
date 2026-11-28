@@ -142,6 +142,8 @@ def install_profile(args,parser,prepared=False):
         else:
             shutil.copytree(args.base,pkg,ignore=lambda folder,files: {'user','verification'} if Path(folder)==args.base else set())
         (pkg/'user/Scenarios').mkdir(parents=True,exist_ok=True)
+        replay_folder = 'SpaceX Flight Replays'
+        shutil.copytree(ROOT/'data'/replay_folder, pkg/profile['saves']/replay_folder)
         integrate.install(args,pkg,work)
         for name in VEHICLES:
             tree=prepare(name,inputs[name],work)

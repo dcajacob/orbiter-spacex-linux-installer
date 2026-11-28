@@ -11,6 +11,7 @@ import os
 from pathlib import Path
 import re
 import signal
+import shutil
 import subprocess
 import sys
 import time
@@ -96,8 +97,9 @@ def close(window):
     xlib.XFlush(display)
 
 
+REPLAY_GROUP = 'SpaceX Flight Replays'
 GROUPS = ['Falcon9 for Orbiter2016', 'FalconHeavy for Orbiter2016', 'Crew Dragon 2022',
-          'Spacex Starship', 'SpaceX Showcase', 'SpaceX Verified Flights']
+          'Spacex Starship', 'SpaceX Showcase', 'SpaceX Verified Flights', REPLAY_GROUP]
 
 
 def check(runtime, output, scenario, profile, executable, index):
@@ -105,9 +107,16 @@ def check(runtime, output, scenario, profile, executable, index):
     case.mkdir()
     preferences = case / 'Orbiter/Orbiter Launchpad.conf'
     preferences.parent.mkdir()
-    preferences.write_text('[simulator]\nlastScenario=' + str(scenario) + '\nstartPaused=true\n')
     quick = case / 'user/Scenarios/Quicksave.scn'
     quick.parent.mkdir(parents=True)
+    save_root = runtime / profile['saves']
+    if scenario.is_relative_to(save_root):
+        # The launcher's saved-scenario tree follows the per-test writable save root.
+        selected = quick.parent / scenario.relative_to(save_root)
+        selected.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(scenario, selected)
+        scenario = selected
+    preferences.write_text('[simulator]\nlastScenario=' + str(scenario) + '\nstartPaused=true\n')
     settings = dict(profile, saves=str(quick.parent), executable=str(Path(__file__).resolve()))
     (case / 'profile.json').write_text(json.dumps(settings))
     env = dict(os.environ, XDG_CONFIG_HOME=str(case), QT_QPA_PLATFORM='xcb',
@@ -174,7 +183,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--runtime', required=True, type=Path)
     parser.add_argument('--output', required=True, type=Path, help='New directory on a local SSD')
-    parser.add_argument('--group', choices=GROUPS, action='append', help='Defaults to all six groups')
+    parser.add_argument('--group', choices=GROUPS, action='append', help='Defaults to all installed SpaceX groups')
     args = parser.parse_args()
     if not display:
         parser.error("An X11 display is required. Run this tool under xvfb-run.")
@@ -187,11 +196,14 @@ def main():
     executable = str(runtime / profile['executable'])
     base = Path(profile['assets']) / 'Scenarios'
     results = []
-    for group in args.group or GROUPS:
-        scenarios = sorted((base / group).rglob('*.scn'))
+    save_root = runtime / profile['saves']
+    installed_groups = [g for g in GROUPS if g != REPLAY_GROUP or (save_root / g).is_dir()]
+    for group in args.group or installed_groups:
+        root = save_root if group == REPLAY_GROUP else base
+        scenarios = sorted((root / group).rglob('*.scn'))
         if not scenarios: raise SystemExit(f'No scenarios under {group}')
         for scenario in scenarios:
-            row = {'scenario': str(scenario.relative_to(base))}
+            row = {'scenario': str(scenario.relative_to(root))}
             try:
                 row.update(check(runtime, output, scenario, profile, executable, len(results)))
             except Exception as error:
